@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+nav a, button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #64748b;
+  border-radius: 0.4rem;
+}
+
+nav a[aria-current="page"], button[aria-pressed="true"] { background: #1d4852; }
+:is(nav a, button):focus-visible { outline: 2px solid #a7f3d0; outline-offset: 3px; }
+button:disabled { opacity: 0.65; }
+canvas, svg { display: block; max-width: 100%; }

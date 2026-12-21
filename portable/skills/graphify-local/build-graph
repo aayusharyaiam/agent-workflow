@@ -1,0 +1,57 @@
+#!/usr/bin/bash
+set -euo pipefail
+
+if [[ $# != 2 ]]; then
+  printf 'Usage: %s REVIEWED_SOURCE_DIRECTORY OUTPUT_DIRECTORY\n' "$0" >&2
+  exit 2
+fi
+
+source_dir=$(realpath -e -- "$1")
+output_dir=$(realpath -m -- "$2")
+case "$source_dir" in
+  /|/home|/home/aayusharya)
+    printf 'Choose a specific, reviewed project source directory.\n' >&2
+    exit 2
+    ;;
+esac
+test -d "$source_dir"
+case "$output_dir/" in
+  "$source_dir/"*)
+    printf 'Choose an output directory outside the source directory.\n' >&2
+    exit 2
+    ;;
+esac
+umask 077
+mkdir -p -- "$output_dir"
+
+venv=/home/aayusharya/.local/share/opencode/graphify-0.9.127
+viewer="$venv/share/offline-viewer/vis-network.min.js"
+test -r "$viewer"
+
+offline_graphify() {
+  /usr/bin/bwrap --unshare-net --die-with-parent --clearenv \
+    --setenv PATH /usr/bin:/bin --setenv HOME /tmp/home --setenv GRAPHIFY_BACKEND none \
+    --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/lib /lib --symlink usr/lib /lib64 \
+    --dev /dev --proc /proc --tmpfs /tmp --dir /tmp/home \
+    --ro-bind "$venv" "$venv" --ro-bind "$source_dir" /source --bind "$output_dir" /out \
+    --chdir /out "$venv/bin/graphify" "$@"
+}
+
+offline_graphify extract /source --out /out --code-only --max-workers 4
+offline_graphify cluster-only /out --no-label
+if [[ -f "$output_dir/graphify-out/graph.html" ]]; then
+  /usr/bin/install -m 600 -- "$viewer" "$output_dir/graphify-out/vis-network.min.js"
+  /usr/bin/python - "$output_dir/graphify-out/graph.html" <<'PY'
+from pathlib import Path
+import re, sys
+
+file = Path(sys.argv[1])
+html = file.read_text(encoding='utf-8')
+external_script = r'<script src="https://unpkg\.com/vis-network@9\.1\.6/standalone/umd/vis-network\.min\.js"\s+integrity="[^"]+"\s+crossorigin="anonymous"></script>'
+html, replaced = re.subn(external_script, '<script src="./vis-network.min.js"></script>', html)
+if replaced != 1:
+    raise SystemExit('Graphify HTML viewer did not match the expected pinned script tag')
+file.write_text(html, encoding='utf-8')
+PY
+fi
+printf 'Graphify output: %s/graphify-out/\n' "$output_dir"

@@ -1,0 +1,4807 @@
+{
+  "generated_by": "scripts/export-portable.py",
+  "rules": [
+    {
+      "bundle_path": "rules/agents/rules/graphify.md",
+      "sha256": "6febc8ef328c656b2fb927134688ee6246b1dc7b4e36120208c1fbfc24589957",
+      "source": ".agents/rules/graphify.md"
+    },
+    {
+      "bundle_path": "rules/agents/workflows/graphify.md",
+      "sha256": "6fac30cb201b7be08918aed22940a4e5d122842f7793b077459a63b6ef73265a",
+      "source": ".agents/workflows/graphify.md"
+    }
+  ],
+  "schema": 1,
+  "skill_roots": [
+    ".agents/skills (agents)",
+    ".claude/skills (claude)",
+    ".config/opencode/skills (opencode)",
+    ".gemini/config/skills (gemini)",
+    ".config/opencode/skill-bundles (opencode-bundle)",
+    ".codex/skills (codex)",
+    ".claude/skills/synced (claude-synced)"
+  ],
+  "skills": [
+    {
+      "aliases": [],
+      "bytes": 7368,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "accessibility-audit",
+      "observed_paths": [
+        ".agents/skills/accessibility-audit",
+        ".claude/skills/accessibility-audit",
+        ".codex/skills/accessibility-audit",
+        ".config/opencode/skills/accessibility-audit",
+        ".gemini/config/skills/accessibility-audit"
+      ],
+      "origin": {
+        "commit": "87d9349f4220dd0051721ea69a793176af871fce",
+        "kind": "skill-lock",
+        "skillFolderHash": "444e856154b5d19c0c799fb3e2a52ed3bf2ed04f",
+        "skillPath": "plugins/accesslint/skills/accessibility-audit/SKILL.md",
+        "source": "AccessLint/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/AccessLint/skills.git"
+      },
+      "resolved_source": ".agents/skills/accessibility-audit",
+      "sha256": "48635c2009a0cfb76710f90920e11c3656fc11a3ab8a739c70b04cfd53b8b91c",
+      "source": ".agents/skills/accessibility-audit"
+    },
+    {
+      "aliases": [],
+      "bytes": 4364,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "accessibility-diff",
+      "observed_paths": [
+        ".agents/skills/accessibility-diff",
+        ".claude/skills/accessibility-diff",
+        ".codex/skills/accessibility-diff",
+        ".config/opencode/skills/accessibility-diff",
+        ".gemini/config/skills/accessibility-diff"
+      ],
+      "origin": {
+        "commit": "87d9349f4220dd0051721ea69a793176af871fce",
+        "kind": "skill-lock",
+        "skillFolderHash": "001c11b3e48a5e43f2eae43e96a86b0d506a1dce",
+        "skillPath": "plugins/accesslint/skills/accessibility-diff/SKILL.md",
+        "source": "AccessLint/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/AccessLint/skills.git"
+      },
+      "resolved_source": ".agents/skills/accessibility-diff",
+      "sha256": "6fd379bdf8bdcf8a2e78d4b236974e3134f74e7115a8198ef8932c06b1508329",
+      "source": ".agents/skills/accessibility-diff"
+    },
+    {
+      "aliases": [],
+      "bytes": 4347,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "accessibility-fix",
+      "observed_paths": [
+        ".agents/skills/accessibility-fix",
+        ".claude/skills/accessibility-fix",
+        ".codex/skills/accessibility-fix",
+        ".config/opencode/skills/accessibility-fix",
+        ".gemini/config/skills/accessibility-fix"
+      ],
+      "origin": {
+        "commit": "87d9349f4220dd0051721ea69a793176af871fce",
+        "kind": "skill-lock",
+        "skillFolderHash": "8bb415d08f1e02f8ada86a4b500274aa810b159e",
+        "skillPath": "plugins/accesslint/skills/accessibility-fix/SKILL.md",
+        "source": "AccessLint/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/AccessLint/skills.git"
+      },
+      "resolved_source": ".agents/skills/accessibility-fix",
+      "sha256": "cd3dde8387201702027632a6cc22ad0bc4354344a452e8e446aeef2b91e18be9",
+      "source": ".agents/skills/accessibility-fix"
+    },
+    {
+      "aliases": [],
+      "bytes": 17027,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "accessibility-inspect",
+      "observed_paths": [
+        ".agents/skills/accessibility-inspect",
+        ".claude/skills/accessibility-inspect",
+        ".codex/skills/accessibility-inspect",
+        ".config/opencode/skills/accessibility-inspect",
+        ".gemini/config/skills/accessibility-inspect"
+      ],
+      "origin": {
+        "commit": "87d9349f4220dd0051721ea69a793176af871fce",
+        "kind": "skill-lock",
+        "skillFolderHash": "7398de31e7816aeffae0e284181f188855d42dcb",
+        "skillPath": "plugins/accesslint/skills/accessibility-inspect/SKILL.md",
+        "source": "AccessLint/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/AccessLint/skills.git"
+      },
+      "resolved_source": ".agents/skills/accessibility-inspect",
+      "sha256": "ad51474e42e4fb545bbceeadac5233a95befcd750f75229762a9e77f8c5daca8",
+      "source": ".agents/skills/accessibility-inspect"
+    },
+    {
+      "aliases": [],
+      "bytes": 2731,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "accessibility-scan",
+      "observed_paths": [
+        ".agents/skills/accessibility-scan",
+        ".claude/skills/accessibility-scan",
+        ".codex/skills/accessibility-scan",
+        ".config/opencode/skills/accessibility-scan",
+        ".gemini/config/skills/accessibility-scan"
+      ],
+      "origin": {
+        "commit": "87d9349f4220dd0051721ea69a793176af871fce",
+        "kind": "skill-lock",
+        "skillFolderHash": "b3ebe722d44cc71843a698b79239cc9c99ca1fea",
+        "skillPath": "plugins/accesslint/skills/accessibility-scan/SKILL.md",
+        "source": "AccessLint/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/AccessLint/skills.git"
+      },
+      "resolved_source": ".agents/skills/accessibility-scan",
+      "sha256": "e40b878d631d1a345082a1ac6d4edc7c4cff2f8e825bc11145d85308400b84ed",
+      "source": ".agents/skills/accessibility-scan"
+    },
+    {
+      "aliases": [],
+      "bytes": 180614,
+      "files": 11,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aframe-webxr",
+      "observed_paths": [
+        ".agents/skills/aframe-webxr",
+        ".claude/skills/aframe-webxr",
+        ".codex/skills/aframe-webxr",
+        ".config/opencode/skills/aframe-webxr",
+        ".gemini/config/skills/aframe-webxr"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aframe-webxr"
+      },
+      "resolved_source": ".agents/skills/aframe-webxr",
+      "sha256": "0b53f384d2fd647b6677b552864e77a45c504f0bceda240b78a2f7c0cd7af5d1",
+      "source": ".agents/skills/aframe-webxr"
+    },
+    {
+      "aliases": [],
+      "bytes": 3306,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "agent-browser",
+      "observed_paths": [
+        ".agents/skills/agent-browser",
+        ".claude/skills/agent-browser",
+        ".codex/skills/agent-browser",
+        ".config/opencode/skills/agent-browser",
+        ".gemini/config/skills/agent-browser"
+      ],
+      "origin": {
+        "commit": "79ed6bf90fae0a0739070e59565ed5b05d023561",
+        "kind": "skill-lock",
+        "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
+        "skillPath": "skills/agent-browser/SKILL.md",
+        "source": "vercel-labs/agent-browser",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/vercel-labs/agent-browser.git"
+      },
+      "resolved_source": ".agents/skills/agent-browser",
+      "sha256": "58a161d89ae3c986171bb6a2ca57d9e168d478c0f896a215f663e7ecc6af0e41",
+      "source": ".agents/skills/agent-browser"
+    },
+    {
+      "aliases": [],
+      "bytes": 50553,
+      "files": 21,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "agents-sdk",
+      "observed_paths": [
+        ".agents/skills/agents-sdk",
+        ".claude/skills/agents-sdk",
+        ".codex/skills/agents-sdk",
+        ".config/opencode/skills/agents-sdk",
+        ".gemini/config/skills/agents-sdk"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "c17a787898e9606bdb07ab6e69c650c2387e0fb4",
+        "skillPath": "skills/agents-sdk/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/agents-sdk",
+      "sha256": "3b2a8506d689f814dba1bfc6c7361dd003428454b523523e4d8c0b87bac43860",
+      "source": ".agents/skills/agents-sdk"
+    },
+    {
+      "aliases": [],
+      "bytes": 26117,
+      "files": 5,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "alpha-cutout",
+      "observed_paths": [
+        ".agents/skills/alpha-cutout",
+        ".claude/skills/alpha-cutout",
+        ".codex/skills/alpha-cutout",
+        ".config/opencode/skills/alpha-cutout",
+        ".gemini/config/skills/alpha-cutout"
+      ],
+      "origin": {
+        "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+        "kind": "skill-lock",
+        "skillFolderHash": "bd33cbe96a7de5c50ccd269a954139dabee8320f",
+        "skillPath": "skills/alpha-cutout/SKILL.md",
+        "source": "Moh4696/open-3d-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
+      },
+      "resolved_source": ".agents/skills/alpha-cutout",
+      "sha256": "e56e02e6b9b2b76431ea999720f5a39f91a12b9fdcec16eaff4c31a2f0d3dfe2",
+      "source": ".agents/skills/alpha-cutout"
+    },
+    {
+      "aliases": [],
+      "bytes": 803637,
+      "files": 49,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "amazon-bedrock",
+      "observed_paths": [
+        ".agents/skills/amazon-bedrock",
+        ".claude/skills/amazon-bedrock",
+        ".codex/skills/amazon-bedrock",
+        ".config/opencode/skills/amazon-bedrock",
+        ".gemini/config/skills/amazon-bedrock"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/amazon-bedrock"
+      },
+      "resolved_source": ".agents/skills/amazon-bedrock",
+      "sha256": "100ee828aa6464c2c3fea3d0c3259c04632ab95480b6d32a82eb29c9aa79a049",
+      "source": ".agents/skills/amazon-bedrock"
+    },
+    {
+      "aliases": [],
+      "bytes": 2841391,
+      "files": 124,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt",
+        "THIRD_PARTY_NOTICES.txt",
+        "texts/notices.md"
+      ],
+      "name": "android-widget-builder",
+      "observed_paths": [
+        ".agents/skills/android-widget-builder",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/android-widget-builder",
+        ".codex/skills/android-widget-builder",
+        ".config/opencode/skills/android-widget-builder",
+        ".gemini/config/skills/android-widget-builder"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/android-widget-builder",
+        "upstream": "anthropic-example"
+      },
+      "resolved_source": ".agents/skills/android-widget-builder",
+      "sha256": "6295464e298cffece6e551b9bb825ab306638dc8a089b021b29f36b6de888b52",
+      "source": ".agents/skills/android-widget-builder"
+    },
+    {
+      "aliases": [],
+      "bytes": 91443,
+      "files": 7,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "animated-component-libraries",
+      "observed_paths": [
+        ".agents/skills/animated-component-libraries",
+        ".claude/skills/animated-component-libraries",
+        ".codex/skills/animated-component-libraries",
+        ".config/opencode/skills/animated-component-libraries",
+        ".gemini/config/skills/animated-component-libraries"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/animated-component-libraries"
+      },
+      "resolved_source": ".agents/skills/animated-component-libraries",
+      "sha256": "6684ab36b118feefec9b95e5cef1dcb74f7aa4a6e2a92d4179464bd39a9cfb69",
+      "source": ".agents/skills/animated-component-libraries"
+    },
+    {
+      "aliases": [],
+      "bytes": 63602,
+      "files": 7,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "animejs",
+      "observed_paths": [
+        ".agents/skills/animejs",
+        ".claude/skills/animejs",
+        ".codex/skills/animejs",
+        ".config/opencode/skills/animejs",
+        ".gemini/config/skills/animejs"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/animejs"
+      },
+      "resolved_source": ".agents/skills/animejs",
+      "sha256": "934d4610b5096e3747054179be09c396236cc0c2d16822be109f3ceb1776b997",
+      "source": ".agents/skills/animejs"
+    },
+    {
+      "aliases": [],
+      "bytes": 10445,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "artifacts",
+      "observed_paths": [
+        ".agents/skills/artifacts",
+        ".claude/skills/artifacts",
+        ".codex/skills/artifacts",
+        ".config/opencode/skills/artifacts",
+        ".gemini/config/skills/artifacts"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "a5556e70a7784e0341378c1dc50eee99f2a55f8b",
+        "skillPath": "skills/artifacts/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/artifacts",
+      "sha256": "416d0c39ec4b2dea9a7a194ba841c89e0864ae0c6bf9fee38b16f1cd88e008b5",
+      "source": ".agents/skills/artifacts"
+    },
+    {
+      "aliases": [],
+      "bytes": 7567706,
+      "files": 550,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-ai-ml",
+      "observed_paths": [
+        ".agents/skills/aws-ai-ml",
+        ".claude/skills/aws-ai-ml",
+        ".codex/skills/aws-ai-ml",
+        ".config/opencode/skills/aws-ai-ml",
+        ".gemini/config/skills/aws-ai-ml"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-ai-ml"
+      },
+      "resolved_source": ".agents/skills/aws-ai-ml",
+      "sha256": "bb5b327af1e6b24a0bd0b1769d36fe4d6fcaa47242316cf7a9c1e7f44a642573",
+      "source": ".agents/skills/aws-ai-ml"
+    },
+    {
+      "aliases": [],
+      "bytes": 831741,
+      "files": 100,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-amplify",
+      "observed_paths": [
+        ".agents/skills/aws-amplify",
+        ".claude/skills/aws-amplify",
+        ".codex/skills/aws-amplify",
+        ".config/opencode/skills/aws-amplify",
+        ".gemini/config/skills/aws-amplify"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-amplify"
+      },
+      "resolved_source": ".agents/skills/aws-amplify",
+      "sha256": "afc436c6e1d7e1486fc90a3080c5779602ecdeb560942ddb7af1d8572d5616a9",
+      "source": ".agents/skills/aws-amplify"
+    },
+    {
+      "aliases": [],
+      "bytes": 943226,
+      "files": 18,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-app-monetization",
+      "observed_paths": [
+        ".agents/skills/aws-app-monetization",
+        ".claude/skills/aws-app-monetization",
+        ".codex/skills/aws-app-monetization",
+        ".config/opencode/skills/aws-app-monetization",
+        ".gemini/config/skills/aws-app-monetization"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-app-monetization"
+      },
+      "resolved_source": ".agents/skills/aws-app-monetization",
+      "sha256": "0dadd820b25a809d25810abe482dea5487270574aae54b19507dbd5d53c5e2ab",
+      "source": ".agents/skills/aws-app-monetization"
+    },
+    {
+      "aliases": [],
+      "bytes": 86756,
+      "files": 11,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-auth",
+      "observed_paths": [
+        ".agents/skills/aws-auth",
+        ".claude/skills/aws-auth",
+        ".codex/skills/aws-auth",
+        ".config/opencode/skills/aws-auth",
+        ".gemini/config/skills/aws-auth"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-auth"
+      },
+      "resolved_source": ".agents/skills/aws-auth",
+      "sha256": "af9b5d72db2ce4c390550b6561ed1168f8dae2772d9274f14a9ca9d549243c99",
+      "source": ".agents/skills/aws-auth"
+    },
+    {
+      "aliases": [],
+      "bytes": 63930,
+      "files": 17,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-billing-and-cost-management",
+      "observed_paths": [
+        ".agents/skills/aws-billing-and-cost-management",
+        ".claude/skills/aws-billing-and-cost-management",
+        ".codex/skills/aws-billing-and-cost-management",
+        ".config/opencode/skills/aws-billing-and-cost-management",
+        ".gemini/config/skills/aws-billing-and-cost-management"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-billing-and-cost-management"
+      },
+      "resolved_source": ".agents/skills/aws-billing-and-cost-management",
+      "sha256": "dd2554bc8d130a4d5e96e503cbe1a2555a8c1c29e8e39f65031b2a272364af9e",
+      "source": ".agents/skills/aws-billing-and-cost-management"
+    },
+    {
+      "aliases": [],
+      "bytes": 91033,
+      "files": 12,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-cdk",
+      "observed_paths": [
+        ".agents/skills/aws-cdk",
+        ".claude/skills/aws-cdk",
+        ".codex/skills/aws-cdk",
+        ".config/opencode/skills/aws-cdk",
+        ".gemini/config/skills/aws-cdk"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-cdk"
+      },
+      "resolved_source": ".agents/skills/aws-cdk",
+      "sha256": "f425b7cddb10f2f1d24deb29258ef05955ecf21ec52b2d07ab443b105abeeb37",
+      "source": ".agents/skills/aws-cdk"
+    },
+    {
+      "aliases": [],
+      "bytes": 45802,
+      "files": 9,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-cdk-blocks",
+      "observed_paths": [
+        ".agents/skills/aws-cdk-blocks",
+        ".claude/skills/aws-cdk-blocks",
+        ".codex/skills/aws-cdk-blocks",
+        ".config/opencode/skills/aws-cdk-blocks",
+        ".gemini/config/skills/aws-cdk-blocks"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-cdk-blocks"
+      },
+      "resolved_source": ".agents/skills/aws-cdk-blocks",
+      "sha256": "915d8d7fbafd2f4e58776202351dba1f0175cbc12693adac2c787897983fc8f7",
+      "source": ".agents/skills/aws-cdk-blocks"
+    },
+    {
+      "aliases": [],
+      "bytes": 169123,
+      "files": 17,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-cloudformation",
+      "observed_paths": [
+        ".agents/skills/aws-cloudformation",
+        ".claude/skills/aws-cloudformation",
+        ".codex/skills/aws-cloudformation",
+        ".config/opencode/skills/aws-cloudformation",
+        ".gemini/config/skills/aws-cloudformation"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-cloudformation"
+      },
+      "resolved_source": ".agents/skills/aws-cloudformation",
+      "sha256": "850fe80f438b7bf208cc6c4ab11ea756e2294371eb44fa74ba4860b9ee28eabd",
+      "source": ".agents/skills/aws-cloudformation"
+    },
+    {
+      "aliases": [],
+      "bytes": 53873,
+      "files": 8,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-compute",
+      "observed_paths": [
+        ".agents/skills/aws-compute",
+        ".claude/skills/aws-compute",
+        ".codex/skills/aws-compute",
+        ".config/opencode/skills/aws-compute",
+        ".gemini/config/skills/aws-compute"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-compute"
+      },
+      "resolved_source": ".agents/skills/aws-compute",
+      "sha256": "becb4d1e44a21ea9f16b92b9222d9d90ba225c56f14d8d17bd1eb6b543e31c4b",
+      "source": ".agents/skills/aws-compute"
+    },
+    {
+      "aliases": [],
+      "bytes": 124527,
+      "files": 21,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-containers",
+      "observed_paths": [
+        ".agents/skills/aws-containers",
+        ".claude/skills/aws-containers",
+        ".codex/skills/aws-containers",
+        ".config/opencode/skills/aws-containers",
+        ".gemini/config/skills/aws-containers"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-containers"
+      },
+      "resolved_source": ".agents/skills/aws-containers",
+      "sha256": "0e48e8f4fe17f9bf9531ef186cbb49affee29ae0da86b71d81243b303c4b816e",
+      "source": ".agents/skills/aws-containers"
+    },
+    {
+      "aliases": [],
+      "bytes": 68016,
+      "files": 22,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-database",
+      "observed_paths": [
+        ".agents/skills/aws-database",
+        ".claude/skills/aws-database",
+        ".codex/skills/aws-database",
+        ".config/opencode/skills/aws-database",
+        ".gemini/config/skills/aws-database"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-database"
+      },
+      "resolved_source": ".agents/skills/aws-database",
+      "sha256": "dea2b12905b5edf3dd1dbd827283e54901c428f76dbe49066f40e282333b7340",
+      "source": ".agents/skills/aws-database"
+    },
+    {
+      "aliases": [],
+      "bytes": 57358,
+      "files": 8,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-deployment",
+      "observed_paths": [
+        ".agents/skills/aws-deployment",
+        ".claude/skills/aws-deployment",
+        ".codex/skills/aws-deployment",
+        ".config/opencode/skills/aws-deployment",
+        ".gemini/config/skills/aws-deployment"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-deployment"
+      },
+      "resolved_source": ".agents/skills/aws-deployment",
+      "sha256": "525f23cf4e433d38b7a59a3b924e2dd30e1f8fe88e39128ff0962cf85a2f2605",
+      "source": ".agents/skills/aws-deployment"
+    },
+    {
+      "aliases": [],
+      "bytes": 80909,
+      "files": 6,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-iam",
+      "observed_paths": [
+        ".agents/skills/aws-iam",
+        ".claude/skills/aws-iam",
+        ".codex/skills/aws-iam",
+        ".config/opencode/skills/aws-iam",
+        ".gemini/config/skills/aws-iam"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-iam"
+      },
+      "resolved_source": ".agents/skills/aws-iam",
+      "sha256": "58bf79d4db04355539fc982434ba2b7c619f975be2e86013affd9df3a630253c",
+      "source": ".agents/skills/aws-iam"
+    },
+    {
+      "aliases": [],
+      "bytes": 29216,
+      "files": 6,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-investigation",
+      "observed_paths": [
+        ".agents/skills/aws-investigation",
+        ".claude/skills/aws-investigation",
+        ".codex/skills/aws-investigation",
+        ".config/opencode/skills/aws-investigation",
+        ".gemini/config/skills/aws-investigation"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-investigation"
+      },
+      "resolved_source": ".agents/skills/aws-investigation",
+      "sha256": "61c949cf70dd9d1864c995823eb8a534617a9eccb5ae1058c9adf5096148a24d",
+      "source": ".agents/skills/aws-investigation"
+    },
+    {
+      "aliases": [],
+      "bytes": 12474,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-messaging-and-streaming",
+      "observed_paths": [
+        ".agents/skills/aws-messaging-and-streaming",
+        ".claude/skills/aws-messaging-and-streaming",
+        ".codex/skills/aws-messaging-and-streaming",
+        ".config/opencode/skills/aws-messaging-and-streaming",
+        ".gemini/config/skills/aws-messaging-and-streaming"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-messaging-and-streaming"
+      },
+      "resolved_source": ".agents/skills/aws-messaging-and-streaming",
+      "sha256": "a9b58c06dda63710e4eff5ed3f6dad63a4b5b4f21381d2325cbabab085679b97",
+      "source": ".agents/skills/aws-messaging-and-streaming"
+    },
+    {
+      "aliases": [],
+      "bytes": 11666,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-networking",
+      "observed_paths": [
+        ".agents/skills/aws-networking",
+        ".claude/skills/aws-networking",
+        ".codex/skills/aws-networking",
+        ".config/opencode/skills/aws-networking",
+        ".gemini/config/skills/aws-networking"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-networking"
+      },
+      "resolved_source": ".agents/skills/aws-networking",
+      "sha256": "fd2eb43d70c8c31aee7fef187abbef97d48ea8b816e174826b4f5a01fecaf061",
+      "source": ".agents/skills/aws-networking"
+    },
+    {
+      "aliases": [],
+      "bytes": 1356277,
+      "files": 60,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-observability",
+      "observed_paths": [
+        ".agents/skills/aws-observability",
+        ".claude/skills/aws-observability",
+        ".codex/skills/aws-observability",
+        ".config/opencode/skills/aws-observability",
+        ".gemini/config/skills/aws-observability"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-observability"
+      },
+      "resolved_source": ".agents/skills/aws-observability",
+      "sha256": "d61b1f2e6b8d5b261fe0a5aa861f5dfd131b60ad68fa7fa4ae93a460a2ac7922",
+      "source": ".agents/skills/aws-observability"
+    },
+    {
+      "aliases": [],
+      "bytes": 33803,
+      "files": 13,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-sdk-js-v3-usage",
+      "observed_paths": [
+        ".agents/skills/aws-sdk-js-v3-usage",
+        ".claude/skills/aws-sdk-js-v3-usage",
+        ".codex/skills/aws-sdk-js-v3-usage",
+        ".config/opencode/skills/aws-sdk-js-v3-usage",
+        ".gemini/config/skills/aws-sdk-js-v3-usage"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-sdk-js-v3-usage"
+      },
+      "resolved_source": ".agents/skills/aws-sdk-js-v3-usage",
+      "sha256": "aa006e90eea52c9c6a57503ac20ff22dbfba240d4d1f8cf6ba75ec69a86f8b4b",
+      "source": ".agents/skills/aws-sdk-js-v3-usage"
+    },
+    {
+      "aliases": [],
+      "bytes": 40657,
+      "files": 9,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-sdk-python-usage",
+      "observed_paths": [
+        ".agents/skills/aws-sdk-python-usage",
+        ".claude/skills/aws-sdk-python-usage",
+        ".codex/skills/aws-sdk-python-usage",
+        ".config/opencode/skills/aws-sdk-python-usage",
+        ".gemini/config/skills/aws-sdk-python-usage"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-sdk-python-usage"
+      },
+      "resolved_source": ".agents/skills/aws-sdk-python-usage",
+      "sha256": "17537f5091d80cc81be8bab0bf0d51f91476e49a105665f14c9447b15091fb0e",
+      "source": ".agents/skills/aws-sdk-python-usage"
+    },
+    {
+      "aliases": [],
+      "bytes": 5076,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-sdk-swift-usage",
+      "observed_paths": [
+        ".agents/skills/aws-sdk-swift-usage",
+        ".claude/skills/aws-sdk-swift-usage",
+        ".codex/skills/aws-sdk-swift-usage",
+        ".config/opencode/skills/aws-sdk-swift-usage",
+        ".gemini/config/skills/aws-sdk-swift-usage"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-sdk-swift-usage"
+      },
+      "resolved_source": ".agents/skills/aws-sdk-swift-usage",
+      "sha256": "e6b8f1179fa2f01ffc4e794e2d56e416a41dbad8f882ddb9815ab1da60304c9e",
+      "source": ".agents/skills/aws-sdk-swift-usage"
+    },
+    {
+      "aliases": [],
+      "bytes": 112280,
+      "files": 25,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-security",
+      "observed_paths": [
+        ".agents/skills/aws-security",
+        ".claude/skills/aws-security",
+        ".codex/skills/aws-security",
+        ".config/opencode/skills/aws-security",
+        ".gemini/config/skills/aws-security"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-security"
+      },
+      "resolved_source": ".agents/skills/aws-security",
+      "sha256": "620e34fd8924d23e64e0c6d9b63f7a0a5b9cabd71675e96dcf268b55ff6bd98e",
+      "source": ".agents/skills/aws-security"
+    },
+    {
+      "aliases": [],
+      "bytes": 126162,
+      "files": 13,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-serverless",
+      "observed_paths": [
+        ".agents/skills/aws-serverless",
+        ".claude/skills/aws-serverless",
+        ".codex/skills/aws-serverless",
+        ".config/opencode/skills/aws-serverless",
+        ".gemini/config/skills/aws-serverless"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-serverless"
+      },
+      "resolved_source": ".agents/skills/aws-serverless",
+      "sha256": "a69467d53c968a94a37ffa2c75bfe031e9860b936e645521ab9e6fc4ab8fccc3",
+      "source": ".agents/skills/aws-serverless"
+    },
+    {
+      "aliases": [],
+      "bytes": 97693,
+      "files": 14,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-storage",
+      "observed_paths": [
+        ".agents/skills/aws-storage",
+        ".claude/skills/aws-storage",
+        ".codex/skills/aws-storage",
+        ".config/opencode/skills/aws-storage",
+        ".gemini/config/skills/aws-storage"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-storage"
+      },
+      "resolved_source": ".agents/skills/aws-storage",
+      "sha256": "dcfa92c873d1cf738a6ab1ed82fbb9448553ff9f4f36ccb4f3ff9ef6bf627ac6",
+      "source": ".agents/skills/aws-storage"
+    },
+    {
+      "aliases": [],
+      "bytes": 252056,
+      "files": 14,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "aws-well-architected-review",
+      "observed_paths": [
+        ".agents/skills/aws-well-architected-review",
+        ".claude/skills/aws-well-architected-review",
+        ".codex/skills/aws-well-architected-review",
+        ".config/opencode/skills/aws-well-architected-review",
+        ".gemini/config/skills/aws-well-architected-review"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/aws-well-architected-review"
+      },
+      "resolved_source": ".agents/skills/aws-well-architected-review",
+      "sha256": "9ee623924c6772e12ce0792922fe749c99382c06a491bb0f2f308f9c68685035",
+      "source": ".agents/skills/aws-well-architected-review"
+    },
+    {
+      "aliases": [],
+      "bytes": 156284,
+      "files": 11,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "babylonjs-engine",
+      "observed_paths": [
+        ".agents/skills/babylonjs-engine",
+        ".claude/skills/babylonjs-engine",
+        ".codex/skills/babylonjs-engine",
+        ".config/opencode/skills/babylonjs-engine",
+        ".gemini/config/skills/babylonjs-engine"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/babylonjs-engine"
+      },
+      "resolved_source": ".agents/skills/babylonjs-engine",
+      "sha256": "43173fe5288e389356d16ee1cc39fffbd8a0680dcb0a77bb2c4e05d08eb34aa6",
+      "source": ".agents/skills/babylonjs-engine"
+    },
+    {
+      "aliases": [],
+      "bytes": 12064,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "banner-design",
+      "observed_paths": [
+        ".agents/skills/banner-design",
+        ".claude/skills/banner-design",
+        ".codex/skills/banner-design",
+        ".config/opencode/skills/banner-design",
+        ".gemini/config/skills/banner-design"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/banner-design"
+      },
+      "resolved_source": ".agents/skills/banner-design",
+      "sha256": "6eb844b3821bed2ce70dd66b0bdb831e5bee8357329bfcd5df2220025fffd2d2",
+      "source": ".agents/skills/banner-design"
+    },
+    {
+      "aliases": [],
+      "bytes": 132242,
+      "files": 8,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "barba-js",
+      "observed_paths": [
+        ".agents/skills/barba-js",
+        ".claude/skills/barba-js",
+        ".codex/skills/barba-js",
+        ".config/opencode/skills/barba-js",
+        ".gemini/config/skills/barba-js"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/barba-js"
+      },
+      "resolved_source": ".agents/skills/barba-js",
+      "sha256": "da7c52f0f42ec2365d6bef2342e886a89fee9a870b8621afdaf451b6e8bca43b",
+      "source": ".agents/skills/barba-js"
+    },
+    {
+      "aliases": [],
+      "bytes": 56703,
+      "files": 17,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "basin",
+      "observed_paths": [
+        ".agents/skills/basin",
+        ".claude/skills/basin",
+        ".codex/skills/basin",
+        ".config/opencode/skills/basin",
+        ".gemini/config/skills/basin"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "a13cdd24fc442c6c522fc41a1f5ee8f9642fd7c0",
+        "skillPath": "skills/basin/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/basin",
+      "sha256": "3b62bb0c10970cddc88974019abd547d39af7ba66ab3f33ef1f7e2dec7ca3a2c",
+      "source": ".agents/skills/basin"
+    },
+    {
+      "aliases": [],
+      "bytes": 83620,
+      "files": 5,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "bencium-controlled-ux-designer",
+      "observed_paths": [
+        ".agents/skills/bencium-controlled-ux-designer",
+        ".claude/skills/bencium-controlled-ux-designer",
+        ".codex/skills/bencium-controlled-ux-designer",
+        ".config/opencode/skills/bencium-controlled-ux-designer",
+        ".gemini/config/skills/bencium-controlled-ux-designer"
+      ],
+      "origin": {
+        "commit": "00261c116a1daa02c7ade19d9ad2a6820a75913a",
+        "kind": "skill-lock",
+        "skillFolderHash": "453278fcdebfb23c9bc6b94d6c2eeb1a6fc5b40b",
+        "skillPath": "bencium-controlled-ux-designer/skills/bencium-controlled-ux-designer/SKILL.md",
+        "source": "bencium/bencium-marketplace",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/bencium/bencium-marketplace.git"
+      },
+      "resolved_source": ".agents/skills/bencium-controlled-ux-designer",
+      "sha256": "3fecab0a3ab63c29ba1a6b82769ad539ae7f304597d788996f8a5eefae987810",
+      "source": ".agents/skills/bencium-controlled-ux-designer"
+    },
+    {
+      "aliases": [],
+      "bytes": 27352,
+      "files": 8,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "blender-web-pipeline",
+      "observed_paths": [
+        ".agents/skills/blender-web-pipeline",
+        ".claude/skills/blender-web-pipeline",
+        ".codex/skills/blender-web-pipeline",
+        ".config/opencode/skills/blender-web-pipeline",
+        ".gemini/config/skills/blender-web-pipeline"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/blender-web-pipeline"
+      },
+      "resolved_source": ".agents/skills/blender-web-pipeline",
+      "sha256": "876e53643e321473c1f4f7a18e8b1155fe4e93e83fe24c0024de2530c05243fd",
+      "source": ".agents/skills/blender-web-pipeline"
+    },
+    {
+      "aliases": [],
+      "bytes": 79470,
+      "files": 8,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "brainstorming",
+      "observed_paths": [
+        ".agents/skills/brainstorming",
+        ".claude/skills/brainstorming",
+        ".codex/skills/brainstorming",
+        ".config/opencode/skills/brainstorming",
+        ".gemini/config/skills/brainstorming"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/brainstorming"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/brainstorming",
+      "sha256": "77c74fcc0cdb455831b3de5270601b163749f600477acaf8edfa32eee24329c4",
+      "source": ".agents/skills/brainstorming"
+    },
+    {
+      "aliases": [],
+      "bytes": 108277,
+      "files": 18,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "brand",
+      "observed_paths": [
+        ".agents/skills/brand",
+        ".claude/skills/brand",
+        ".codex/skills/brand",
+        ".config/opencode/skills/brand",
+        ".gemini/config/skills/brand"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/brand"
+      },
+      "resolved_source": ".agents/skills/brand",
+      "sha256": "eb07812ecceab29f1865ed98b34641633761ff5f15bd3ac25dbbcb873ef2cf70",
+      "source": ".agents/skills/brand"
+    },
+    {
+      "aliases": [],
+      "bytes": 2281,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "browser-verification",
+      "observed_paths": [
+        ".agents/skills/browser-verification",
+        ".claude/skills/browser-verification",
+        ".codex/skills/browser-verification",
+        ".config/opencode/skill-bundles/browser-verification",
+        ".gemini/config/skills/browser-verification"
+      ],
+      "origin": {
+        "kind": "opencode-bundle",
+        "path": ".config/opencode/skill-bundles/browser-verification"
+      },
+      "resolved_source": ".agents/skills/browser-verification",
+      "sha256": "8429ac3f62eb222ccb02fb2d1b263e47670d7d73e9acfb0b4d5f517934c63d72",
+      "source": ".agents/skills/browser-verification"
+    },
+    {
+      "aliases": [],
+      "bytes": 8454,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "built-in-browser",
+      "observed_paths": [
+        ".agents/skills/built-in-browser",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/built-in-browser",
+        ".codex/skills/built-in-browser",
+        ".config/opencode/skills/built-in-browser",
+        ".gemini/config/skills/built-in-browser"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/built-in-browser",
+        "upstream": "anthropic-example"
+      },
+      "resolved_source": ".agents/skills/built-in-browser",
+      "sha256": "78cd9985266ce04229ebaa20d731468a23654ae6dca22eb9d4c3b11f97fc8e0e",
+      "source": ".agents/skills/built-in-browser"
+    },
+    {
+      "aliases": [],
+      "bytes": 10375,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "cf-cli",
+      "observed_paths": [
+        ".agents/skills/cf-cli",
+        ".claude/skills/cf-cli",
+        ".codex/skills/cf-cli",
+        ".config/opencode/skills/cf-cli",
+        ".gemini/config/skills/cf-cli"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "8e399d7a336715d7fbf36b2554c9260591026407",
+        "skillPath": "skills/cf-cli/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/cf-cli",
+      "sha256": "e862726020835bb6bf029aa156b5519bd86b7ecb9cc6f029379fdaf403e5ad16",
+      "source": ".agents/skills/cf-cli"
+    },
+    {
+      "aliases": [],
+      "bytes": 7332,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "chrome-browser",
+      "observed_paths": [
+        ".agents/skills/chrome-browser",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/chrome-browser",
+        ".codex/skills/chrome-browser",
+        ".config/opencode/skills/chrome-browser",
+        ".gemini/config/skills/chrome-browser"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/chrome-browser",
+        "upstream": "anthropic-example"
+      },
+      "resolved_source": ".agents/skills/chrome-browser",
+      "sha256": "f5b08a1c6bc4a151543b21324deba1c6dc4354f9d12eb15516be79be0e4bb2fa",
+      "source": ".agents/skills/chrome-browser"
+    },
+    {
+      "aliases": [],
+      "bytes": 298097,
+      "files": 130,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "cloudflare",
+      "observed_paths": [
+        ".agents/skills/cloudflare",
+        ".claude/skills/cloudflare",
+        ".codex/skills/cloudflare",
+        ".config/opencode/skills/cloudflare",
+        ".gemini/config/skills/cloudflare"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "4b5c0f2626911f5f97bacfaec57832337941ad54",
+        "skillPath": "skills/cloudflare/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/cloudflare",
+      "sha256": "5f833222070b01ec388ea3b5c116c3d376466294eb11fdbb00ede2849ceb55e9",
+      "source": ".agents/skills/cloudflare"
+    },
+    {
+      "aliases": [],
+      "bytes": 8982,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "cloudflare-app-bootstrap",
+      "observed_paths": [
+        ".agents/skills/cloudflare-app-bootstrap",
+        ".claude/skills/cloudflare-app-bootstrap",
+        ".codex/skills/cloudflare-app-bootstrap",
+        ".config/opencode/skills/cloudflare-app-bootstrap",
+        ".gemini/config/skills/cloudflare-app-bootstrap"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "d4aa8e9b65f11fb57fc553530be846bc283c018c",
+        "skillPath": "skills/cloudflare-app-bootstrap/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/cloudflare-app-bootstrap",
+      "sha256": "32b1e608f05f372a6c934bbe56d6cca1b4ffa892aa19b027c182696182b57f08",
+      "source": ".agents/skills/cloudflare-app-bootstrap"
+    },
+    {
+      "aliases": [],
+      "bytes": 34701,
+      "files": 7,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "cloudflare-email-service",
+      "observed_paths": [
+        ".agents/skills/cloudflare-email-service",
+        ".claude/skills/cloudflare-email-service",
+        ".codex/skills/cloudflare-email-service",
+        ".config/opencode/skills/cloudflare-email-service",
+        ".gemini/config/skills/cloudflare-email-service"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "1ac66e9f133725e72cd1bef2bc2b5e75e802fc91",
+        "skillPath": "skills/cloudflare-email-service/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/cloudflare-email-service",
+      "sha256": "e48e697ed6bf7b72b8f4fdab6ae214aa3bcd552bd41985b756c3961c37355fd0",
+      "source": ".agents/skills/cloudflare-email-service"
+    },
+    {
+      "aliases": [],
+      "bytes": 29295,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "cloudflare-one",
+      "observed_paths": [
+        ".agents/skills/cloudflare-one",
+        ".claude/skills/cloudflare-one",
+        ".codex/skills/cloudflare-one",
+        ".config/opencode/skills/cloudflare-one",
+        ".gemini/config/skills/cloudflare-one"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "55ec81e0b6e4c26906b03c763270ee7367f2d612",
+        "skillPath": "skills/cloudflare-one/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/cloudflare-one",
+      "sha256": "4dc809796b0305e3d399474b0c056d2298edce5c1031f97b8f9ae41fec3ebd8c",
+      "source": ".agents/skills/cloudflare-one"
+    },
+    {
+      "aliases": [],
+      "bytes": 15514,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "cloudflare-one-migrations",
+      "observed_paths": [
+        ".agents/skills/cloudflare-one-migrations",
+        ".claude/skills/cloudflare-one-migrations",
+        ".codex/skills/cloudflare-one-migrations",
+        ".config/opencode/skills/cloudflare-one-migrations",
+        ".gemini/config/skills/cloudflare-one-migrations"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "c273db61b4290755f6a4c31b01c63d8e0a991a86",
+        "skillPath": "skills/cloudflare-one-migrations/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/cloudflare-one-migrations",
+      "sha256": "680d140c48e9128421b4e4c7d9441d4fbfd0cc681e1cac93181f8603d338d5c9",
+      "source": ".agents/skills/cloudflare-one-migrations"
+    },
+    {
+      "aliases": [],
+      "bytes": 14436,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "computer-use",
+      "observed_paths": [
+        ".agents/skills/computer-use",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/computer-use",
+        ".codex/skills/computer-use",
+        ".config/opencode/skills/computer-use",
+        ".gemini/config/skills/computer-use"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/computer-use",
+        "upstream": "anthropic-example"
+      },
+      "resolved_source": ".agents/skills/computer-use",
+      "sha256": "8ac3cb9b6d70940afef711564180c3bfca63aedaf40b2d711959748b7ebd6b04",
+      "source": ".agents/skills/computer-use"
+    },
+    {
+      "aliases": [],
+      "bytes": 59645,
+      "files": 4,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "context-compression",
+      "observed_paths": [
+        ".agents/skills/context-compression",
+        ".claude/skills/context-compression",
+        ".codex/skills/context-compression",
+        ".config/opencode/skills/context-compression",
+        ".gemini/config/skills/context-compression"
+      ],
+      "origin": {
+        "commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "kind": "skill-lock",
+        "skillFolderHash": "a691aa037829ef26e569b5c9adc736f1c2aff46c",
+        "skillPath": "skills/context-compression/SKILL.md",
+        "source": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git"
+      },
+      "resolved_source": ".agents/skills/context-compression",
+      "sha256": "52695123209919ced5b3affcf15df9883120f397b99474b64677f9ddfac5a22d",
+      "source": ".agents/skills/context-compression"
+    },
+    {
+      "aliases": [],
+      "bytes": 51639,
+      "files": 3,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "context-degradation",
+      "observed_paths": [
+        ".agents/skills/context-degradation",
+        ".claude/skills/context-degradation",
+        ".codex/skills/context-degradation",
+        ".config/opencode/skills/context-degradation",
+        ".gemini/config/skills/context-degradation"
+      ],
+      "origin": {
+        "commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "kind": "skill-lock",
+        "skillFolderHash": "89b9681b3c50b105a580972a42f113e5d53535d2",
+        "skillPath": "skills/context-degradation/SKILL.md",
+        "source": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git"
+      },
+      "resolved_source": ".agents/skills/context-degradation",
+      "sha256": "6016e962dc04d4d1152defe6c70a1c8200dc9dda49e7eeb5fc4f019ddd21f612",
+      "source": ".agents/skills/context-degradation"
+    },
+    {
+      "aliases": [],
+      "bytes": 43332,
+      "files": 3,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "context-fundamentals",
+      "observed_paths": [
+        ".agents/skills/context-fundamentals",
+        ".claude/skills/context-fundamentals",
+        ".codex/skills/context-fundamentals",
+        ".config/opencode/skills/context-fundamentals",
+        ".gemini/config/skills/context-fundamentals"
+      ],
+      "origin": {
+        "commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "kind": "skill-lock",
+        "skillFolderHash": "620b32f1c49fc16bd3782560139f5d9ebfee7819",
+        "skillPath": "skills/context-fundamentals/SKILL.md",
+        "source": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git"
+      },
+      "resolved_source": ".agents/skills/context-fundamentals",
+      "sha256": "1c65e376b4bc7448be19d81726bfea1d75029cd3c59bb01e68a120df9abfc496",
+      "source": ".agents/skills/context-fundamentals"
+    },
+    {
+      "aliases": [],
+      "bytes": 45375,
+      "files": 3,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "context-optimization",
+      "observed_paths": [
+        ".agents/skills/context-optimization",
+        ".claude/skills/context-optimization",
+        ".codex/skills/context-optimization",
+        ".config/opencode/skills/context-optimization",
+        ".gemini/config/skills/context-optimization"
+      ],
+      "origin": {
+        "commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "kind": "skill-lock",
+        "skillFolderHash": "73f5ba47d74e6a6272c5cde89691394c15ad923e",
+        "skillPath": "skills/context-optimization/SKILL.md",
+        "source": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git"
+      },
+      "resolved_source": ".agents/skills/context-optimization",
+      "sha256": "d846e173138ed5c1cad31ae5b9d2b17b6a334680b5972d96064f651ee65d3e54",
+      "source": ".agents/skills/context-optimization"
+    },
+    {
+      "aliases": [],
+      "bytes": 31688,
+      "files": 4,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "cursor-rig",
+      "observed_paths": [
+        ".agents/skills/cursor-rig",
+        ".claude/skills/cursor-rig",
+        ".codex/skills/cursor-rig",
+        ".config/opencode/skills/cursor-rig",
+        ".gemini/config/skills/cursor-rig"
+      ],
+      "origin": {
+        "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+        "kind": "skill-lock",
+        "skillFolderHash": "e6eba7691a6cc28a13c390f600a55ffcbd83a4b0",
+        "skillPath": "skills/cursor-rig/SKILL.md",
+        "source": "Moh4696/open-3d-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
+      },
+      "resolved_source": ".agents/skills/cursor-rig",
+      "sha256": "ed35391e25e23b71d3764973f9619221599f03ebdc88221fea16d3d64a6def98",
+      "source": ".agents/skills/cursor-rig"
+    },
+    {
+      "aliases": [],
+      "bytes": 23522,
+      "files": 3,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "deep-research",
+      "observed_paths": [
+        ".agents/skills/deep-research",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/deep-research",
+        ".codex/skills/deep-research",
+        ".config/opencode/skills/deep-research",
+        ".gemini/config/skills/deep-research"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/deep-research",
+        "upstream": "anthropic-example"
+      },
+      "resolved_source": ".agents/skills/deep-research",
+      "sha256": "a10ff6ced6c80e688da146ae718c902a2ea3c2393542a30af5bfa39c07bd1a83",
+      "source": ".agents/skills/deep-research"
+    },
+    {
+      "aliases": [],
+      "bytes": 9721,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "deploy-to-vercel",
+      "observed_paths": [
+        ".agents/skills/deploy-to-vercel",
+        ".claude/skills/deploy-to-vercel",
+        ".codex/skills/deploy-to-vercel",
+        ".config/opencode/skills/deploy-to-vercel",
+        ".gemini/config/skills/deploy-to-vercel"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/deploy-to-vercel"
+      },
+      "resolved_source": ".agents/skills/deploy-to-vercel",
+      "sha256": "fb8fab9f8f9e54fc9116efb50cf589e0d9b3e9a9c1bac894b78dceefab760e9d",
+      "source": ".agents/skills/deploy-to-vercel"
+    },
+    {
+      "aliases": [],
+      "bytes": 303319,
+      "files": 40,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "design",
+      "observed_paths": [
+        ".agents/skills/design",
+        ".claude/skills/design",
+        ".codex/skills/design",
+        ".config/opencode/skills/design",
+        ".gemini/config/skills/design"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/design"
+      },
+      "resolved_source": ".agents/skills/design",
+      "sha256": "9140d828f65a5e441113f4a89ef492d1da34bc47f0e463293c6ecd9f318dec8c",
+      "source": ".agents/skills/design"
+    },
+    {
+      "aliases": [],
+      "bytes": 185332,
+      "files": 28,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "design-system",
+      "observed_paths": [
+        ".agents/skills/design-system",
+        ".claude/skills/design-system",
+        ".codex/skills/design-system",
+        ".config/opencode/skills/design-system",
+        ".gemini/config/skills/design-system"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/design-system"
+      },
+      "resolved_source": ".agents/skills/design-system",
+      "sha256": "1b9542bd76eb9623db1c05e98e87ed822e6aefc820c61602029540ca78de78f9",
+      "source": ".agents/skills/design-system"
+    },
+    {
+      "aliases": [],
+      "bytes": 41699,
+      "files": 20,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "diagnosing-superpowers",
+      "observed_paths": [
+        ".agents/skills/diagnosing-superpowers",
+        ".claude/skills/diagnosing-superpowers",
+        ".codex/skills/diagnosing-superpowers",
+        ".config/opencode/skills/diagnosing-superpowers",
+        ".gemini/config/skills/diagnosing-superpowers"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/diagnosing-superpowers"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/diagnosing-superpowers",
+      "sha256": "e11b56ca34c59fc9c344e42c0cfb105db305bbca453a9b35df51e130df837ef5",
+      "source": ".agents/skills/diagnosing-superpowers"
+    },
+    {
+      "aliases": [],
+      "bytes": 6078,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "dispatching-parallel-agents",
+      "observed_paths": [
+        ".agents/skills/dispatching-parallel-agents",
+        ".claude/skills/dispatching-parallel-agents",
+        ".codex/skills/dispatching-parallel-agents",
+        ".config/opencode/skills/dispatching-parallel-agents",
+        ".gemini/config/skills/dispatching-parallel-agents"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/dispatching-parallel-agents"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/dispatching-parallel-agents",
+      "sha256": "124627442ed128125c82a4caab2408ba00c8b45bc4602aa51b55352148f0c147",
+      "source": ".agents/skills/dispatching-parallel-agents"
+    },
+    {
+      "aliases": [],
+      "bytes": 1249,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "docs",
+      "observed_paths": [
+        ".agents/skills/docs",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/docs",
+        ".codex/skills/docs",
+        ".config/opencode/skills/docs",
+        ".gemini/config/skills/docs"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/docs",
+        "upstream": "anthropic-example"
+      },
+      "resolved_source": ".agents/skills/docs",
+      "sha256": "7126d78ae338750eff02606ca5f074fe9a73038edf33c2981a1200b95b9a6f30",
+      "source": ".agents/skills/docs"
+    },
+    {
+      "aliases": [],
+      "bytes": 1170130,
+      "files": 62,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "docx",
+      "observed_paths": [
+        ".agents/skills/docx",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/docx",
+        ".codex/skills/docx",
+        ".config/opencode/skills/docx",
+        ".gemini/config/skills/docx"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/docx",
+        "upstream": "anthropic"
+      },
+      "resolved_source": ".agents/skills/docx",
+      "sha256": "51f91fbc764095aa65af49ad63728050eb7b68c633ee074cf8d207e4bee6829a",
+      "skipped_files": [
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/docx: skipped_dir scripts/office/helpers/__pycache__",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/docx: skipped_dir scripts/office/validators/__pycache__"
+      ],
+      "source": ".agents/skills/docx"
+    },
+    {
+      "aliases": [],
+      "bytes": 22424,
+      "files": 5,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "durable-objects",
+      "observed_paths": [
+        ".agents/skills/durable-objects",
+        ".claude/skills/durable-objects",
+        ".codex/skills/durable-objects",
+        ".config/opencode/skills/durable-objects",
+        ".gemini/config/skills/durable-objects"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "d6a4d7ccb05288d44da0cfc27ce13976bdf44df9",
+        "skillPath": "skills/durable-objects/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/durable-objects",
+      "sha256": "749073cc75509a2b4ab5fba90e9182b0d6c547a5da9667ea5eac57e0e18b0d1c",
+      "source": ".agents/skills/durable-objects"
+    },
+    {
+      "aliases": [],
+      "bytes": 21449,
+      "files": 3,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "executing-plans",
+      "observed_paths": [
+        ".agents/skills/executing-plans",
+        ".claude/skills/executing-plans",
+        ".codex/skills/executing-plans",
+        ".config/opencode/skills/executing-plans",
+        ".gemini/config/skills/executing-plans"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/executing-plans"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/executing-plans",
+      "sha256": "c9d68c5b36e4c701eb59271f0bec440e4396b79b7492bfd779931fc4863fd866",
+      "source": ".agents/skills/executing-plans"
+    },
+    {
+      "aliases": [],
+      "bytes": 31433,
+      "files": 5,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "exploded-view",
+      "observed_paths": [
+        ".agents/skills/exploded-view",
+        ".claude/skills/exploded-view",
+        ".codex/skills/exploded-view",
+        ".config/opencode/skills/exploded-view",
+        ".gemini/config/skills/exploded-view"
+      ],
+      "origin": {
+        "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+        "kind": "skill-lock",
+        "skillFolderHash": "b035f7a1571eee24f2ee7f3c64bc1d85ef81bf04",
+        "skillPath": "skills/exploded-view/SKILL.md",
+        "source": "Moh4696/open-3d-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
+      },
+      "resolved_source": ".agents/skills/exploded-view",
+      "sha256": "bc230dc4d2aff40509d03057d0ef1e6a445099b9466ecfc7359d2f485ca6f035",
+      "source": ".agents/skills/exploded-view"
+    },
+    {
+      "aliases": [],
+      "bytes": 7781,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "finishing-a-development-branch",
+      "observed_paths": [
+        ".agents/skills/finishing-a-development-branch",
+        ".claude/skills/finishing-a-development-branch",
+        ".codex/skills/finishing-a-development-branch",
+        ".config/opencode/skills/finishing-a-development-branch",
+        ".gemini/config/skills/finishing-a-development-branch"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/finishing-a-development-branch"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/finishing-a-development-branch",
+      "sha256": "d5e5e5d96b3051ba8c9fc799263b8130c1562e4794736fce067b889a3a68cedc",
+      "source": ".agents/skills/finishing-a-development-branch"
+    },
+    {
+      "aliases": [],
+      "bytes": 11272,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "flagship",
+      "observed_paths": [
+        ".agents/skills/flagship",
+        ".claude/skills/flagship",
+        ".codex/skills/flagship",
+        ".config/opencode/skills/flagship",
+        ".gemini/config/skills/flagship"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "ba24f1815e225dd90aeeb32e5f1eac8378d667df",
+        "skillPath": "skills/flagship/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/flagship",
+      "sha256": "6f8f2b4b3ca83b45a1d16cfa618a789108a374d6add7daefc87fd54332b990e4",
+      "source": ".agents/skills/flagship"
+    },
+    {
+      "aliases": [],
+      "bytes": 28982,
+      "files": 5,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "frame-capture",
+      "observed_paths": [
+        ".agents/skills/frame-capture",
+        ".claude/skills/frame-capture",
+        ".codex/skills/frame-capture",
+        ".config/opencode/skills/frame-capture",
+        ".gemini/config/skills/frame-capture"
+      ],
+      "origin": {
+        "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+        "kind": "skill-lock",
+        "skillFolderHash": "b49c88ee5f0c8918397c0362a62126e1f9a94b73",
+        "skillPath": "skills/frame-capture/SKILL.md",
+        "source": "Moh4696/open-3d-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
+      },
+      "resolved_source": ".agents/skills/frame-capture",
+      "sha256": "4d9a9a7f459c8583c88e2bbecf7ee520f9b47202d0d10e26795639cb84219ec5",
+      "source": ".agents/skills/frame-capture"
+    },
+    {
+      "aliases": [],
+      "bytes": 8860,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "frameworks-on-cloudflare",
+      "observed_paths": [
+        ".agents/skills/frameworks-on-cloudflare",
+        ".claude/skills/frameworks-on-cloudflare",
+        ".codex/skills/frameworks-on-cloudflare",
+        ".config/opencode/skills/frameworks-on-cloudflare",
+        ".gemini/config/skills/frameworks-on-cloudflare"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "1da6d86ef39cbdbb9be887c7bb178222262996f1",
+        "skillPath": "skills/frameworks-on-cloudflare/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/frameworks-on-cloudflare",
+      "sha256": "3352f6e98239ba3b3054f4ad0712dd2757dc2422308e5d215f0817fa576e2cca",
+      "source": ".agents/skills/frameworks-on-cloudflare"
+    },
+    {
+      "aliases": [],
+      "bytes": 19564,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "frontend-design",
+      "observed_paths": [
+        ".agents/skills/frontend-design",
+        ".claude/skills/frontend-design",
+        ".codex/skills/frontend-design",
+        ".config/opencode/skill-bundles/frontend-design",
+        ".config/opencode/skills/frontend-design",
+        ".gemini/config/skills/frontend-design"
+      ],
+      "origin": {
+        "kind": "opencode-bundle",
+        "path": ".config/opencode/skill-bundles/frontend-design"
+      },
+      "resolved_source": ".config/opencode/skill-bundles/frontend-design",
+      "sha256": "253302f9b68793e28a97000de1e299af457308a35b36911e628f5f70f9487359",
+      "source": ".agents/skills/frontend-design"
+    },
+    {
+      "aliases": [],
+      "bytes": 81353,
+      "files": 15,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "frontend-motion-graphics",
+      "observed_paths": [
+        ".agents/skills/frontend-motion-graphics",
+        ".claude/skills/frontend-motion-graphics",
+        ".codex/skills/frontend-motion-graphics",
+        ".config/opencode/skill-bundles/frontend-motion-graphics",
+        ".gemini/config/skills/frontend-motion-graphics"
+      ],
+      "origin": {
+        "kind": "opencode-bundle",
+        "path": ".config/opencode/skill-bundles/frontend-motion-graphics"
+      },
+      "resolved_source": ".agents/skills/frontend-motion-graphics",
+      "sha256": "e7c90dbbadfd948bf0e75b972f5ca4babe7b9e70a72d92b0fc45554ccbc6a912",
+      "source": ".agents/skills/frontend-motion-graphics"
+    },
+    {
+      "aliases": [],
+      "bytes": 120496,
+      "files": 20,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "full-stack-web",
+      "observed_paths": [
+        ".agents/skills/full-stack-web",
+        ".claude/skills/full-stack-web",
+        ".codex/skills/full-stack-web",
+        ".config/opencode/skill-bundles/full-stack-web",
+        ".gemini/config/skills/full-stack-web"
+      ],
+      "origin": {
+        "kind": "opencode-bundle",
+        "path": ".config/opencode/skill-bundles/full-stack-web"
+      },
+      "resolved_source": ".agents/skills/full-stack-web",
+      "sha256": "d49c583318647179c769f29011bc5c846f53169ba77cd1fd9d8baef2ffbd56d8",
+      "source": ".agents/skills/full-stack-web"
+    },
+    {
+      "aliases": [],
+      "bytes": 7486,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "gateway-workers",
+      "observed_paths": [
+        ".agents/skills/gateway-workers",
+        ".claude/skills/gateway-workers",
+        ".codex/skills/gateway-workers",
+        ".config/opencode/skills/gateway-workers",
+        ".gemini/config/skills/gateway-workers"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "6681de825f02298be8650c632bbe0ebe88648868",
+        "skillPath": "skills/gateway-workers/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/gateway-workers",
+      "sha256": "b97e4d397b007cbd82f1817272f8aca0bbd66dc77b5b7ddbcbf2d91ac35f0a0a",
+      "source": ".agents/skills/gateway-workers"
+    },
+    {
+      "aliases": [],
+      "bytes": 225017,
+      "files": 9,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "google-workspace",
+      "observed_paths": [
+        ".agents/skills/google-workspace",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/google-workspace",
+        ".codex/skills/google-workspace",
+        ".config/opencode/skills/google-workspace",
+        ".gemini/config/skills/google-workspace"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/google-workspace",
+        "upstream": "anthropic-example"
+      },
+      "resolved_source": ".agents/skills/google-workspace",
+      "sha256": "e93b37f8305470ad225729c201d9676dd40d6761b8d57f9f5696dcb937d688e7",
+      "source": ".agents/skills/google-workspace"
+    },
+    {
+      "aliases": [],
+      "bytes": 102912,
+      "files": 10,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "graphify",
+      "observed_paths": [
+        ".agents/skills/graphify",
+        ".claude/skills/graphify",
+        ".codex/skills/graphify",
+        ".config/opencode/skills/graphify"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/graphify"
+      },
+      "resolved_source": ".agents/skills/graphify",
+      "sha256": "81520deacc06d94f50d5833241957edf4a12019bafbad658e3f524aee6c7bc47",
+      "source": ".agents/skills/graphify"
+    },
+    {
+      "aliases": [],
+      "bytes": 3852,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "graphify-local",
+      "observed_paths": [
+        ".agents/skills/graphify-local",
+        ".claude/skills/graphify-local",
+        ".codex/skills/graphify-local",
+        ".config/opencode/skill-bundles/graphify-local",
+        ".gemini/config/skills/graphify-local"
+      ],
+      "origin": {
+        "kind": "opencode-bundle",
+        "path": ".config/opencode/skill-bundles/graphify-local"
+      },
+      "resolved_source": ".agents/skills/graphify-local",
+      "sha256": "e467995f079958c862a016ac90201a4af510d908db2883b42dd6258f545ea6c8",
+      "source": ".agents/skills/graphify-local"
+    },
+    {
+      "aliases": [],
+      "bytes": 163049,
+      "files": 12,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "gsap-scrolltrigger",
+      "observed_paths": [
+        ".agents/skills/gsap-scrolltrigger",
+        ".claude/skills/gsap-scrolltrigger",
+        ".codex/skills/gsap-scrolltrigger",
+        ".config/opencode/skills/gsap-scrolltrigger",
+        ".gemini/config/skills/gsap-scrolltrigger"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/gsap-scrolltrigger"
+      },
+      "resolved_source": ".agents/skills/gsap-scrolltrigger",
+      "sha256": "01abddb9ce26489830d433985c05088e6ad0f6f2977a8def14e1a2de4037e970",
+      "source": ".agents/skills/gsap-scrolltrigger"
+    },
+    {
+      "aliases": [],
+      "bytes": 10679,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "import-memory",
+      "observed_paths": [
+        ".agents/skills/import-memory",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/import-memory",
+        ".codex/skills/import-memory",
+        ".config/opencode/skills/import-memory",
+        ".gemini/config/skills/import-memory"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/import-memory",
+        "upstream": "anthropic-example"
+      },
+      "resolved_source": ".agents/skills/import-memory",
+      "sha256": "125661d740cddadafa3efce48ddae3ce113e18d491cd6fbbdaa1d7cc3f035203",
+      "source": ".agents/skills/import-memory"
+    },
+    {
+      "aliases": [],
+      "bytes": 2879514,
+      "files": 144,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt",
+        "THIRD_PARTY_NOTICES.txt",
+        "phosphor/LICENSE",
+        "profiles/FONTS-LICENSE.txt"
+      ],
+      "name": "iphone-widget-builder",
+      "observed_paths": [
+        ".agents/skills/iphone-widget-builder",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/iphone-widget-builder",
+        ".codex/skills/iphone-widget-builder",
+        ".config/opencode/skills/iphone-widget-builder",
+        ".gemini/config/skills/iphone-widget-builder"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/iphone-widget-builder",
+        "upstream": "anthropic-example"
+      },
+      "resolved_source": ".agents/skills/iphone-widget-builder",
+      "sha256": "caa4499e27fcfa867ea885bef24c9759c5e65d01bdcebe3e7026dd0aca308f80",
+      "source": ".agents/skills/iphone-widget-builder"
+    },
+    {
+      "aliases": [],
+      "bytes": 5365,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "k2",
+      "observed_paths": [
+        ".agents/skills/k2",
+        ".claude/skills/k2",
+        ".codex/skills/k2",
+        ".config/opencode/skills/k2",
+        ".gemini/config/skills/k2"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "2b53e7f1213b9c722b6919db291ffe6e209262a3",
+        "skillPath": "skills/k2/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/k2",
+      "sha256": "0d06acbcaca5b32ac43bffcfd69761e14f97de2d67155c4299a8ca67ca3b0ffc",
+      "source": ".agents/skills/k2"
+    },
+    {
+      "aliases": [],
+      "bytes": 121666,
+      "files": 9,
+      "harnesses": [
+        "agents",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "launch-with-aws",
+      "observed_paths": [
+        ".agents/skills/launch-with-aws",
+        ".codex/skills/launch-with-aws",
+        ".config/opencode/skills/launch-with-aws",
+        ".gemini/config/skills/launch-with-aws"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/launch-with-aws"
+      },
+      "resolved_source": ".agents/skills/launch-with-aws",
+      "sha256": "4510155d53fa56df84b03ca7f3d3221eba8c8756a3b25ea1de681d34dd108e44",
+      "source": ".agents/skills/launch-with-aws"
+    },
+    {
+      "aliases": [],
+      "bytes": 183181,
+      "files": 11,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "lightweight-3d-effects",
+      "observed_paths": [
+        ".agents/skills/lightweight-3d-effects",
+        ".claude/skills/lightweight-3d-effects",
+        ".codex/skills/lightweight-3d-effects",
+        ".config/opencode/skills/lightweight-3d-effects",
+        ".gemini/config/skills/lightweight-3d-effects"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/lightweight-3d-effects"
+      },
+      "resolved_source": ".agents/skills/lightweight-3d-effects",
+      "sha256": "63d24a27e86b3bc7ea27b975ce03b54648283c3d1fcb5c4c43793bcd86e7f169",
+      "source": ".agents/skills/lightweight-3d-effects"
+    },
+    {
+      "aliases": [],
+      "bytes": 83431,
+      "files": 10,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "locomotive-scroll",
+      "observed_paths": [
+        ".agents/skills/locomotive-scroll",
+        ".claude/skills/locomotive-scroll",
+        ".codex/skills/locomotive-scroll",
+        ".config/opencode/skills/locomotive-scroll",
+        ".gemini/config/skills/locomotive-scroll"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/locomotive-scroll"
+      },
+      "resolved_source": ".agents/skills/locomotive-scroll",
+      "sha256": "352fad4a3bb81a7aeabd9993741e9ebc559f172cdb71e5cac21c4c19c1cf3023",
+      "source": ".agents/skills/locomotive-scroll"
+    },
+    {
+      "aliases": [],
+      "bytes": 65207,
+      "files": 7,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "lottie-animations",
+      "observed_paths": [
+        ".agents/skills/lottie-animations",
+        ".claude/skills/lottie-animations",
+        ".codex/skills/lottie-animations",
+        ".config/opencode/skills/lottie-animations",
+        ".gemini/config/skills/lottie-animations"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/lottie-animations"
+      },
+      "resolved_source": ".agents/skills/lottie-animations",
+      "sha256": "efc188172749bd6d4708f7aa61b1e48d107414458caaa7d6fd934c6a2ad1b4d7",
+      "source": ".agents/skills/lottie-animations"
+    },
+    {
+      "aliases": [],
+      "bytes": 154574,
+      "files": 8,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "modern-web-design",
+      "observed_paths": [
+        ".agents/skills/modern-web-design",
+        ".claude/skills/modern-web-design",
+        ".codex/skills/modern-web-design",
+        ".config/opencode/skills/modern-web-design",
+        ".gemini/config/skills/modern-web-design"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/modern-web-design"
+      },
+      "resolved_source": ".agents/skills/modern-web-design",
+      "sha256": "182ab52d844eb41e899ca7ae744e3f1b0092ba01687a6de35aa48ca2b3d5eb98",
+      "source": ".agents/skills/modern-web-design"
+    },
+    {
+      "aliases": [],
+      "bytes": 40742,
+      "files": 3,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "morning",
+      "observed_paths": [
+        ".agents/skills/morning",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/morning",
+        ".codex/skills/morning",
+        ".config/opencode/skills/morning",
+        ".gemini/config/skills/morning"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/morning",
+        "upstream": "anthropic-example"
+      },
+      "resolved_source": ".agents/skills/morning",
+      "sha256": "99d9e2588e4f93a2d6bec7058406657d4345f4c7cf3262aa07296b1ea5ef5b28",
+      "source": ".agents/skills/morning"
+    },
+    {
+      "aliases": [],
+      "bytes": 15387,
+      "files": 4,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "motion-assets",
+      "observed_paths": [
+        ".agents/skills/motion-assets",
+        ".claude/skills/motion-assets",
+        ".codex/skills/motion-assets",
+        ".config/opencode/skills/motion-assets",
+        ".gemini/config/skills/motion-assets"
+      ],
+      "origin": {
+        "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+        "kind": "skill-lock",
+        "skillFolderHash": "77b0c0e4e93f6b9b7908d5610c0d151386fa4f37",
+        "skillPath": "skills/motion-assets/SKILL.md",
+        "source": "Moh4696/open-3d-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
+      },
+      "resolved_source": ".agents/skills/motion-assets",
+      "sha256": "3b9ca4d685db966701d74f3a1b77938ffc74d317aeb9f568e2af56626d321039",
+      "source": ".agents/skills/motion-assets"
+    },
+    {
+      "aliases": [],
+      "bytes": 162685,
+      "files": 15,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "motion-framer",
+      "observed_paths": [
+        ".agents/skills/motion-framer",
+        ".claude/skills/motion-framer",
+        ".codex/skills/motion-framer",
+        ".config/opencode/skills/motion-framer",
+        ".gemini/config/skills/motion-framer"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/motion-framer"
+      },
+      "resolved_source": ".agents/skills/motion-framer",
+      "sha256": "5ea0675374e225e9522f69f35d8c8c43040c04502e36659d08ea2444921b7338",
+      "source": ".agents/skills/motion-framer"
+    },
+    {
+      "aliases": [],
+      "bytes": 58429,
+      "files": 7,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "neon",
+      "observed_paths": [
+        ".agents/skills/neon",
+        ".claude/skills/neon",
+        ".codex/skills/neon",
+        ".config/opencode/skills/neon",
+        ".gemini/config/skills/neon"
+      ],
+      "origin": {
+        "commit": "d3601d9e1f9398b96a1ee25047bafba5f04199eb",
+        "kind": "skill-lock",
+        "skillFolderHash": "c3204247d08c8f0d80f681acb84ae21222bc76a5",
+        "skillPath": "skills/neon/SKILL.md",
+        "source": "neondatabase/agent-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
+      },
+      "resolved_source": ".agents/skills/neon",
+      "sha256": "13573ab9f718ae749e0c880a7b82b2c4b896e92e3e9de58b1bd0ced71d25be4a",
+      "source": ".agents/skills/neon"
+    },
+    {
+      "aliases": [],
+      "bytes": 24997,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "neon-ai-gateway",
+      "observed_paths": [
+        ".agents/skills/neon-ai-gateway",
+        ".claude/skills/neon-ai-gateway",
+        ".codex/skills/neon-ai-gateway",
+        ".config/opencode/skills/neon-ai-gateway",
+        ".gemini/config/skills/neon-ai-gateway"
+      ],
+      "origin": {
+        "commit": "d3601d9e1f9398b96a1ee25047bafba5f04199eb",
+        "kind": "skill-lock",
+        "skillFolderHash": "2441f0961546d83b3f3458f877db2147cc7f1c8e",
+        "skillPath": "skills/neon-ai-gateway/SKILL.md",
+        "source": "neondatabase/agent-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
+      },
+      "resolved_source": ".agents/skills/neon-ai-gateway",
+      "sha256": "f51b9b1597790ea4ede328255e4d90140661300fb51287f3408e7392ffc3dbad",
+      "source": ".agents/skills/neon-ai-gateway"
+    },
+    {
+      "aliases": [],
+      "bytes": 42638,
+      "files": 4,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "neon-auth",
+      "observed_paths": [
+        ".agents/skills/neon-auth",
+        ".claude/skills/neon-auth",
+        ".codex/skills/neon-auth",
+        ".config/opencode/skills/neon-auth",
+        ".gemini/config/skills/neon-auth"
+      ],
+      "origin": {
+        "commit": "d3601d9e1f9398b96a1ee25047bafba5f04199eb",
+        "kind": "skill-lock",
+        "skillFolderHash": "1673f10e66fe2fdb3092391f7fb8064132c5ae3b",
+        "skillPath": "skills/neon-auth/SKILL.md",
+        "source": "neondatabase/agent-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
+      },
+      "resolved_source": ".agents/skills/neon-auth",
+      "sha256": "47832224cc918828b486f91875383aa4d4d6be0b9db645a4166b8919704e05e6",
+      "source": ".agents/skills/neon-auth"
+    },
+    {
+      "aliases": [],
+      "bytes": 141806,
+      "files": 9,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "neon-functions",
+      "observed_paths": [
+        ".agents/skills/neon-functions",
+        ".claude/skills/neon-functions",
+        ".codex/skills/neon-functions",
+        ".config/opencode/skills/neon-functions",
+        ".gemini/config/skills/neon-functions"
+      ],
+      "origin": {
+        "commit": "d3601d9e1f9398b96a1ee25047bafba5f04199eb",
+        "kind": "skill-lock",
+        "skillFolderHash": "4c901065cab88dcfba37eaa56e3d2bc5e61277f7",
+        "skillPath": "skills/neon-functions/SKILL.md",
+        "source": "neondatabase/agent-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
+      },
+      "resolved_source": ".agents/skills/neon-functions",
+      "sha256": "eca777f83135af76dba8ac83428fa2bf7f5f368c76adec78f38458d055bf05d7",
+      "source": ".agents/skills/neon-functions"
+    },
+    {
+      "aliases": [],
+      "bytes": 15142,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "neon-object-storage",
+      "observed_paths": [
+        ".agents/skills/neon-object-storage",
+        ".claude/skills/neon-object-storage",
+        ".codex/skills/neon-object-storage",
+        ".config/opencode/skills/neon-object-storage",
+        ".gemini/config/skills/neon-object-storage"
+      ],
+      "origin": {
+        "commit": "d3601d9e1f9398b96a1ee25047bafba5f04199eb",
+        "kind": "skill-lock",
+        "skillFolderHash": "f6d621aa797c0ceb2479f8a95cc690d12ae381b2",
+        "skillPath": "skills/neon-object-storage/SKILL.md",
+        "source": "neondatabase/agent-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
+      },
+      "resolved_source": ".agents/skills/neon-object-storage",
+      "sha256": "9e35b1446726981d96ad10a6b849b9d3780068d3ca08714fd9443c234e1f2c31",
+      "source": ".agents/skills/neon-object-storage"
+    },
+    {
+      "aliases": [],
+      "bytes": 80745,
+      "files": 7,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "neon-postgres",
+      "observed_paths": [
+        ".agents/skills/neon-postgres",
+        ".claude/skills/neon-postgres",
+        ".codex/skills/neon-postgres",
+        ".config/opencode/skills/neon-postgres",
+        ".gemini/config/skills/neon-postgres"
+      ],
+      "origin": {
+        "commit": "d3601d9e1f9398b96a1ee25047bafba5f04199eb",
+        "kind": "skill-lock",
+        "skillFolderHash": "1dc66b5d1beecf66408539451db33e3899c600ad",
+        "skillPath": "skills/neon-postgres/SKILL.md",
+        "source": "neondatabase/agent-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
+      },
+      "resolved_source": ".agents/skills/neon-postgres",
+      "sha256": "5c850463c9777848deac3ec4c59104a93a179601cbcf94386bf474a1ab0b6a12",
+      "source": ".agents/skills/neon-postgres"
+    },
+    {
+      "aliases": [],
+      "bytes": 152195,
+      "files": 6,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "neon-realtime",
+      "observed_paths": [
+        ".agents/skills/neon-realtime",
+        ".claude/skills/neon-realtime",
+        ".codex/skills/neon-realtime",
+        ".config/opencode/skills/neon-realtime",
+        ".gemini/config/skills/neon-realtime"
+      ],
+      "origin": {
+        "commit": "d3601d9e1f9398b96a1ee25047bafba5f04199eb",
+        "kind": "skill-lock",
+        "skillFolderHash": "36e9aecb08c982bdcdeed6643a6b3c2197f7d3e6",
+        "skillPath": "skills/neon-realtime/SKILL.md",
+        "source": "neondatabase/agent-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
+      },
+      "resolved_source": ".agents/skills/neon-realtime",
+      "sha256": "d0539764fc559aa73c1c57790634e49aede618c9c67a79edd50c45cef1e0b1e1",
+      "source": ".agents/skills/neon-realtime"
+    },
+    {
+      "aliases": [],
+      "bytes": 5715,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "nextjs-on-cloudflare",
+      "observed_paths": [
+        ".agents/skills/nextjs-on-cloudflare",
+        ".claude/skills/nextjs-on-cloudflare",
+        ".codex/skills/nextjs-on-cloudflare",
+        ".config/opencode/skills/nextjs-on-cloudflare",
+        ".gemini/config/skills/nextjs-on-cloudflare"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "0b869493e493e9abf87ebaeffb6408293bbea8ae",
+        "skillPath": "skills/nextjs-on-cloudflare/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/nextjs-on-cloudflare",
+      "sha256": "c3f943610e0d7d1a9b5ae98a49fdb4b97efa49b87640cae37ecca26917160972",
+      "source": ".agents/skills/nextjs-on-cloudflare"
+    },
+    {
+      "aliases": [],
+      "bytes": 77911,
+      "files": 6,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "ocr-document-processing-skill",
+      "observed_paths": [
+        ".agents/skills/ocr-document-processing-skill",
+        ".claude/skills/ocr-document-processing-skill",
+        ".codex/skills/ocr-document-processing-skill",
+        ".config/opencode/skills/ocr-document-processing-skill",
+        ".gemini/config/skills/ocr-document-processing-skill"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/ocr-document-processing-skill"
+      },
+      "resolved_source": ".agents/skills/ocr-document-processing-skill",
+      "sha256": "312a6857227a232132a61d127831b2b75d3dd8713c57cc52a054b65a74eeb600",
+      "source": ".agents/skills/ocr-document-processing-skill"
+    },
+    {
+      "aliases": [],
+      "bytes": 76771,
+      "files": 12,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "pdf",
+      "observed_paths": [
+        ".agents/skills/pdf",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/pdf",
+        ".codex/skills/pdf",
+        ".config/opencode/skills/pdf",
+        ".gemini/config/skills/pdf"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/pdf",
+        "upstream": "anthropic"
+      },
+      "resolved_source": ".agents/skills/pdf",
+      "sha256": "c2ce73b99a46c17682927eee4c5500f7736d6067fbb56115c177ae44e142bb87",
+      "source": ".agents/skills/pdf"
+    },
+    {
+      "aliases": [],
+      "bytes": 259188,
+      "files": 11,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "pixijs-2d",
+      "observed_paths": [
+        ".agents/skills/pixijs-2d",
+        ".claude/skills/pixijs-2d",
+        ".codex/skills/pixijs-2d",
+        ".config/opencode/skills/pixijs-2d",
+        ".gemini/config/skills/pixijs-2d"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/pixijs-2d"
+      },
+      "resolved_source": ".agents/skills/pixijs-2d",
+      "sha256": "033a662b70bb6e8c3fefeafa43bbf194977bcd3413fe6278428971d43d03459c",
+      "source": ".agents/skills/pixijs-2d"
+    },
+    {
+      "aliases": [],
+      "bytes": 187545,
+      "files": 13,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "playcanvas-engine",
+      "observed_paths": [
+        ".agents/skills/playcanvas-engine",
+        ".claude/skills/playcanvas-engine",
+        ".codex/skills/playcanvas-engine",
+        ".config/opencode/skills/playcanvas-engine",
+        ".gemini/config/skills/playcanvas-engine"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/playcanvas-engine"
+      },
+      "resolved_source": ".agents/skills/playcanvas-engine",
+      "sha256": "02b4659de61fae8241315776581fca92715fc641501cdf0554a6f84c363808f2",
+      "source": ".agents/skills/playcanvas-engine"
+    },
+    {
+      "aliases": [],
+      "bytes": 1206543,
+      "files": 59,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "pptx",
+      "observed_paths": [
+        ".agents/skills/pptx",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/pptx",
+        ".codex/skills/pptx",
+        ".config/opencode/skills/pptx",
+        ".gemini/config/skills/pptx"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/pptx",
+        "upstream": "anthropic"
+      },
+      "resolved_source": ".agents/skills/pptx",
+      "sha256": "ca545b97f167584aea021f2033c60e6527a32e8542c462f2b7b7dfd179ba7b0e",
+      "source": ".agents/skills/pptx"
+    },
+    {
+      "aliases": [],
+      "bytes": 72647,
+      "files": 7,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "react-spring-physics",
+      "observed_paths": [
+        ".agents/skills/react-spring-physics",
+        ".claude/skills/react-spring-physics",
+        ".codex/skills/react-spring-physics",
+        ".config/opencode/skills/react-spring-physics",
+        ".gemini/config/skills/react-spring-physics"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/react-spring-physics"
+      },
+      "resolved_source": ".agents/skills/react-spring-physics",
+      "sha256": "c208b3eb4834ddaf657a57fdee88fd5e6aa9ae10b8d5b5730d32580839436924",
+      "source": ".agents/skills/react-spring-physics"
+    },
+    {
+      "aliases": [],
+      "bytes": 107754,
+      "files": 14,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "react-three-fiber",
+      "observed_paths": [
+        ".agents/skills/react-three-fiber",
+        ".claude/skills/react-three-fiber",
+        ".codex/skills/react-three-fiber",
+        ".config/opencode/skills/react-three-fiber",
+        ".gemini/config/skills/react-three-fiber"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/react-three-fiber"
+      },
+      "resolved_source": ".agents/skills/react-three-fiber",
+      "sha256": "5e887b210a0ba461bbd2b12530df87c14be6631157731d84e2f88ba3a541ff2b",
+      "source": ".agents/skills/react-three-fiber"
+    },
+    {
+      "aliases": [],
+      "bytes": 6203,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "receiving-code-review",
+      "observed_paths": [
+        ".agents/skills/receiving-code-review",
+        ".claude/skills/receiving-code-review",
+        ".codex/skills/receiving-code-review",
+        ".config/opencode/skills/receiving-code-review",
+        ".gemini/config/skills/receiving-code-review"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/receiving-code-review"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/receiving-code-review",
+      "sha256": "d75f076d806c63d1aa83f6ea0b1f872eca1be02f912f1e47ad5ff0b163a9da18",
+      "source": ".agents/skills/receiving-code-review"
+    },
+    {
+      "aliases": [],
+      "bytes": 82427,
+      "files": 9,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "render-reel",
+      "observed_paths": [
+        ".agents/skills/render-reel",
+        ".claude/skills/render-reel",
+        ".codex/skills/render-reel",
+        ".config/opencode/skills/render-reel",
+        ".gemini/config/skills/render-reel"
+      ],
+      "origin": {
+        "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+        "kind": "skill-lock",
+        "skillFolderHash": "5bc32c6ab25647ff74ff9fa6ca3a5430106ac413",
+        "skillPath": "skills/render-reel/SKILL.md",
+        "source": "Moh4696/open-3d-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
+      },
+      "resolved_source": ".agents/skills/render-reel",
+      "sha256": "dabec45246e98106e11be3d5431ead76bdbecbbbd82a58238fdad9cc61d1116c",
+      "source": ".agents/skills/render-reel"
+    },
+    {
+      "aliases": [],
+      "bytes": 9423,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "requesting-code-review",
+      "observed_paths": [
+        ".agents/skills/requesting-code-review",
+        ".claude/skills/requesting-code-review",
+        ".codex/skills/requesting-code-review",
+        ".config/opencode/skills/requesting-code-review",
+        ".gemini/config/skills/requesting-code-review"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/requesting-code-review"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/requesting-code-review",
+      "sha256": "1c083471f743bb93a8ddc5ce158a042c8a299918b2c39762169f34d8747d5b91",
+      "source": ".agents/skills/requesting-code-review"
+    },
+    {
+      "aliases": [],
+      "bytes": 26409,
+      "files": 5,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "rive-interactive",
+      "observed_paths": [
+        ".agents/skills/rive-interactive",
+        ".claude/skills/rive-interactive",
+        ".codex/skills/rive-interactive",
+        ".config/opencode/skills/rive-interactive",
+        ".gemini/config/skills/rive-interactive"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/rive-interactive"
+      },
+      "resolved_source": ".agents/skills/rive-interactive",
+      "sha256": "6d2a668b14bd6cda0909d1d3d1ae60979f0d31fb1821add93d4db110eb79b881",
+      "source": ".agents/skills/rive-interactive"
+    },
+    {
+      "aliases": [],
+      "bytes": 10915,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "sandbox-migrate-to-next",
+      "observed_paths": [
+        ".agents/skills/sandbox-migrate-to-next",
+        ".claude/skills/sandbox-migrate-to-next",
+        ".codex/skills/sandbox-migrate-to-next",
+        ".config/opencode/skills/sandbox-migrate-to-next",
+        ".gemini/config/skills/sandbox-migrate-to-next"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "8e7817b0fb40dbfadcfabd5580d2fafd72cddf74",
+        "skillPath": "skills/sandbox-migrate-to-next/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/sandbox-migrate-to-next",
+      "sha256": "9d9d85625fe441e188384dd390ab36ade103b4ee75f061e7ca0d12396a1cfbb8",
+      "source": ".agents/skills/sandbox-migrate-to-next"
+    },
+    {
+      "aliases": [],
+      "bytes": 12552,
+      "files": 4,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "sandbox-next",
+      "observed_paths": [
+        ".agents/skills/sandbox-next",
+        ".claude/skills/sandbox-next",
+        ".codex/skills/sandbox-next",
+        ".config/opencode/skills/sandbox-next",
+        ".gemini/config/skills/sandbox-next"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "9ec0d4a11e188ca3f296d8b7e2944ac5b1bb153f",
+        "skillPath": "skills/sandbox-next/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/sandbox-next",
+      "sha256": "419afac618ec8ef8d0f30ab6bf4f6097866704b226cd44aa68d9b9f89a32124f",
+      "source": ".agents/skills/sandbox-next"
+    },
+    {
+      "aliases": [],
+      "bytes": 12295,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "sandbox-stable",
+      "observed_paths": [
+        ".agents/skills/sandbox-stable",
+        ".claude/skills/sandbox-stable",
+        ".codex/skills/sandbox-stable",
+        ".config/opencode/skills/sandbox-stable",
+        ".gemini/config/skills/sandbox-stable"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "e29af782c357094dcdd063792b7ed7ae354620a6",
+        "skillPath": "skills/sandbox-stable/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/sandbox-stable",
+      "sha256": "a430ee6ab92b2f37d2d98354c65bd1c151d878f9366748a9b6d09373105ba2ed",
+      "source": ".agents/skills/sandbox-stable"
+    },
+    {
+      "aliases": [],
+      "bytes": 20237,
+      "files": 4,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "scroll-film",
+      "observed_paths": [
+        ".agents/skills/scroll-film",
+        ".claude/skills/scroll-film",
+        ".codex/skills/scroll-film",
+        ".config/opencode/skills/scroll-film",
+        ".gemini/config/skills/scroll-film"
+      ],
+      "origin": {
+        "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+        "kind": "skill-lock",
+        "skillFolderHash": "c32531c7ce0145a3a392d5b1b0f61ab21bbb147c",
+        "skillPath": "skills/scroll-film/SKILL.md",
+        "source": "Moh4696/open-3d-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
+      },
+      "resolved_source": ".agents/skills/scroll-film",
+      "sha256": "5594f797c876c1950b66ae4cd902f6c3635231da83b0f09ff0a7eaaa8f2b9e4d",
+      "source": ".agents/skills/scroll-film"
+    },
+    {
+      "aliases": [],
+      "bytes": 96517,
+      "files": 6,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "scroll-reveal-libraries",
+      "observed_paths": [
+        ".agents/skills/scroll-reveal-libraries",
+        ".claude/skills/scroll-reveal-libraries",
+        ".codex/skills/scroll-reveal-libraries",
+        ".config/opencode/skills/scroll-reveal-libraries",
+        ".gemini/config/skills/scroll-reveal-libraries"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/scroll-reveal-libraries"
+      },
+      "resolved_source": ".agents/skills/scroll-reveal-libraries",
+      "sha256": "7269bce4a6f26ad71e1516dfd07addef48d39449cc2777ce639d873c766c2060",
+      "source": ".agents/skills/scroll-reveal-libraries"
+    },
+    {
+      "aliases": [],
+      "bytes": 1343,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "shadcn-local",
+      "observed_paths": [
+        ".agents/skills/shadcn-local",
+        ".claude/skills/shadcn-local",
+        ".codex/skills/shadcn-local",
+        ".config/opencode/skill-bundles/shadcn-local",
+        ".gemini/config/skills/shadcn-local"
+      ],
+      "origin": {
+        "kind": "opencode-bundle",
+        "path": ".config/opencode/skill-bundles/shadcn-local"
+      },
+      "resolved_source": ".agents/skills/shadcn-local",
+      "sha256": "a2e0d0feafa1cceac27d9f8ad28b7fb85b1409a453e84afe7dc8b2029424a151",
+      "source": ".agents/skills/shadcn-local"
+    },
+    {
+      "aliases": [],
+      "bytes": 12487,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "signing-in-to-aws",
+      "observed_paths": [
+        ".agents/skills/signing-in-to-aws",
+        ".claude/skills/signing-in-to-aws",
+        ".codex/skills/signing-in-to-aws",
+        ".config/opencode/skills/signing-in-to-aws",
+        ".gemini/config/skills/signing-in-to-aws"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/signing-in-to-aws"
+      },
+      "resolved_source": ".agents/skills/signing-in-to-aws",
+      "sha256": "104a85c0b4a4056676639393f477ec0731f7136c395a78ca2e8e350709bbb45e",
+      "source": ".agents/skills/signing-in-to-aws"
+    },
+    {
+      "aliases": [],
+      "bytes": 20025,
+      "files": 4,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "site-check",
+      "observed_paths": [
+        ".agents/skills/site-check",
+        ".claude/skills/site-check",
+        ".codex/skills/site-check",
+        ".config/opencode/skills/site-check",
+        ".gemini/config/skills/site-check"
+      ],
+      "origin": {
+        "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+        "kind": "skill-lock",
+        "skillFolderHash": "915f9a3ee69c02590b2c1133143d73f50dbdb016",
+        "skillPath": "skills/site-check/SKILL.md",
+        "source": "Moh4696/open-3d-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
+      },
+      "resolved_source": ".agents/skills/site-check",
+      "sha256": "b953e126afbee37c11ca867ffde0c8f9f4043efe0df5bcf496c406508dfff994",
+      "source": ".agents/skills/site-check"
+    },
+    {
+      "aliases": [],
+      "bytes": 39495,
+      "files": 5,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "skill-creator",
+      "observed_paths": [
+        ".agents/skills/skill-creator",
+        ".claude/skills/skill-creator",
+        ".codex/skills/skill-creator",
+        ".config/opencode/skills/skill-creator",
+        ".gemini/config/skills/skill-creator"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/skill-creator"
+      },
+      "resolved_source": ".agents/skills/skill-creator",
+      "sha256": "0fed9378174560898ccddd52d072bab247a2c74cd83c135b307846cefe31ced5",
+      "skipped_files": [
+        ".claude/skills/skill-creator: skipped_dir scripts/__pycache__"
+      ],
+      "source": ".agents/skills/skill-creator"
+    },
+    {
+      "aliases": [],
+      "bytes": 19815,
+      "files": 6,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "slides",
+      "observed_paths": [
+        ".agents/skills/slides",
+        ".claude/skills/slides",
+        ".codex/skills/slides",
+        ".config/opencode/skills/slides",
+        ".gemini/config/skills/slides"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/slides"
+      },
+      "resolved_source": ".agents/skills/slides",
+      "sha256": "3c828e38589c2b02c308071e2e1b05052a97d6a008bd234e64152782b3416398",
+      "source": ".agents/skills/slides"
+    },
+    {
+      "aliases": [],
+      "bytes": 54958,
+      "files": 5,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "spline-interactive",
+      "observed_paths": [
+        ".agents/skills/spline-interactive",
+        ".claude/skills/spline-interactive",
+        ".codex/skills/spline-interactive",
+        ".config/opencode/skills/spline-interactive",
+        ".gemini/config/skills/spline-interactive"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/spline-interactive"
+      },
+      "resolved_source": ".agents/skills/spline-interactive",
+      "sha256": "803be0657adcf453536dc28e9e39b3412ce58928dc18a2f42b3cc50b81442842",
+      "source": ".agents/skills/spline-interactive"
+    },
+    {
+      "aliases": [],
+      "bytes": 65490,
+      "files": 15,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "subagent-driven-development",
+      "observed_paths": [
+        ".agents/skills/subagent-driven-development",
+        ".claude/skills/subagent-driven-development",
+        ".codex/skills/subagent-driven-development",
+        ".config/opencode/skills/subagent-driven-development",
+        ".gemini/config/skills/subagent-driven-development"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/subagent-driven-development"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/subagent-driven-development",
+      "sha256": "305fd08fd221960f8113845e7d996e387c844cccac6320ef2e8917e36aea04fb",
+      "source": ".agents/skills/subagent-driven-development"
+    },
+    {
+      "aliases": [],
+      "bytes": 128862,
+      "files": 13,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "substance-3d-texturing",
+      "observed_paths": [
+        ".agents/skills/substance-3d-texturing",
+        ".claude/skills/substance-3d-texturing",
+        ".codex/skills/substance-3d-texturing",
+        ".config/opencode/skills/substance-3d-texturing",
+        ".gemini/config/skills/substance-3d-texturing"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/substance-3d-texturing"
+      },
+      "resolved_source": ".agents/skills/substance-3d-texturing",
+      "sha256": "ad4531b1094cf9b3700c67a0776bde7a2ef5d660bd19629d925b97302e17d0a0",
+      "source": ".agents/skills/substance-3d-texturing"
+    },
+    {
+      "aliases": [],
+      "bytes": 24146,
+      "files": 4,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "supabase",
+      "observed_paths": [
+        ".agents/skills/supabase",
+        ".claude/skills/supabase",
+        ".codex/skills/supabase",
+        ".config/opencode/skills/supabase",
+        ".gemini/config/skills/supabase"
+      ],
+      "origin": {
+        "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+        "kind": "skill-lock",
+        "skillFolderHash": "57b975708a53ce7a56df25822871b71da6d9312a",
+        "skillPath": "skills/supabase/SKILL.md",
+        "source": "supabase/agent-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/supabase/agent-skills.git"
+      },
+      "resolved_source": ".agents/skills/supabase",
+      "sha256": "224859ae1d573e07cb416f61e73034eb45a43daff7488757a1fbfbf041c9b839",
+      "source": ".agents/skills/supabase"
+    },
+    {
+      "aliases": [],
+      "bytes": 62007,
+      "files": 36,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "supabase-postgres-best-practices",
+      "observed_paths": [
+        ".agents/skills/supabase-postgres-best-practices",
+        ".claude/skills/supabase-postgres-best-practices",
+        ".codex/skills/supabase-postgres-best-practices",
+        ".config/opencode/skills/supabase-postgres-best-practices",
+        ".gemini/config/skills/supabase-postgres-best-practices"
+      ],
+      "origin": {
+        "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+        "kind": "skill-lock",
+        "skillFolderHash": "27bde25111c4cd5e6f803fc9db5fbffe27bb26cf",
+        "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+        "source": "supabase/agent-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/supabase/agent-skills.git"
+      },
+      "resolved_source": ".agents/skills/supabase-postgres-best-practices",
+      "sha256": "1a5f01171a463ff64840e8ccdf061ae10bc0da4eb300e1eb745caabde9b5b6cc",
+      "source": ".agents/skills/supabase-postgres-best-practices"
+    },
+    {
+      "aliases": [],
+      "bytes": 29057,
+      "files": 6,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "systematic-debugging",
+      "observed_paths": [
+        ".agents/skills/systematic-debugging",
+        ".claude/skills/systematic-debugging",
+        ".codex/skills/systematic-debugging",
+        ".config/opencode/skill-bundles/systematic-debugging",
+        ".gemini/config/skills/systematic-debugging"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/systematic-debugging"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/systematic-debugging",
+      "sha256": "99f127ee07375f77f540ca673cad02d5b1766fe46fba609aeaef6768965d1b71",
+      "source": ".agents/skills/systematic-debugging"
+    },
+    {
+      "aliases": [],
+      "bytes": 17846,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "test-driven-development",
+      "observed_paths": [
+        ".agents/skills/test-driven-development",
+        ".claude/skills/test-driven-development",
+        ".codex/skills/test-driven-development",
+        ".config/opencode/skills/test-driven-development",
+        ".gemini/config/skills/test-driven-development"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/test-driven-development"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/test-driven-development",
+      "sha256": "e443f60322f4ef9e564f1eb71761609bfceaf154a4fac0298e95a267161512c5",
+      "source": ".agents/skills/test-driven-development"
+    },
+    {
+      "aliases": [],
+      "bytes": 60392,
+      "files": 11,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "threejs-scene",
+      "observed_paths": [
+        ".agents/skills/threejs-scene",
+        ".claude/skills/threejs-scene",
+        ".codex/skills/threejs-scene",
+        ".config/opencode/skills/threejs-scene",
+        ".gemini/config/skills/threejs-scene"
+      ],
+      "origin": {
+        "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+        "kind": "skill-lock",
+        "skillFolderHash": "6c0dcb9bcead246c5aa5815a7431d95431fa4783",
+        "skillPath": "skills/threejs-scene/SKILL.md",
+        "source": "Moh4696/open-3d-skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
+      },
+      "resolved_source": ".agents/skills/threejs-scene",
+      "sha256": "e6aaa6bc4caf5c0b618c252380f329316e5c43a4ec7ecc8006907d0af277d293",
+      "source": ".agents/skills/threejs-scene"
+    },
+    {
+      "aliases": [],
+      "bytes": 63938,
+      "files": 8,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "threejs-webgl",
+      "observed_paths": [
+        ".agents/skills/threejs-webgl",
+        ".claude/skills/threejs-webgl",
+        ".codex/skills/threejs-webgl",
+        ".config/opencode/skills/threejs-webgl",
+        ".gemini/config/skills/threejs-webgl"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/threejs-webgl"
+      },
+      "resolved_source": ".agents/skills/threejs-webgl",
+      "sha256": "a5ca24b7c7e69c524b098ed6e3921f8a9bac3dba0c273148020e3c9773c0f4c9",
+      "source": ".agents/skills/threejs-webgl"
+    },
+    {
+      "aliases": [],
+      "bytes": 96996,
+      "files": 15,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "turnstile-spin",
+      "observed_paths": [
+        ".agents/skills/turnstile-spin",
+        ".claude/skills/turnstile-spin",
+        ".codex/skills/turnstile-spin",
+        ".config/opencode/skills/turnstile-spin",
+        ".gemini/config/skills/turnstile-spin"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "9f5565017c4cecc4067c0dd60567655e87a30ca6",
+        "skillPath": "skills/turnstile-spin/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/turnstile-spin",
+      "sha256": "6070593b346769589d46fb1aeaed0e4b671131c13c2972d28e5be4dd12b8b6fc",
+      "source": ".agents/skills/turnstile-spin"
+    },
+    {
+      "aliases": [],
+      "bytes": 5761770,
+      "files": 98,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "ui-styling",
+      "observed_paths": [
+        ".agents/skills/ui-styling",
+        ".claude/skills/ui-styling",
+        ".codex/skills/ui-styling",
+        ".config/opencode/skills/ui-styling",
+        ".gemini/config/skills/ui-styling"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/ui-styling"
+      },
+      "resolved_source": ".agents/skills/ui-styling",
+      "sha256": "fbbb8cb749474754afa6c05f5efe6ed36bcbda5538e986b8633d2b3cf1809291",
+      "source": ".agents/skills/ui-styling"
+    },
+    {
+      "aliases": [],
+      "bytes": 3719864,
+      "files": 81,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "data/google-font-licenses.json"
+      ],
+      "name": "ui-ux-pro-max",
+      "observed_paths": [
+        ".agents/skills/ui-ux-pro-max",
+        ".claude/skills/ui-ux-pro-max",
+        ".codex/skills/ui-ux-pro-max",
+        ".config/opencode/skills/ui-ux-pro-max",
+        ".gemini/config/skills/ui-ux-pro-max"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".claude/skills/ui-ux-pro-max"
+      },
+      "resolved_source": ".claude/skills/ui-ux-pro-max",
+      "sha256": "85933083680c69d60bfe4b5387eddd995c0a54fb951a3550ce1e91f3f9a425f9",
+      "skipped_files": [
+        ".claude/skills/ui-ux-pro-max: skipped_dir scripts/__pycache__"
+      ],
+      "source": ".agents/skills/ui-ux-pro-max"
+    },
+    {
+      "aliases": [],
+      "bytes": 6813,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "using-git-worktrees",
+      "observed_paths": [
+        ".agents/skills/using-git-worktrees",
+        ".claude/skills/using-git-worktrees",
+        ".codex/skills/using-git-worktrees",
+        ".config/opencode/skills/using-git-worktrees",
+        ".gemini/config/skills/using-git-worktrees"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/using-git-worktrees"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/using-git-worktrees",
+      "sha256": "b17e3273d2c4db5cdb71a3fd6aa3a6526d8fa22e6ba32a535e38c75deae3f3a7",
+      "source": ".agents/skills/using-git-worktrees"
+    },
+    {
+      "aliases": [],
+      "bytes": 20630,
+      "files": 8,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "using-superpowers",
+      "observed_paths": [
+        ".agents/skills/using-superpowers",
+        ".claude/skills/using-superpowers",
+        ".codex/skills/using-superpowers",
+        ".config/opencode/skills/using-superpowers",
+        ".gemini/config/skills/using-superpowers"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/using-superpowers"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/using-superpowers",
+      "sha256": "deff150ae351a169d34d0b44e843a599f715769ba7e0cee1bd26aa60c8023173",
+      "source": ".agents/skills/using-superpowers"
+    },
+    {
+      "aliases": [],
+      "bytes": 10476,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "vercel-cli-with-tokens",
+      "observed_paths": [
+        ".agents/skills/vercel-cli-with-tokens",
+        ".claude/skills/vercel-cli-with-tokens",
+        ".codex/skills/vercel-cli-with-tokens",
+        ".config/opencode/skills/vercel-cli-with-tokens",
+        ".gemini/config/skills/vercel-cli-with-tokens"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/vercel-cli-with-tokens"
+      },
+      "resolved_source": ".agents/skills/vercel-cli-with-tokens",
+      "sha256": "7069df6becbdc9d2de6615c95571ec71b9fc2a2031eff5232ab1fd3405112772",
+      "source": ".agents/skills/vercel-cli-with-tokens"
+    },
+    {
+      "aliases": [
+        "composition-patterns"
+      ],
+      "bytes": 50339,
+      "files": 14,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "vercel-composition-patterns",
+      "observed_paths": [
+        ".agents/skills/vercel-composition-patterns",
+        ".claude/skills/composition-patterns",
+        ".codex/skills/vercel-composition-patterns",
+        ".config/opencode/skills/vercel-composition-patterns",
+        ".gemini/config/skills/vercel-composition-patterns"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".claude/skills/composition-patterns"
+      },
+      "resolved_source": ".claude/skills/composition-patterns",
+      "sha256": "a7f2bcc6bf9e8707fa9dccdbbec686087a11268743becaeac683fca85629c977",
+      "source": ".agents/skills/vercel-composition-patterns"
+    },
+    {
+      "aliases": [],
+      "bytes": 827340,
+      "files": 156,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "vercel-optimize",
+      "observed_paths": [
+        ".agents/skills/vercel-optimize",
+        ".claude/skills/vercel-optimize",
+        ".codex/skills/vercel-optimize",
+        ".config/opencode/skills/vercel-optimize",
+        ".gemini/config/skills/vercel-optimize"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/vercel-optimize"
+      },
+      "resolved_source": ".agents/skills/vercel-optimize",
+      "sha256": "ec4692382af9f0f2b760af3708752f538aa1fb9b450e8e276a6387ae6187c806",
+      "source": ".agents/skills/vercel-optimize"
+    },
+    {
+      "aliases": [
+        "react-best-practices"
+      ],
+      "bytes": 230383,
+      "files": 76,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "vercel-react-best-practices",
+      "observed_paths": [
+        ".agents/skills/vercel-react-best-practices",
+        ".claude/skills/react-best-practices",
+        ".codex/skills/vercel-react-best-practices",
+        ".config/opencode/skills/vercel-react-best-practices",
+        ".gemini/config/skills/vercel-react-best-practices"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".claude/skills/react-best-practices"
+      },
+      "resolved_source": ".claude/skills/react-best-practices",
+      "sha256": "4309fffaee11f39f10a91c8849eb22dc39211b2e0113ab404b216e085f71a1d6",
+      "source": ".agents/skills/vercel-react-best-practices"
+    },
+    {
+      "aliases": [
+        "react-native-skills"
+      ],
+      "bytes": 159022,
+      "files": 42,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "vercel-react-native-skills",
+      "observed_paths": [
+        ".agents/skills/vercel-react-native-skills",
+        ".claude/skills/react-native-skills",
+        ".codex/skills/vercel-react-native-skills",
+        ".config/opencode/skills/vercel-react-native-skills",
+        ".gemini/config/skills/vercel-react-native-skills"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".claude/skills/react-native-skills"
+      },
+      "resolved_source": ".claude/skills/react-native-skills",
+      "sha256": "475f6caf6208364356e297db2630173d32ed037fbcc3b9e9299baf93bac336cc",
+      "source": ".agents/skills/vercel-react-native-skills"
+    },
+    {
+      "aliases": [
+        "react-view-transitions"
+      ],
+      "bytes": 121871,
+      "files": 9,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "vercel-react-view-transitions",
+      "observed_paths": [
+        ".agents/skills/vercel-react-view-transitions",
+        ".claude/skills/react-view-transitions",
+        ".codex/skills/vercel-react-view-transitions",
+        ".config/opencode/skills/vercel-react-view-transitions",
+        ".gemini/config/skills/vercel-react-view-transitions"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/vercel-react-view-transitions"
+      },
+      "resolved_source": ".agents/skills/vercel-react-view-transitions",
+      "sha256": "c3f95d6238966c5dab28d502a49b89c691cc3af75a4edea09c5c6b4c6dc349de",
+      "source": ".agents/skills/vercel-react-view-transitions"
+    },
+    {
+      "aliases": [],
+      "bytes": 3646,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "verification-before-completion",
+      "observed_paths": [
+        ".agents/skills/verification-before-completion",
+        ".claude/skills/verification-before-completion",
+        ".codex/skills/verification-before-completion",
+        ".config/opencode/skill-bundles/verification-before-completion",
+        ".gemini/config/skills/verification-before-completion"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/verification-before-completion"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/verification-before-completion",
+      "sha256": "b59bafafb54c2ac24b7d3cb0c495685b3798594acb2722e393e95259b9cea930",
+      "source": ".agents/skills/verification-before-completion"
+    },
+    {
+      "aliases": [],
+      "bytes": 10132,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "web-design-guidelines",
+      "observed_paths": [
+        ".agents/skills/web-design-guidelines",
+        ".claude/skills/web-design-guidelines",
+        ".codex/skills/web-design-guidelines",
+        ".config/opencode/skills/web-design-guidelines",
+        ".gemini/config/skills/web-design-guidelines"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".claude/skills/web-design-guidelines"
+      },
+      "resolved_source": ".claude/skills/web-design-guidelines",
+      "sha256": "e230b55a565a3337b96322c30de4805cc2dde96b1d2824f7e7578a34c5528b0e",
+      "source": ".agents/skills/web-design-guidelines"
+    },
+    {
+      "aliases": [],
+      "bytes": 11227,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "web-perf",
+      "observed_paths": [
+        ".agents/skills/web-perf",
+        ".claude/skills/web-perf",
+        ".codex/skills/web-perf",
+        ".config/opencode/skills/web-perf",
+        ".gemini/config/skills/web-perf"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "f50f5e7f34021937059dbda12e8f990006ab0fd1",
+        "skillPath": "skills/web-perf/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/web-perf",
+      "sha256": "c7b8f7d1f69a6dc27f6ddc497b406f529442343d73b9eb2121f2e996f05ad1e2",
+      "source": ".agents/skills/web-perf"
+    },
+    {
+      "aliases": [],
+      "bytes": 21184,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "web3d-integration-patterns",
+      "observed_paths": [
+        ".agents/skills/web3d-integration-patterns",
+        ".claude/skills/web3d-integration-patterns",
+        ".codex/skills/web3d-integration-patterns",
+        ".config/opencode/skills/web3d-integration-patterns",
+        ".gemini/config/skills/web3d-integration-patterns"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/web3d-integration-patterns"
+      },
+      "resolved_source": ".agents/skills/web3d-integration-patterns",
+      "sha256": "a822f96c59df853cc4778734e155d3704a60a4d0ad3d5a3a1890a2c1f52e8626",
+      "source": ".agents/skills/web3d-integration-patterns"
+    },
+    {
+      "aliases": [],
+      "bytes": 22394,
+      "files": 6,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "webapp-testing",
+      "observed_paths": [
+        ".agents/skills/webapp-testing",
+        ".claude/skills/webapp-testing",
+        ".codex/skills/webapp-testing",
+        ".config/opencode/skill-bundles/webapp-testing",
+        ".config/opencode/skills/webapp-testing",
+        ".gemini/config/skills/webapp-testing"
+      ],
+      "origin": {
+        "kind": "opencode-bundle",
+        "path": ".config/opencode/skill-bundles/webapp-testing"
+      },
+      "resolved_source": ".config/opencode/skill-bundles/webapp-testing",
+      "sha256": "03f43db1877f4ecff872aa91566023fc66f52a696a2ee2be991377c8be171fac",
+      "source": ".agents/skills/webapp-testing"
+    },
+    {
+      "aliases": [],
+      "bytes": 68512,
+      "files": 8,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "webgl-scenes",
+      "observed_paths": [
+        ".agents/skills/webgl-scenes",
+        ".claude/skills/webgl-scenes",
+        ".codex/skills/webgl-scenes",
+        ".config/opencode/skill-bundles/webgl-scenes",
+        ".gemini/config/skills/webgl-scenes"
+      ],
+      "origin": {
+        "kind": "opencode-bundle",
+        "path": ".config/opencode/skill-bundles/webgl-scenes"
+      },
+      "resolved_source": ".agents/skills/webgl-scenes",
+      "sha256": "c8e71f4f66da2344eb06ba2846595eaad183d26143f197c5159576a08a320b1d",
+      "source": ".agents/skills/webgl-scenes"
+    },
+    {
+      "aliases": [],
+      "bytes": 33729,
+      "files": 5,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "workers-best-practices",
+      "observed_paths": [
+        ".agents/skills/workers-best-practices",
+        ".claude/skills/workers-best-practices",
+        ".codex/skills/workers-best-practices",
+        ".config/opencode/skills/workers-best-practices",
+        ".gemini/config/skills/workers-best-practices"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "82b367b39fd2b7fe77bd2859bd09b3cff80907c9",
+        "skillPath": "skills/workers-best-practices/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/workers-best-practices",
+      "sha256": "4ebc56590f27de296dc90c8c737e8b2bd7f8228d73af7369193ae8c20d35117d",
+      "source": ".agents/skills/workers-best-practices"
+    },
+    {
+      "aliases": [],
+      "bytes": 5705,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "workers-development",
+      "observed_paths": [
+        ".agents/skills/workers-development",
+        ".claude/skills/workers-development",
+        ".codex/skills/workers-development",
+        ".config/opencode/skills/workers-development",
+        ".gemini/config/skills/workers-development"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "67f8d95d40b832dc8c6f30ccc2d5de94b2b84936",
+        "skillPath": "skills/workers-development/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/workers-development",
+      "sha256": "fb98f760c3acb89c820ca26021a664e330ef1cf10eb2916318b7cf831ce30cc5",
+      "source": ".agents/skills/workers-development"
+    },
+    {
+      "aliases": [],
+      "bytes": 5012,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "workers-profiling",
+      "observed_paths": [
+        ".agents/skills/workers-profiling",
+        ".claude/skills/workers-profiling",
+        ".codex/skills/workers-profiling",
+        ".config/opencode/skills/workers-profiling",
+        ".gemini/config/skills/workers-profiling"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "346f96080018b14eb96cf5904ac414210ced23b9",
+        "skillPath": "skills/workers-profiling/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/workers-profiling",
+      "sha256": "8461b47512326ee30154e5740b72fa5d5cb10c1ce92ac7bc25545cede78534b8",
+      "source": ".agents/skills/workers-profiling"
+    },
+    {
+      "aliases": [],
+      "bytes": 14594,
+      "files": 2,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "wrangler",
+      "observed_paths": [
+        ".agents/skills/wrangler",
+        ".claude/skills/wrangler",
+        ".codex/skills/wrangler",
+        ".config/opencode/skills/wrangler",
+        ".gemini/config/skills/wrangler"
+      ],
+      "origin": {
+        "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "kind": "skill-lock",
+        "skillFolderHash": "a008bb54eab6653272b18ee0f74ba656bb19ac8d",
+        "skillPath": "skills/wrangler/SKILL.md",
+        "source": "cloudflare/skills",
+        "sourceType": "github",
+        "sourceUrl": "https://github.com/cloudflare/skills.git"
+      },
+      "resolved_source": ".agents/skills/wrangler",
+      "sha256": "bd40bca0c1639278b7a375b324219936e7bb9ae62f0ecc5cda04e16daa072979",
+      "source": ".agents/skills/wrangler"
+    },
+    {
+      "aliases": [],
+      "bytes": 1233,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "writing-guidelines",
+      "observed_paths": [
+        ".agents/skills/writing-guidelines",
+        ".claude/skills/writing-guidelines",
+        ".codex/skills/writing-guidelines",
+        ".config/opencode/skills/writing-guidelines",
+        ".gemini/config/skills/writing-guidelines"
+      ],
+      "origin": {
+        "kind": "local",
+        "path": ".agents/skills/writing-guidelines"
+      },
+      "resolved_source": ".agents/skills/writing-guidelines",
+      "sha256": "2f1added71a6fea6d749dc8d87261b9eca59e61ffc0327b26d95487d062df42d",
+      "source": ".agents/skills/writing-guidelines"
+    },
+    {
+      "aliases": [],
+      "bytes": 10335,
+      "files": 1,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "writing-plans",
+      "observed_paths": [
+        ".agents/skills/writing-plans",
+        ".claude/skills/writing-plans",
+        ".codex/skills/writing-plans",
+        ".config/opencode/skills/writing-plans",
+        ".gemini/config/skills/writing-plans"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/writing-plans"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/writing-plans",
+      "sha256": "ab553d52be1fccac41c376f1c724e71caa06e48bd4ccb36b7139d9379b8f35a8",
+      "source": ".agents/skills/writing-plans"
+    },
+    {
+      "aliases": [],
+      "bytes": 109209,
+      "files": 10,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [],
+      "name": "writing-skills",
+      "observed_paths": [
+        ".agents/skills/writing-skills",
+        ".claude/skills/writing-skills",
+        ".codex/skills/writing-skills",
+        ".config/opencode/skills/writing-skills",
+        ".gemini/config/skills/writing-skills"
+      ],
+      "origin": {
+        "kind": "plugin",
+        "path": ".gemini/config/plugins/superpowers/skills/writing-skills"
+      },
+      "resolved_source": ".gemini/config/plugins/superpowers/skills/writing-skills",
+      "sha256": "c3380d95a91edff77f29e935a6c267f543ae61aecb21cb8d373464d817be70ee",
+      "source": ".agents/skills/writing-skills"
+    },
+    {
+      "aliases": [],
+      "bytes": 1174225,
+      "files": 55,
+      "harnesses": [
+        "agents",
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "xlsx",
+      "observed_paths": [
+        ".agents/skills/xlsx",
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/xlsx",
+        ".codex/skills/xlsx",
+        ".config/opencode/skills/xlsx",
+        ".gemini/config/skills/xlsx"
+      ],
+      "origin": {
+        "kind": "claude-synced",
+        "path": ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/xlsx",
+        "upstream": "anthropic"
+      },
+      "resolved_source": ".agents/skills/xlsx",
+      "sha256": "fc79818b5e66d423af31d6596332b0a28978b098fd3aa8fa0436a35e08ed1aab",
+      "source": ".agents/skills/xlsx"
+    }
+  ],
+  "skipped_broken_or_external": [],
+  "skipped_name_conflicts": [
+    {
+      "name": "graphify",
+      "paths": [
+        ".gemini/config/skills/graphify"
+      ],
+      "reason": "same skill name with different content; lower-precedence variant not bundled",
+      "sha256": "8d8c9c609624e5ffea18fbda7b5b879b69821ff14db16295eaf65eb89e5783f1"
+    },
+    {
+      "name": "launch-with-aws",
+      "paths": [
+        ".claude/skills/launch-with-aws"
+      ],
+      "reason": "same skill name with different content; lower-precedence variant not bundled",
+      "sha256": "56f778aa20ee862c7ec0b3ba56972ccf170b76d901e5c1d02f3fea3820edb967"
+    },
+    {
+      "name": "skill-creator",
+      "paths": [
+        ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/skill-creator"
+      ],
+      "reason": "same skill name with different content; lower-precedence variant not bundled",
+      "sha256": "6ab99b7dd65e967c2e7d284b17d0f06574cf7152b8f65ce77b32f79faa001178"
+    }
+  ],
+  "skipped_rule_files": []
+}

@@ -1,0 +1,26 @@
+{
+  "name": "fastify-contract-starter",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node server.ts",
+    "test": "node --test app.test.ts",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:check": "node db-check.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "0.45.4",
+    "fastify": "5.12.8",
+    "graphql": "17.1.0",
+    "mercurius": "16.13.0",
+    "postgres": "4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "drizzle-kit": "0.31.11",
+    "typescript": "7.0.2"
+  }
+}

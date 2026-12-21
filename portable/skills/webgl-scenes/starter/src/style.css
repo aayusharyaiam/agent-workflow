@@ -1,0 +1,14 @@
+:root { color-scheme: light; font: 1rem/1.5 system-ui, sans-serif; color: #172b39; background: #f5f5ef; }
+body { margin: 0; }
+main { width: min(68rem, 100% - 2rem); margin: 2rem auto; }
+h1 { line-height: 1.1; }
+.controls { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-block: 1rem; }
+label { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; }
+input:focus-visible { outline: 2px solid #176357; outline-offset: 3px; }
+.track { min-height: 170vh; }
+.stage { position: sticky; top: 1rem; height: min(65vh, 34rem); border-radius: 0.5rem; overflow: hidden; background: #132b36; color: white; }
+.stage p { margin: 1rem; }
+@media (prefers-reduced-motion: reduce) {
+  .track { min-height: 0; }
+  .stage { position: relative; top: auto; }
+}
