@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "headroom": {
+      "command": "/home/aayusharya/.local/bin/headroom",
+      "args": [
+        "mcp",
+        "serve"
+      ],
+      "env": {
+        "HEADROOM_OFFLINE": "1"
+      }
+    }
+  }
+}
