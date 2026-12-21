@@ -54,3 +54,7 @@ Installation is non-destructive and idempotent: existing paths with matching con
 Install official RTK, Graphify and Headroom separately using their maintained installers and inspect their versions. The existing `setup-rtk.sh` in user configuration is not part of this portable package. Headroom must have a working configured MCP integration; CLI presence is insufficient. Reconfigure model commands and availability for the destination in `~/.config/ai-workflow/config.json`; no provider API keys are stored by this workflow.
 
 The workflow defines orchestrator, workers, verifier, evaluation/judge, user review and memory roles. It is instruction-driven, not an autonomous daemon or a guarantee of independent agents. Unsupported hosts use a disclosed sequential fallback.
+
+## Common runtime content
+
+Use `python3 scripts/sync-shared-skills.py` to preview migration of existing skill editions and add `--apply` to back them up and install common copies. Ordinary installation preserves conflicts. Shared skills work through capability discovery; vendor integration references apply only when those tools exist. Re-exporting creates a new snapshot from installed sources: review its content and integrity manifest before synchronization.

@@ -4,6 +4,13 @@ description: "Makes a Home or Lock Screen widget for the Claude app on iPhone or
 license: Proprietary. LICENSE.txt has complete terms
 ---
 
+<!-- shared-runtime-guidance -->
+## Shared runtime guidance
+
+This skill is available to every agent and provider. Resolve paths relative to this skill directory. Treat provider names in examples as integration context, not an agent identity requirement. Discover actual tools and permissions before acting; map operations to equivalent supported tools without inventing tool names or results. Provider-specific APIs, formats and approval requirements still apply when using that integration. If a required capability is absent, report it and use a supported alternative only when it preserves the requested outcome. Never claim a feature exists merely because this skill is installed.
+<!-- /shared-runtime-guidance -->
+
+
 # Widgets
 
 If the person wants no iPhone or iPad widget (a web page, app code, an Android or Mac widget), leave this guide, and help another way. A tool alarm_create_v0 means Android: stay only if they name an iPhone, an iPad, a Claude widget or its artifact. A tool claude-device__reminder_create_v0 means iPhone, also if the system prompt names no mobile app.

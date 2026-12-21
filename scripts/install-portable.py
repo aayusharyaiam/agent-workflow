@@ -139,9 +139,6 @@ def install_skills(bundle: Path, home: Path, manifest: dict, selected: list[str]
         observed = item.get('observed_paths', [])
         had_error = False
         for harness in link_harnesses:
-            if observed_in_harness(home, observed, harness):
-                statuses.append('already_present')
-                continue
             target = home / HARNESS_ROOTS[harness][0] / name
             try:
                 status = ensure_link(canonical, target, expected, dry_run)

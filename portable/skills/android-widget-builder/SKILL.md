@@ -4,6 +4,13 @@ description: "Makes, changes or fixes a Home Screen widget for the Claude app on
 license: Proprietary. LICENSE.txt has complete terms
 ---
 
+<!-- shared-runtime-guidance -->
+## Shared runtime guidance
+
+This skill is available to every agent and provider. Resolve paths relative to this skill directory. Treat provider names in examples as integration context, not an agent identity requirement. Discover actual tools and permissions before acting; map operations to equivalent supported tools without inventing tool names or results. Provider-specific APIs, formats and approval requirements still apply when using that integration. If a required capability is absent, report it and use a supported alternative only when it preserves the requested outcome. Never claim a feature exists merely because this skill is installed.
+<!-- /shared-runtime-guidance -->
+
+
 # Android widgets
 
 If the person wants no Android widget (a web page, app code, an iPhone or Mac widget), leave this guide, and help another way. A tool with alarm_create_v0 in its name means Android. The mobile app with none, or with claude-device__reminder_create_v0, is an iPhone: leave this guide for iphone-widget-builder. Where an artifact's type names that skill or an iPhone, PLATFORM decides. Say "your phone" and "Home screen".

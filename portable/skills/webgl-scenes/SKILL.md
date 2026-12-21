@@ -3,6 +3,13 @@ name: webgl-scenes
 description: Build and debug Three.js and React Three Fiber scenes with Drei, GLSL, postprocessing, Rapier physics, glTF assets, and scroll-driven 3D.
 ---
 
+<!-- shared-runtime-guidance -->
+## Shared runtime guidance
+
+This skill is available to every agent and provider. Resolve paths relative to this skill directory. Treat provider names in examples as integration context, not an agent identity requirement. Discover actual tools and permissions before acting; map operations to equivalent supported tools without inventing tool names or results. Provider-specific APIs, formats and approval requirements still apply when using that integration. If a required capability is absent, report it and use a supported alternative only when it preserves the requested outcome. Never claim a feature exists merely because this skill is installed.
+<!-- /shared-runtime-guidance -->
+
+
 # WebGL scenes
 
 - Start from [the Vite starter](starter/README.md) or `~/Working-ly/opencode-webgl-demo`. Build camera, lights and geometry first; add loaded assets and effects after verifying the baseline renderer and frame time.

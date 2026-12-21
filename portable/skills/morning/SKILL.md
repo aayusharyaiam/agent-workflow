@@ -3,6 +3,13 @@ name: morning
 description: "Render the user's morning brief as a styled HTML artifact, or set it up as a recurring weekday task. Use only when the user explicitly asks to run, see, or set up their morning brief, or if they invoke /morning by name. A question about their day, schedule, or calendar is not by itself a request for the brief; answer it directly instead."
 ---
 
+<!-- shared-runtime-guidance -->
+## Shared runtime guidance
+
+This skill is available to every agent and provider. Resolve paths relative to this skill directory. Treat provider names in examples as integration context, not an agent identity requirement. Discover actual tools and permissions before acting; map operations to equivalent supported tools without inventing tool names or results. Provider-specific APIs, formats and approval requirements still apply when using that integration. If a required capability is absent, report it and use a supported alternative only when it preserves the requested outcome. Never claim a feature exists merely because this skill is installed.
+<!-- /shared-runtime-guidance -->
+
+
 ## Context
 
 This page is my 30-second morning glance: one calm view of the shape of my day and the few things worth knowing, so I start oriented instead of overwhelmed.
@@ -108,7 +115,7 @@ The seed's verb promises only what the named tool can deliver: a chat reply can 
 
 The page must render perfectly on first open, in one attempt — the reader glances at it over coffee and never sees a retry. Two steps in this environment have known failure modes; handle them as follows instead of discovering them by error.
 
-**Fonts.** The one needed woff2 file ships in this skill's own `assets/fonts/` directory — next to this SKILL.md, e.g. `/mnt/skills/examples/morning/assets/fonts/` in the sandbox (fraunces-latin-600). Base64 it from there straight into the `@font-face` data URI — no network call, nothing to go wrong. Everything else uses the system stack (`-apple-system, "Segoe UI", sans-serif`) — no file, no @font-face, nothing to fetch. Only if the assets folder is missing, restore it from the npm registry (allowlisted in this sandbox):
+**Fonts.** The one needed woff2 file ships in this skill's own `assets/fonts/` directory — next to this SKILL.md, e.g. `<skill-directory>/assets/fonts/` in the sandbox (fraunces-latin-600). Base64 it from there straight into the `@font-face` data URI — no network call, nothing to go wrong. Everything else uses the system stack (`-apple-system, "Segoe UI", sans-serif`) — no file, no @font-face, nothing to fetch. Only if the assets folder is missing, restore it from the npm registry (allowlisted in this sandbox):
 
 ```
 npm pack @fontsource/fraunces

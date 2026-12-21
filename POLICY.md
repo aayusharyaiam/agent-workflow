@@ -68,3 +68,7 @@ For development tasks, use this workflow proportionately. A trivial edit does no
 Each delegated task states goal, allowed files, dependencies, acceptance criteria and reporting format. Workers must not commit, push, deploy or contact others unless authorized. Track completion and evidence in project memory; documentation review requirements still apply before commits.
 
 Fallback: if the host has no agents or cannot select the economical model, report the limitation and perform authorized implementation and checks sequentially. Do not invent agent executions, model availability or test results.
+
+## Common skills and rules
+
+All agents use the same canonical skills in ~/.agents/skills and the rules/workflows in ~/.agents/rules and ~/.agents/workflows. Consult relevant rule files explicitly when the host does not load them automatically. Harness directories are discovery adapters, not different skill editions. Provider names in bundled examples do not restrict which agent can use a skill. Discover actual tools; preserve real API requirements and permissions. Consult vendor-specific references only when that integration is present. Report missing capabilities honestly.

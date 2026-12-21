@@ -35,6 +35,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "accessibility-audit",
       "observed_paths": [
         ".agents/skills/accessibility-audit",
@@ -53,7 +54,7 @@
         "sourceUrl": "https://github.com/AccessLint/skills.git"
       },
       "resolved_source": ".agents/skills/accessibility-audit",
-      "sha256": "48635c2009a0cfb76710f90920e11c3656fc11a3ab8a739c70b04cfd53b8b91c",
+      "sha256": "9360f5817994b7815c7157c3a59a44f5e32ce26f302bac659c2b36a0bf71df28",
       "source": ".agents/skills/accessibility-audit"
     },
     {
@@ -68,6 +69,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "accessibility-diff",
       "observed_paths": [
         ".agents/skills/accessibility-diff",
@@ -86,7 +88,7 @@
         "sourceUrl": "https://github.com/AccessLint/skills.git"
       },
       "resolved_source": ".agents/skills/accessibility-diff",
-      "sha256": "6fd379bdf8bdcf8a2e78d4b236974e3134f74e7115a8198ef8932c06b1508329",
+      "sha256": "6537f849ff8b2e34cab22ab8c1a3cc592809fa07fe29e099242db00632a0141a",
       "source": ".agents/skills/accessibility-diff"
     },
     {
@@ -101,6 +103,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "accessibility-fix",
       "observed_paths": [
         ".agents/skills/accessibility-fix",
@@ -119,7 +122,7 @@
         "sourceUrl": "https://github.com/AccessLint/skills.git"
       },
       "resolved_source": ".agents/skills/accessibility-fix",
-      "sha256": "cd3dde8387201702027632a6cc22ad0bc4354344a452e8e446aeef2b91e18be9",
+      "sha256": "dbe32bd23b32ba9fbadaa8e72c18f3e12ab409ea5737e940c76574764bd71ad8",
       "source": ".agents/skills/accessibility-fix"
     },
     {
@@ -134,6 +137,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "accessibility-inspect",
       "observed_paths": [
         ".agents/skills/accessibility-inspect",
@@ -152,7 +156,7 @@
         "sourceUrl": "https://github.com/AccessLint/skills.git"
       },
       "resolved_source": ".agents/skills/accessibility-inspect",
-      "sha256": "ad51474e42e4fb545bbceeadac5233a95befcd750f75229762a9e77f8c5daca8",
+      "sha256": "9dcfbb78926e5044d5e152437bab8036644c9300d8ba4b9497437df2eaf2122b",
       "source": ".agents/skills/accessibility-inspect"
     },
     {
@@ -167,6 +171,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "accessibility-scan",
       "observed_paths": [
         ".agents/skills/accessibility-scan",
@@ -185,7 +190,7 @@
         "sourceUrl": "https://github.com/AccessLint/skills.git"
       },
       "resolved_source": ".agents/skills/accessibility-scan",
-      "sha256": "e40b878d631d1a345082a1ac6d4edc7c4cff2f8e825bc11145d85308400b84ed",
+      "sha256": "d66d50ff3c467183dde446957ba4d8fd5b835727fb0667137ad5a0ad745f6068",
       "source": ".agents/skills/accessibility-scan"
     },
     {
@@ -200,6 +205,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aframe-webxr",
       "observed_paths": [
         ".agents/skills/aframe-webxr",
@@ -213,7 +219,7 @@
         "path": ".agents/skills/aframe-webxr"
       },
       "resolved_source": ".agents/skills/aframe-webxr",
-      "sha256": "0b53f384d2fd647b6677b552864e77a45c504f0bceda240b78a2f7c0cd7af5d1",
+      "sha256": "995fcf5989237528409440cfe207ad0d81ea7330d43488b6d3d6550496ff8250",
       "source": ".agents/skills/aframe-webxr"
     },
     {
@@ -228,6 +234,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "agent-browser",
       "observed_paths": [
         ".agents/skills/agent-browser",
@@ -246,7 +253,7 @@
         "sourceUrl": "https://github.com/vercel-labs/agent-browser.git"
       },
       "resolved_source": ".agents/skills/agent-browser",
-      "sha256": "58a161d89ae3c986171bb6a2ca57d9e168d478c0f896a215f663e7ecc6af0e41",
+      "sha256": "f2899bc0879ba02a222cb8eb6c2ded6255f02a993acc66ebccd28a25a9e4d609",
       "source": ".agents/skills/agent-browser"
     },
     {
@@ -261,6 +268,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "agents-sdk",
       "observed_paths": [
         ".agents/skills/agents-sdk",
@@ -279,7 +287,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/agents-sdk",
-      "sha256": "3b2a8506d689f814dba1bfc6c7361dd003428454b523523e4d8c0b87bac43860",
+      "sha256": "241c0c026c3ee4dfb06e78593417983afb4707df39ddf01583e95c02820d85d2",
       "source": ".agents/skills/agents-sdk"
     },
     {
@@ -294,6 +302,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "alpha-cutout",
       "observed_paths": [
         ".agents/skills/alpha-cutout",
@@ -312,7 +321,7 @@
         "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
       },
       "resolved_source": ".agents/skills/alpha-cutout",
-      "sha256": "e56e02e6b9b2b76431ea999720f5a39f91a12b9fdcec16eaff4c31a2f0d3dfe2",
+      "sha256": "fb4a0cd7f070fab65bc81be0f24f80bef87f5651c94a0637702d887ce79a9e11",
       "source": ".agents/skills/alpha-cutout"
     },
     {
@@ -327,6 +336,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "amazon-bedrock",
       "observed_paths": [
         ".agents/skills/amazon-bedrock",
@@ -340,7 +350,7 @@
         "path": ".agents/skills/amazon-bedrock"
       },
       "resolved_source": ".agents/skills/amazon-bedrock",
-      "sha256": "100ee828aa6464c2c3fea3d0c3259c04632ab95480b6d32a82eb29c9aa79a049",
+      "sha256": "5363cf86307201fe0a87759a4d3709295cdfdb444c3542643af99971a27c5b99",
       "source": ".agents/skills/amazon-bedrock"
     },
     {
@@ -359,6 +369,7 @@
         "THIRD_PARTY_NOTICES.txt",
         "texts/notices.md"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "android-widget-builder",
       "observed_paths": [
         ".agents/skills/android-widget-builder",
@@ -373,7 +384,7 @@
         "upstream": "anthropic-example"
       },
       "resolved_source": ".agents/skills/android-widget-builder",
-      "sha256": "6295464e298cffece6e551b9bb825ab306638dc8a089b021b29f36b6de888b52",
+      "sha256": "f100d2b1b0b1d5acc69ccbda44a43dbac036fe43b7c23b7609085c3e5a6f5258",
       "source": ".agents/skills/android-widget-builder"
     },
     {
@@ -388,6 +399,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "animated-component-libraries",
       "observed_paths": [
         ".agents/skills/animated-component-libraries",
@@ -401,7 +413,7 @@
         "path": ".agents/skills/animated-component-libraries"
       },
       "resolved_source": ".agents/skills/animated-component-libraries",
-      "sha256": "6684ab36b118feefec9b95e5cef1dcb74f7aa4a6e2a92d4179464bd39a9cfb69",
+      "sha256": "573b15b6058e4dfb9ab0bddb6b8fb559df4da021efa780df62aae9fa2bdd6500",
       "source": ".agents/skills/animated-component-libraries"
     },
     {
@@ -416,6 +428,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "animejs",
       "observed_paths": [
         ".agents/skills/animejs",
@@ -429,7 +442,7 @@
         "path": ".agents/skills/animejs"
       },
       "resolved_source": ".agents/skills/animejs",
-      "sha256": "934d4610b5096e3747054179be09c396236cc0c2d16822be109f3ceb1776b997",
+      "sha256": "28e1f86e98de29ee20acfd29bf88eb8f059ea13af1c3303e99233c3cc44a1776",
       "source": ".agents/skills/animejs"
     },
     {
@@ -444,6 +457,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "artifacts",
       "observed_paths": [
         ".agents/skills/artifacts",
@@ -462,7 +476,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/artifacts",
-      "sha256": "416d0c39ec4b2dea9a7a194ba841c89e0864ae0c6bf9fee38b16f1cd88e008b5",
+      "sha256": "07702dc77531dd6347bf48f2b67b6017eab7acca4239125c90fa31f7f8207ee8",
       "source": ".agents/skills/artifacts"
     },
     {
@@ -477,6 +491,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-ai-ml",
       "observed_paths": [
         ".agents/skills/aws-ai-ml",
@@ -490,7 +505,7 @@
         "path": ".agents/skills/aws-ai-ml"
       },
       "resolved_source": ".agents/skills/aws-ai-ml",
-      "sha256": "bb5b327af1e6b24a0bd0b1769d36fe4d6fcaa47242316cf7a9c1e7f44a642573",
+      "sha256": "e1c7ba03f24024e2e1c55f7763f587a210c37095aafb5464aaed4f0a657326cf",
       "source": ".agents/skills/aws-ai-ml"
     },
     {
@@ -505,6 +520,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-amplify",
       "observed_paths": [
         ".agents/skills/aws-amplify",
@@ -518,7 +534,7 @@
         "path": ".agents/skills/aws-amplify"
       },
       "resolved_source": ".agents/skills/aws-amplify",
-      "sha256": "afc436c6e1d7e1486fc90a3080c5779602ecdeb560942ddb7af1d8572d5616a9",
+      "sha256": "986986d8793cda76211866191b5b02cf38b20e663a78727f9ceb4925eadb307d",
       "source": ".agents/skills/aws-amplify"
     },
     {
@@ -533,6 +549,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-app-monetization",
       "observed_paths": [
         ".agents/skills/aws-app-monetization",
@@ -546,7 +563,7 @@
         "path": ".agents/skills/aws-app-monetization"
       },
       "resolved_source": ".agents/skills/aws-app-monetization",
-      "sha256": "0dadd820b25a809d25810abe482dea5487270574aae54b19507dbd5d53c5e2ab",
+      "sha256": "ea38decde73bad7dcaae9bb3b4f57a7ff14133c2cd6d632a7feacc0db4e74645",
       "source": ".agents/skills/aws-app-monetization"
     },
     {
@@ -561,6 +578,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-auth",
       "observed_paths": [
         ".agents/skills/aws-auth",
@@ -574,7 +592,7 @@
         "path": ".agents/skills/aws-auth"
       },
       "resolved_source": ".agents/skills/aws-auth",
-      "sha256": "af9b5d72db2ce4c390550b6561ed1168f8dae2772d9274f14a9ca9d549243c99",
+      "sha256": "d8ae9587deaf0b66d2a4ac703b758cb2462a2a15a017d0ebc273b99c8d742646",
       "source": ".agents/skills/aws-auth"
     },
     {
@@ -589,6 +607,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-billing-and-cost-management",
       "observed_paths": [
         ".agents/skills/aws-billing-and-cost-management",
@@ -602,7 +621,7 @@
         "path": ".agents/skills/aws-billing-and-cost-management"
       },
       "resolved_source": ".agents/skills/aws-billing-and-cost-management",
-      "sha256": "dd2554bc8d130a4d5e96e503cbe1a2555a8c1c29e8e39f65031b2a272364af9e",
+      "sha256": "37184a71f6d7f83cfe50eb2eb91fcbc34a5e671388198d24afbfc57c92e90def",
       "source": ".agents/skills/aws-billing-and-cost-management"
     },
     {
@@ -617,6 +636,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-cdk",
       "observed_paths": [
         ".agents/skills/aws-cdk",
@@ -630,7 +650,7 @@
         "path": ".agents/skills/aws-cdk"
       },
       "resolved_source": ".agents/skills/aws-cdk",
-      "sha256": "f425b7cddb10f2f1d24deb29258ef05955ecf21ec52b2d07ab443b105abeeb37",
+      "sha256": "b17f78ed340ac6a51683be53875cf2cf6096e33e48a5da415a373df8a6a6836d",
       "source": ".agents/skills/aws-cdk"
     },
     {
@@ -645,6 +665,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-cdk-blocks",
       "observed_paths": [
         ".agents/skills/aws-cdk-blocks",
@@ -658,7 +679,7 @@
         "path": ".agents/skills/aws-cdk-blocks"
       },
       "resolved_source": ".agents/skills/aws-cdk-blocks",
-      "sha256": "915d8d7fbafd2f4e58776202351dba1f0175cbc12693adac2c787897983fc8f7",
+      "sha256": "c48c2619097bb306bbde7a8e272a7b92cedcd1cee773b43e1f29e313c16ba0dd",
       "source": ".agents/skills/aws-cdk-blocks"
     },
     {
@@ -673,6 +694,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-cloudformation",
       "observed_paths": [
         ".agents/skills/aws-cloudformation",
@@ -686,7 +708,7 @@
         "path": ".agents/skills/aws-cloudformation"
       },
       "resolved_source": ".agents/skills/aws-cloudformation",
-      "sha256": "850fe80f438b7bf208cc6c4ab11ea756e2294371eb44fa74ba4860b9ee28eabd",
+      "sha256": "c50d2ee273525afa96406440fdad1637acab0b638da0039abcd96178130eba70",
       "source": ".agents/skills/aws-cloudformation"
     },
     {
@@ -701,6 +723,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-compute",
       "observed_paths": [
         ".agents/skills/aws-compute",
@@ -714,7 +737,7 @@
         "path": ".agents/skills/aws-compute"
       },
       "resolved_source": ".agents/skills/aws-compute",
-      "sha256": "becb4d1e44a21ea9f16b92b9222d9d90ba225c56f14d8d17bd1eb6b543e31c4b",
+      "sha256": "37c274072188caddb90c8cf647acfdbe6d3fc18bc8cecfc3b79e11f65503169a",
       "source": ".agents/skills/aws-compute"
     },
     {
@@ -729,6 +752,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-containers",
       "observed_paths": [
         ".agents/skills/aws-containers",
@@ -742,7 +766,7 @@
         "path": ".agents/skills/aws-containers"
       },
       "resolved_source": ".agents/skills/aws-containers",
-      "sha256": "0e48e8f4fe17f9bf9531ef186cbb49affee29ae0da86b71d81243b303c4b816e",
+      "sha256": "766aa896f674749587749315d966497793ce26f55c0d481d0f6f58cb06582e5b",
       "source": ".agents/skills/aws-containers"
     },
     {
@@ -757,6 +781,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-database",
       "observed_paths": [
         ".agents/skills/aws-database",
@@ -770,7 +795,7 @@
         "path": ".agents/skills/aws-database"
       },
       "resolved_source": ".agents/skills/aws-database",
-      "sha256": "dea2b12905b5edf3dd1dbd827283e54901c428f76dbe49066f40e282333b7340",
+      "sha256": "92ff10576dbba6470bc5d827cef3818335224893c73509feb5337a341c545456",
       "source": ".agents/skills/aws-database"
     },
     {
@@ -785,6 +810,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-deployment",
       "observed_paths": [
         ".agents/skills/aws-deployment",
@@ -798,7 +824,7 @@
         "path": ".agents/skills/aws-deployment"
       },
       "resolved_source": ".agents/skills/aws-deployment",
-      "sha256": "525f23cf4e433d38b7a59a3b924e2dd30e1f8fe88e39128ff0962cf85a2f2605",
+      "sha256": "a1e43d93741f884e3dbdc1bfc14529c623b09bfe73e063590d9ab8f39de1c359",
       "source": ".agents/skills/aws-deployment"
     },
     {
@@ -813,6 +839,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-iam",
       "observed_paths": [
         ".agents/skills/aws-iam",
@@ -826,7 +853,7 @@
         "path": ".agents/skills/aws-iam"
       },
       "resolved_source": ".agents/skills/aws-iam",
-      "sha256": "58bf79d4db04355539fc982434ba2b7c619f975be2e86013affd9df3a630253c",
+      "sha256": "7d7a6b606637a82d81bfd1c6236f14f8ec79325de7c8be3d313e62930f7d17e9",
       "source": ".agents/skills/aws-iam"
     },
     {
@@ -841,6 +868,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-investigation",
       "observed_paths": [
         ".agents/skills/aws-investigation",
@@ -854,7 +882,7 @@
         "path": ".agents/skills/aws-investigation"
       },
       "resolved_source": ".agents/skills/aws-investigation",
-      "sha256": "61c949cf70dd9d1864c995823eb8a534617a9eccb5ae1058c9adf5096148a24d",
+      "sha256": "93af1192c3404e72ca8465d24a01c3e94e96cd34f5bad807ded14d1883de6095",
       "source": ".agents/skills/aws-investigation"
     },
     {
@@ -869,6 +897,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-messaging-and-streaming",
       "observed_paths": [
         ".agents/skills/aws-messaging-and-streaming",
@@ -882,7 +911,7 @@
         "path": ".agents/skills/aws-messaging-and-streaming"
       },
       "resolved_source": ".agents/skills/aws-messaging-and-streaming",
-      "sha256": "a9b58c06dda63710e4eff5ed3f6dad63a4b5b4f21381d2325cbabab085679b97",
+      "sha256": "b49840c62928d946d2f01f6a1e9fa216f31dac543de5971096fb4f3260ca856f",
       "source": ".agents/skills/aws-messaging-and-streaming"
     },
     {
@@ -897,6 +926,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-networking",
       "observed_paths": [
         ".agents/skills/aws-networking",
@@ -910,7 +940,7 @@
         "path": ".agents/skills/aws-networking"
       },
       "resolved_source": ".agents/skills/aws-networking",
-      "sha256": "fd2eb43d70c8c31aee7fef187abbef97d48ea8b816e174826b4f5a01fecaf061",
+      "sha256": "9b4e70a91a2da0f4a81f6ce8bd94ad7ea943e454346057ed5319d8144f224bce",
       "source": ".agents/skills/aws-networking"
     },
     {
@@ -925,6 +955,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-observability",
       "observed_paths": [
         ".agents/skills/aws-observability",
@@ -938,7 +969,7 @@
         "path": ".agents/skills/aws-observability"
       },
       "resolved_source": ".agents/skills/aws-observability",
-      "sha256": "d61b1f2e6b8d5b261fe0a5aa861f5dfd131b60ad68fa7fa4ae93a460a2ac7922",
+      "sha256": "62084c1f1f8388efcf3253dd9d771e6228b43dfd83d8a5b8978b00509414d4af",
       "source": ".agents/skills/aws-observability"
     },
     {
@@ -953,6 +984,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-sdk-js-v3-usage",
       "observed_paths": [
         ".agents/skills/aws-sdk-js-v3-usage",
@@ -966,7 +998,7 @@
         "path": ".agents/skills/aws-sdk-js-v3-usage"
       },
       "resolved_source": ".agents/skills/aws-sdk-js-v3-usage",
-      "sha256": "aa006e90eea52c9c6a57503ac20ff22dbfba240d4d1f8cf6ba75ec69a86f8b4b",
+      "sha256": "44ef2d05d929f0ee6ca47a0d99877856745d7c981fd9dcd7d73e281e4bcfe528",
       "source": ".agents/skills/aws-sdk-js-v3-usage"
     },
     {
@@ -981,6 +1013,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-sdk-python-usage",
       "observed_paths": [
         ".agents/skills/aws-sdk-python-usage",
@@ -994,7 +1027,7 @@
         "path": ".agents/skills/aws-sdk-python-usage"
       },
       "resolved_source": ".agents/skills/aws-sdk-python-usage",
-      "sha256": "17537f5091d80cc81be8bab0bf0d51f91476e49a105665f14c9447b15091fb0e",
+      "sha256": "02a9c7880d25cf4f2b128259795cac824271df725fded573608bde4cd1d4be0d",
       "source": ".agents/skills/aws-sdk-python-usage"
     },
     {
@@ -1009,6 +1042,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-sdk-swift-usage",
       "observed_paths": [
         ".agents/skills/aws-sdk-swift-usage",
@@ -1022,7 +1056,7 @@
         "path": ".agents/skills/aws-sdk-swift-usage"
       },
       "resolved_source": ".agents/skills/aws-sdk-swift-usage",
-      "sha256": "e6b8f1179fa2f01ffc4e794e2d56e416a41dbad8f882ddb9815ab1da60304c9e",
+      "sha256": "124ab48b8278786883f376919e20811c4d0c711e83fd837e1a0200b1d8fde1e8",
       "source": ".agents/skills/aws-sdk-swift-usage"
     },
     {
@@ -1037,6 +1071,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-security",
       "observed_paths": [
         ".agents/skills/aws-security",
@@ -1050,7 +1085,7 @@
         "path": ".agents/skills/aws-security"
       },
       "resolved_source": ".agents/skills/aws-security",
-      "sha256": "620e34fd8924d23e64e0c6d9b63f7a0a5b9cabd71675e96dcf268b55ff6bd98e",
+      "sha256": "008ecaa4e2b8b7890dbec88548fb74d3c643aaa0e299a9886a660e7b506c9f29",
       "source": ".agents/skills/aws-security"
     },
     {
@@ -1065,6 +1100,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-serverless",
       "observed_paths": [
         ".agents/skills/aws-serverless",
@@ -1078,7 +1114,7 @@
         "path": ".agents/skills/aws-serverless"
       },
       "resolved_source": ".agents/skills/aws-serverless",
-      "sha256": "a69467d53c968a94a37ffa2c75bfe031e9860b936e645521ab9e6fc4ab8fccc3",
+      "sha256": "c5dc9bad633ed7eb7467e126c4d69bd22252029e99bde6e0d7c06cbd451f78b2",
       "source": ".agents/skills/aws-serverless"
     },
     {
@@ -1093,6 +1129,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-storage",
       "observed_paths": [
         ".agents/skills/aws-storage",
@@ -1106,7 +1143,7 @@
         "path": ".agents/skills/aws-storage"
       },
       "resolved_source": ".agents/skills/aws-storage",
-      "sha256": "dcfa92c873d1cf738a6ab1ed82fbb9448553ff9f4f36ccb4f3ff9ef6bf627ac6",
+      "sha256": "3c2bbe3d783d38fbebbcf06cfeeb4c1fd336a483a454c3eb231a10ec02c5526e",
       "source": ".agents/skills/aws-storage"
     },
     {
@@ -1121,6 +1158,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "aws-well-architected-review",
       "observed_paths": [
         ".agents/skills/aws-well-architected-review",
@@ -1134,7 +1172,7 @@
         "path": ".agents/skills/aws-well-architected-review"
       },
       "resolved_source": ".agents/skills/aws-well-architected-review",
-      "sha256": "9ee623924c6772e12ce0792922fe749c99382c06a491bb0f2f308f9c68685035",
+      "sha256": "b9a94bbe333573db00f1da1aa4602b0092b2e31cc0a8cc56b1c8ff5b9668e520",
       "source": ".agents/skills/aws-well-architected-review"
     },
     {
@@ -1149,6 +1187,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "babylonjs-engine",
       "observed_paths": [
         ".agents/skills/babylonjs-engine",
@@ -1162,7 +1201,7 @@
         "path": ".agents/skills/babylonjs-engine"
       },
       "resolved_source": ".agents/skills/babylonjs-engine",
-      "sha256": "43173fe5288e389356d16ee1cc39fffbd8a0680dcb0a77bb2c4e05d08eb34aa6",
+      "sha256": "b1c33ea5d2457e1e39ded839215eb672a979af8d816772f06094f754255358c5",
       "source": ".agents/skills/babylonjs-engine"
     },
     {
@@ -1177,6 +1216,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "banner-design",
       "observed_paths": [
         ".agents/skills/banner-design",
@@ -1190,7 +1230,7 @@
         "path": ".agents/skills/banner-design"
       },
       "resolved_source": ".agents/skills/banner-design",
-      "sha256": "6eb844b3821bed2ce70dd66b0bdb831e5bee8357329bfcd5df2220025fffd2d2",
+      "sha256": "eb9d865baf717302912af5e433db289d5e2840cbf8350b5529b7b0fe32f3905d",
       "source": ".agents/skills/banner-design"
     },
     {
@@ -1205,6 +1245,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "barba-js",
       "observed_paths": [
         ".agents/skills/barba-js",
@@ -1218,7 +1259,7 @@
         "path": ".agents/skills/barba-js"
       },
       "resolved_source": ".agents/skills/barba-js",
-      "sha256": "da7c52f0f42ec2365d6bef2342e886a89fee9a870b8621afdaf451b6e8bca43b",
+      "sha256": "ac801a4205f930dee6529fa271c43372b5f81d706b4c257fe9bd9dde0c11ae0f",
       "source": ".agents/skills/barba-js"
     },
     {
@@ -1233,6 +1274,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "basin",
       "observed_paths": [
         ".agents/skills/basin",
@@ -1251,7 +1293,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/basin",
-      "sha256": "3b62bb0c10970cddc88974019abd547d39af7ba66ab3f33ef1f7e2dec7ca3a2c",
+      "sha256": "75462e662deed2606cae5ad3717f17f7feebf17f9a750dd140e9cd2b4309fe22",
       "source": ".agents/skills/basin"
     },
     {
@@ -1266,6 +1308,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "bencium-controlled-ux-designer",
       "observed_paths": [
         ".agents/skills/bencium-controlled-ux-designer",
@@ -1284,7 +1327,7 @@
         "sourceUrl": "https://github.com/bencium/bencium-marketplace.git"
       },
       "resolved_source": ".agents/skills/bencium-controlled-ux-designer",
-      "sha256": "3fecab0a3ab63c29ba1a6b82769ad539ae7f304597d788996f8a5eefae987810",
+      "sha256": "a0229f9df4ff231eddcc39ca8e23b27fb475ab38202e2c22660e32887098c895",
       "source": ".agents/skills/bencium-controlled-ux-designer"
     },
     {
@@ -1299,6 +1342,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "blender-web-pipeline",
       "observed_paths": [
         ".agents/skills/blender-web-pipeline",
@@ -1312,7 +1356,7 @@
         "path": ".agents/skills/blender-web-pipeline"
       },
       "resolved_source": ".agents/skills/blender-web-pipeline",
-      "sha256": "876e53643e321473c1f4f7a18e8b1155fe4e93e83fe24c0024de2530c05243fd",
+      "sha256": "61e5490e5c59abd077445faee5e09811cbb80541a110a4587680795b9ce02873",
       "source": ".agents/skills/blender-web-pipeline"
     },
     {
@@ -1327,6 +1371,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "brainstorming",
       "observed_paths": [
         ".agents/skills/brainstorming",
@@ -1340,7 +1385,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/brainstorming"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/brainstorming",
-      "sha256": "77c74fcc0cdb455831b3de5270601b163749f600477acaf8edfa32eee24329c4",
+      "sha256": "d9e5b5ab28ceadc8b2b368e54da93870b8857d56fde38db60cd317d3d8bb3e20",
       "source": ".agents/skills/brainstorming"
     },
     {
@@ -1355,6 +1400,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "brand",
       "observed_paths": [
         ".agents/skills/brand",
@@ -1368,7 +1414,7 @@
         "path": ".agents/skills/brand"
       },
       "resolved_source": ".agents/skills/brand",
-      "sha256": "eb07812ecceab29f1865ed98b34641633761ff5f15bd3ac25dbbcb873ef2cf70",
+      "sha256": "28b85ef302af1aad0cd4e4b121d3a3554d507f0a762bf55a6e8fdc40b9c76405",
       "source": ".agents/skills/brand"
     },
     {
@@ -1383,6 +1429,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "browser-verification",
       "observed_paths": [
         ".agents/skills/browser-verification",
@@ -1396,7 +1443,7 @@
         "path": ".config/opencode/skill-bundles/browser-verification"
       },
       "resolved_source": ".agents/skills/browser-verification",
-      "sha256": "8429ac3f62eb222ccb02fb2d1b263e47670d7d73e9acfb0b4d5f517934c63d72",
+      "sha256": "a576fa543669c7b68a7cebbcb315fd9b108e00ea34edc5fcde98f93a3549ba7b",
       "source": ".agents/skills/browser-verification"
     },
     {
@@ -1413,6 +1460,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "built-in-browser",
       "observed_paths": [
         ".agents/skills/built-in-browser",
@@ -1427,7 +1475,7 @@
         "upstream": "anthropic-example"
       },
       "resolved_source": ".agents/skills/built-in-browser",
-      "sha256": "78cd9985266ce04229ebaa20d731468a23654ae6dca22eb9d4c3b11f97fc8e0e",
+      "sha256": "c59780a390f43efcac6fbebc88c49d30cff88252f81fdf4c0938ab18a48264ce",
       "source": ".agents/skills/built-in-browser"
     },
     {
@@ -1442,6 +1490,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "cf-cli",
       "observed_paths": [
         ".agents/skills/cf-cli",
@@ -1460,7 +1509,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/cf-cli",
-      "sha256": "e862726020835bb6bf029aa156b5519bd86b7ecb9cc6f029379fdaf403e5ad16",
+      "sha256": "8781ad9cb69f0690aa0046ccdb5a388e123b13adc530f9ff1c2875ac2136d6d5",
       "source": ".agents/skills/cf-cli"
     },
     {
@@ -1477,6 +1526,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "chrome-browser",
       "observed_paths": [
         ".agents/skills/chrome-browser",
@@ -1491,7 +1541,7 @@
         "upstream": "anthropic-example"
       },
       "resolved_source": ".agents/skills/chrome-browser",
-      "sha256": "f5b08a1c6bc4a151543b21324deba1c6dc4354f9d12eb15516be79be0e4bb2fa",
+      "sha256": "ac55a59c2a730a1f72031c463f33f15ce2d77f94added2e5c80880e249adc5ed",
       "source": ".agents/skills/chrome-browser"
     },
     {
@@ -1506,6 +1556,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "cloudflare",
       "observed_paths": [
         ".agents/skills/cloudflare",
@@ -1524,7 +1575,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/cloudflare",
-      "sha256": "5f833222070b01ec388ea3b5c116c3d376466294eb11fdbb00ede2849ceb55e9",
+      "sha256": "7c779f326663c1a661005e7c6e7d8cc3155f43437b6c3264d21ef16edf9b7bdc",
       "source": ".agents/skills/cloudflare"
     },
     {
@@ -1539,6 +1590,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "cloudflare-app-bootstrap",
       "observed_paths": [
         ".agents/skills/cloudflare-app-bootstrap",
@@ -1557,7 +1609,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/cloudflare-app-bootstrap",
-      "sha256": "32b1e608f05f372a6c934bbe56d6cca1b4ffa892aa19b027c182696182b57f08",
+      "sha256": "f217ba1505c03c7d08b7a46c3c68d20695360ae7ff833b3ad559e8943610eff9",
       "source": ".agents/skills/cloudflare-app-bootstrap"
     },
     {
@@ -1572,6 +1624,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "cloudflare-email-service",
       "observed_paths": [
         ".agents/skills/cloudflare-email-service",
@@ -1590,7 +1643,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/cloudflare-email-service",
-      "sha256": "e48e697ed6bf7b72b8f4fdab6ae214aa3bcd552bd41985b756c3961c37355fd0",
+      "sha256": "7178977a626432ce00ff809ad6fc0055d3362c6c68c159df352ea1d609dc1d58",
       "source": ".agents/skills/cloudflare-email-service"
     },
     {
@@ -1605,6 +1658,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "cloudflare-one",
       "observed_paths": [
         ".agents/skills/cloudflare-one",
@@ -1623,7 +1677,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/cloudflare-one",
-      "sha256": "4dc809796b0305e3d399474b0c056d2298edce5c1031f97b8f9ae41fec3ebd8c",
+      "sha256": "39cb233c524755cd5d3e9979fcf271785bb4681c6ba79d2df16a0e6a95b2dcff",
       "source": ".agents/skills/cloudflare-one"
     },
     {
@@ -1638,6 +1692,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "cloudflare-one-migrations",
       "observed_paths": [
         ".agents/skills/cloudflare-one-migrations",
@@ -1656,7 +1711,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/cloudflare-one-migrations",
-      "sha256": "680d140c48e9128421b4e4c7d9441d4fbfd0cc681e1cac93181f8603d338d5c9",
+      "sha256": "d8db5ebd330629e35edbb8c43faf3405c33ae3dc5f4183832b3118ab3f978cdf",
       "source": ".agents/skills/cloudflare-one-migrations"
     },
     {
@@ -1673,6 +1728,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "computer-use",
       "observed_paths": [
         ".agents/skills/computer-use",
@@ -1687,7 +1743,7 @@
         "upstream": "anthropic-example"
       },
       "resolved_source": ".agents/skills/computer-use",
-      "sha256": "8ac3cb9b6d70940afef711564180c3bfca63aedaf40b2d711959748b7ebd6b04",
+      "sha256": "6ed3cd159f53d91f6b2fcbfdd6d46a8d3bd2e533bf67f7a29b373a7f4ffd2dfa",
       "source": ".agents/skills/computer-use"
     },
     {
@@ -1702,6 +1758,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "context-compression",
       "observed_paths": [
         ".agents/skills/context-compression",
@@ -1720,7 +1777,7 @@
         "sourceUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git"
       },
       "resolved_source": ".agents/skills/context-compression",
-      "sha256": "52695123209919ced5b3affcf15df9883120f397b99474b64677f9ddfac5a22d",
+      "sha256": "d739e2a509f499fec7a015603fb30d0427e4077d7366e484ce1cf8cd22ca3b4b",
       "source": ".agents/skills/context-compression"
     },
     {
@@ -1735,6 +1792,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "context-degradation",
       "observed_paths": [
         ".agents/skills/context-degradation",
@@ -1753,7 +1811,7 @@
         "sourceUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git"
       },
       "resolved_source": ".agents/skills/context-degradation",
-      "sha256": "6016e962dc04d4d1152defe6c70a1c8200dc9dda49e7eeb5fc4f019ddd21f612",
+      "sha256": "be96d560fe2582a3f3bd5589dd4cbecc374841e699908040a22dc5647daa90b1",
       "source": ".agents/skills/context-degradation"
     },
     {
@@ -1768,6 +1826,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "context-fundamentals",
       "observed_paths": [
         ".agents/skills/context-fundamentals",
@@ -1786,7 +1845,7 @@
         "sourceUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git"
       },
       "resolved_source": ".agents/skills/context-fundamentals",
-      "sha256": "1c65e376b4bc7448be19d81726bfea1d75029cd3c59bb01e68a120df9abfc496",
+      "sha256": "12e88a5260a8f914b3f94692fc4523bb68077425d11b6714ba217e69c647c43f",
       "source": ".agents/skills/context-fundamentals"
     },
     {
@@ -1801,6 +1860,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "context-optimization",
       "observed_paths": [
         ".agents/skills/context-optimization",
@@ -1819,7 +1879,7 @@
         "sourceUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git"
       },
       "resolved_source": ".agents/skills/context-optimization",
-      "sha256": "d846e173138ed5c1cad31ae5b9d2b17b6a334680b5972d96064f651ee65d3e54",
+      "sha256": "b5c8cd53c90ac2ded5f1273509ceb09aa1af78c5585c993133cf23107a0b492e",
       "source": ".agents/skills/context-optimization"
     },
     {
@@ -1834,6 +1894,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "cursor-rig",
       "observed_paths": [
         ".agents/skills/cursor-rig",
@@ -1852,7 +1913,7 @@
         "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
       },
       "resolved_source": ".agents/skills/cursor-rig",
-      "sha256": "ed35391e25e23b71d3764973f9619221599f03ebdc88221fea16d3d64a6def98",
+      "sha256": "7a801988737834269529135ce8132a8a6b3d7ab99be167226307173fb486f64b",
       "source": ".agents/skills/cursor-rig"
     },
     {
@@ -1867,6 +1928,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "deep-research",
       "observed_paths": [
         ".agents/skills/deep-research",
@@ -1881,7 +1943,7 @@
         "upstream": "anthropic-example"
       },
       "resolved_source": ".agents/skills/deep-research",
-      "sha256": "a10ff6ced6c80e688da146ae718c902a2ea3c2393542a30af5bfa39c07bd1a83",
+      "sha256": "afd785f2fe48e1c05fd8ac8a43270d461d44cf6157a300b222d65b8bc63ed0fa",
       "source": ".agents/skills/deep-research"
     },
     {
@@ -1896,6 +1958,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "deploy-to-vercel",
       "observed_paths": [
         ".agents/skills/deploy-to-vercel",
@@ -1909,7 +1972,7 @@
         "path": ".agents/skills/deploy-to-vercel"
       },
       "resolved_source": ".agents/skills/deploy-to-vercel",
-      "sha256": "fb8fab9f8f9e54fc9116efb50cf589e0d9b3e9a9c1bac894b78dceefab760e9d",
+      "sha256": "45c5bf923809274a49b44f8f118e31024098ef6fde64a01e59cafa48d8628376",
       "source": ".agents/skills/deploy-to-vercel"
     },
     {
@@ -1924,6 +1987,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "design",
       "observed_paths": [
         ".agents/skills/design",
@@ -1937,7 +2001,7 @@
         "path": ".agents/skills/design"
       },
       "resolved_source": ".agents/skills/design",
-      "sha256": "9140d828f65a5e441113f4a89ef492d1da34bc47f0e463293c6ecd9f318dec8c",
+      "sha256": "801274da40739ec3956f1ccaeb64a573a63ba04bcee84cb6cb04011c46cd3046",
       "source": ".agents/skills/design"
     },
     {
@@ -1952,6 +2016,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "design-system",
       "observed_paths": [
         ".agents/skills/design-system",
@@ -1965,7 +2030,7 @@
         "path": ".agents/skills/design-system"
       },
       "resolved_source": ".agents/skills/design-system",
-      "sha256": "1b9542bd76eb9623db1c05e98e87ed822e6aefc820c61602029540ca78de78f9",
+      "sha256": "599fd97d5ae1d091d2a01371f2ca3c564749570d9248b8acc8dc44c3ac43ddf4",
       "source": ".agents/skills/design-system"
     },
     {
@@ -1980,6 +2045,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "diagnosing-superpowers",
       "observed_paths": [
         ".agents/skills/diagnosing-superpowers",
@@ -1993,7 +2059,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/diagnosing-superpowers"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/diagnosing-superpowers",
-      "sha256": "e11b56ca34c59fc9c344e42c0cfb105db305bbca453a9b35df51e130df837ef5",
+      "sha256": "05f91c4eb723430a4f9b23e1a0f8145f3076b0b6362844df009a5148006149c9",
       "source": ".agents/skills/diagnosing-superpowers"
     },
     {
@@ -2008,6 +2074,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "dispatching-parallel-agents",
       "observed_paths": [
         ".agents/skills/dispatching-parallel-agents",
@@ -2021,7 +2088,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/dispatching-parallel-agents"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/dispatching-parallel-agents",
-      "sha256": "124627442ed128125c82a4caab2408ba00c8b45bc4602aa51b55352148f0c147",
+      "sha256": "3a283d78172a0f4a2875ced4938be7ad06fd12f9d213ead891c4d9cdcca0669d",
       "source": ".agents/skills/dispatching-parallel-agents"
     },
     {
@@ -2036,6 +2103,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "docs",
       "observed_paths": [
         ".agents/skills/docs",
@@ -2050,7 +2118,7 @@
         "upstream": "anthropic-example"
       },
       "resolved_source": ".agents/skills/docs",
-      "sha256": "7126d78ae338750eff02606ca5f074fe9a73038edf33c2981a1200b95b9a6f30",
+      "sha256": "db2cfabc8a8d533f0eb2a7a4f630ce65579e26eb6178c68a26fdde7fc26c814e",
       "source": ".agents/skills/docs"
     },
     {
@@ -2067,6 +2135,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "docx",
       "observed_paths": [
         ".agents/skills/docx",
@@ -2081,7 +2150,7 @@
         "upstream": "anthropic"
       },
       "resolved_source": ".agents/skills/docx",
-      "sha256": "51f91fbc764095aa65af49ad63728050eb7b68c633ee074cf8d207e4bee6829a",
+      "sha256": "c36b54f4b87a319fac2311d7ddd8a45bc0460707f39b2bcb999b38e4576e4ef9",
       "skipped_files": [
         ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/docx: skipped_dir scripts/office/helpers/__pycache__",
         ".claude/skills/synced/dee5a059-7764-4a05-8c39-051aa8ca6867_b5e7698f-894d-4f4d-8548-e2d15bd8e369/docx: skipped_dir scripts/office/validators/__pycache__"
@@ -2100,6 +2169,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "durable-objects",
       "observed_paths": [
         ".agents/skills/durable-objects",
@@ -2118,7 +2188,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/durable-objects",
-      "sha256": "749073cc75509a2b4ab5fba90e9182b0d6c547a5da9667ea5eac57e0e18b0d1c",
+      "sha256": "eaabdecafe200b99e2a62e1421dac6eee67be884e3ba3730f7a76ada1b2f7b83",
       "source": ".agents/skills/durable-objects"
     },
     {
@@ -2133,6 +2203,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "executing-plans",
       "observed_paths": [
         ".agents/skills/executing-plans",
@@ -2146,7 +2217,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/executing-plans"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/executing-plans",
-      "sha256": "c9d68c5b36e4c701eb59271f0bec440e4396b79b7492bfd779931fc4863fd866",
+      "sha256": "631dd000e3cb71896a6542a0b20bbb3afdd374dcf87e877900826a6668042a35",
       "source": ".agents/skills/executing-plans"
     },
     {
@@ -2161,6 +2232,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "exploded-view",
       "observed_paths": [
         ".agents/skills/exploded-view",
@@ -2179,7 +2251,7 @@
         "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
       },
       "resolved_source": ".agents/skills/exploded-view",
-      "sha256": "bc230dc4d2aff40509d03057d0ef1e6a445099b9466ecfc7359d2f485ca6f035",
+      "sha256": "9e86ecd4e8c29907b960518528cbbcd9f12dd6fb802b3632e8765eddaadf3905",
       "source": ".agents/skills/exploded-view"
     },
     {
@@ -2194,6 +2266,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "finishing-a-development-branch",
       "observed_paths": [
         ".agents/skills/finishing-a-development-branch",
@@ -2207,7 +2280,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/finishing-a-development-branch"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/finishing-a-development-branch",
-      "sha256": "d5e5e5d96b3051ba8c9fc799263b8130c1562e4794736fce067b889a3a68cedc",
+      "sha256": "0415d14bf3392db15413f290b4302f22f7f149111128d2a9c2f7aa1afab67b41",
       "source": ".agents/skills/finishing-a-development-branch"
     },
     {
@@ -2222,6 +2295,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "flagship",
       "observed_paths": [
         ".agents/skills/flagship",
@@ -2240,7 +2314,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/flagship",
-      "sha256": "6f8f2b4b3ca83b45a1d16cfa618a789108a374d6add7daefc87fd54332b990e4",
+      "sha256": "81fd17ecda341da2136579ef20ac6912b23b681058fcc7f0eef0c77d00a77296",
       "source": ".agents/skills/flagship"
     },
     {
@@ -2255,6 +2329,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "frame-capture",
       "observed_paths": [
         ".agents/skills/frame-capture",
@@ -2273,7 +2348,7 @@
         "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
       },
       "resolved_source": ".agents/skills/frame-capture",
-      "sha256": "4d9a9a7f459c8583c88e2bbecf7ee520f9b47202d0d10e26795639cb84219ec5",
+      "sha256": "318c3f4ecdfa32269f768c0d76ac642ae91ba0b805a8862a0beaa21fcee61bc1",
       "source": ".agents/skills/frame-capture"
     },
     {
@@ -2288,6 +2363,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "frameworks-on-cloudflare",
       "observed_paths": [
         ".agents/skills/frameworks-on-cloudflare",
@@ -2306,7 +2382,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/frameworks-on-cloudflare",
-      "sha256": "3352f6e98239ba3b3054f4ad0712dd2757dc2422308e5d215f0817fa576e2cca",
+      "sha256": "cbd93aeed4c286ba4bb97e9a6ecf5f9eb87a1dd634f067647957364c9d034683",
       "source": ".agents/skills/frameworks-on-cloudflare"
     },
     {
@@ -2323,6 +2399,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "frontend-design",
       "observed_paths": [
         ".agents/skills/frontend-design",
@@ -2337,7 +2414,7 @@
         "path": ".config/opencode/skill-bundles/frontend-design"
       },
       "resolved_source": ".config/opencode/skill-bundles/frontend-design",
-      "sha256": "253302f9b68793e28a97000de1e299af457308a35b36911e628f5f70f9487359",
+      "sha256": "8af2570271537928b22b46bc95c260bedfce8cae158476f281f26a72a4365ba4",
       "source": ".agents/skills/frontend-design"
     },
     {
@@ -2352,6 +2429,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "frontend-motion-graphics",
       "observed_paths": [
         ".agents/skills/frontend-motion-graphics",
@@ -2365,7 +2443,7 @@
         "path": ".config/opencode/skill-bundles/frontend-motion-graphics"
       },
       "resolved_source": ".agents/skills/frontend-motion-graphics",
-      "sha256": "e7c90dbbadfd948bf0e75b972f5ca4babe7b9e70a72d92b0fc45554ccbc6a912",
+      "sha256": "5a9ef256bc58bbcb7053ecaa4e9026c60dceb15a78034ed6fee5d80e1b484663",
       "source": ".agents/skills/frontend-motion-graphics"
     },
     {
@@ -2380,6 +2458,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "full-stack-web",
       "observed_paths": [
         ".agents/skills/full-stack-web",
@@ -2393,7 +2472,7 @@
         "path": ".config/opencode/skill-bundles/full-stack-web"
       },
       "resolved_source": ".agents/skills/full-stack-web",
-      "sha256": "d49c583318647179c769f29011bc5c846f53169ba77cd1fd9d8baef2ffbd56d8",
+      "sha256": "88d57e0d14dfe80ef324e7c4160c79424c5bf96fddc71dc3ec116c90dde8157d",
       "source": ".agents/skills/full-stack-web"
     },
     {
@@ -2408,6 +2487,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "gateway-workers",
       "observed_paths": [
         ".agents/skills/gateway-workers",
@@ -2426,7 +2506,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/gateway-workers",
-      "sha256": "b97e4d397b007cbd82f1817272f8aca0bbd66dc77b5b7ddbcbf2d91ac35f0a0a",
+      "sha256": "861b57bb8582de69b30199feb3821710794cc9fb37860c66676e97f4d3b5d7ea",
       "source": ".agents/skills/gateway-workers"
     },
     {
@@ -2441,6 +2521,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "google-workspace",
       "observed_paths": [
         ".agents/skills/google-workspace",
@@ -2455,7 +2536,7 @@
         "upstream": "anthropic-example"
       },
       "resolved_source": ".agents/skills/google-workspace",
-      "sha256": "e93b37f8305470ad225729c201d9676dd40d6761b8d57f9f5696dcb937d688e7",
+      "sha256": "8319040f2605aa7d2be06839d29f8c8ccb4c875884e7f951c98b85877e740b41",
       "source": ".agents/skills/google-workspace"
     },
     {
@@ -2469,6 +2550,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "graphify",
       "observed_paths": [
         ".agents/skills/graphify",
@@ -2481,7 +2563,7 @@
         "path": ".agents/skills/graphify"
       },
       "resolved_source": ".agents/skills/graphify",
-      "sha256": "81520deacc06d94f50d5833241957edf4a12019bafbad658e3f524aee6c7bc47",
+      "sha256": "668a5d8d7f9dbcb594c09641dcac28b9e53459d7dbf37a7ff2cf3686abcd4610",
       "source": ".agents/skills/graphify"
     },
     {
@@ -2496,6 +2578,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "graphify-local",
       "observed_paths": [
         ".agents/skills/graphify-local",
@@ -2509,7 +2592,7 @@
         "path": ".config/opencode/skill-bundles/graphify-local"
       },
       "resolved_source": ".agents/skills/graphify-local",
-      "sha256": "e467995f079958c862a016ac90201a4af510d908db2883b42dd6258f545ea6c8",
+      "sha256": "9cfb0199cb60351b54f10285de085a890cd23a7378d5883ffcbe226ff2ca152d",
       "source": ".agents/skills/graphify-local"
     },
     {
@@ -2524,6 +2607,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "gsap-scrolltrigger",
       "observed_paths": [
         ".agents/skills/gsap-scrolltrigger",
@@ -2537,7 +2621,7 @@
         "path": ".agents/skills/gsap-scrolltrigger"
       },
       "resolved_source": ".agents/skills/gsap-scrolltrigger",
-      "sha256": "01abddb9ce26489830d433985c05088e6ad0f6f2977a8def14e1a2de4037e970",
+      "sha256": "ea6ad1a640836cb0af05e5136549359b1fd348d5fc180559e3099f175403d10f",
       "source": ".agents/skills/gsap-scrolltrigger"
     },
     {
@@ -2552,6 +2636,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "import-memory",
       "observed_paths": [
         ".agents/skills/import-memory",
@@ -2566,7 +2651,7 @@
         "upstream": "anthropic-example"
       },
       "resolved_source": ".agents/skills/import-memory",
-      "sha256": "125661d740cddadafa3efce48ddae3ce113e18d491cd6fbbdaa1d7cc3f035203",
+      "sha256": "b417ae1eb4b48c71e952aa5907bea77ee46446b9ddd9778a5bdcf0608d263ba7",
       "source": ".agents/skills/import-memory"
     },
     {
@@ -2586,6 +2671,7 @@
         "phosphor/LICENSE",
         "profiles/FONTS-LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "iphone-widget-builder",
       "observed_paths": [
         ".agents/skills/iphone-widget-builder",
@@ -2600,7 +2686,7 @@
         "upstream": "anthropic-example"
       },
       "resolved_source": ".agents/skills/iphone-widget-builder",
-      "sha256": "caa4499e27fcfa867ea885bef24c9759c5e65d01bdcebe3e7026dd0aca308f80",
+      "sha256": "971682ecfd04ebff50aeac306572fa221ca757ca997344defc2b4aa35413ae6d",
       "source": ".agents/skills/iphone-widget-builder"
     },
     {
@@ -2615,6 +2701,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "k2",
       "observed_paths": [
         ".agents/skills/k2",
@@ -2633,7 +2720,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/k2",
-      "sha256": "0d06acbcaca5b32ac43bffcfd69761e14f97de2d67155c4299a8ca67ca3b0ffc",
+      "sha256": "9882c8a80eada199655e7ebfcadf3c1585eed55e02bd33216958f25cfa5be210",
       "source": ".agents/skills/k2"
     },
     {
@@ -2647,6 +2734,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "launch-with-aws",
       "observed_paths": [
         ".agents/skills/launch-with-aws",
@@ -2659,7 +2747,7 @@
         "path": ".agents/skills/launch-with-aws"
       },
       "resolved_source": ".agents/skills/launch-with-aws",
-      "sha256": "4510155d53fa56df84b03ca7f3d3221eba8c8756a3b25ea1de681d34dd108e44",
+      "sha256": "f2652c77ceb2781f3b8888a342c4a9afa9fecd86db98f5d2aee22172d3aca5a9",
       "source": ".agents/skills/launch-with-aws"
     },
     {
@@ -2674,6 +2762,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "lightweight-3d-effects",
       "observed_paths": [
         ".agents/skills/lightweight-3d-effects",
@@ -2687,7 +2776,7 @@
         "path": ".agents/skills/lightweight-3d-effects"
       },
       "resolved_source": ".agents/skills/lightweight-3d-effects",
-      "sha256": "63d24a27e86b3bc7ea27b975ce03b54648283c3d1fcb5c4c43793bcd86e7f169",
+      "sha256": "a2844151916d6ed696a38fa2005e3c698e4de0017a1014041bad8e44f197703b",
       "source": ".agents/skills/lightweight-3d-effects"
     },
     {
@@ -2702,6 +2791,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "locomotive-scroll",
       "observed_paths": [
         ".agents/skills/locomotive-scroll",
@@ -2715,7 +2805,7 @@
         "path": ".agents/skills/locomotive-scroll"
       },
       "resolved_source": ".agents/skills/locomotive-scroll",
-      "sha256": "352fad4a3bb81a7aeabd9993741e9ebc559f172cdb71e5cac21c4c19c1cf3023",
+      "sha256": "7738fa13116924edf7ef2bb75fc441ce95ec7b389fab86b54c1dd3dd728c669b",
       "source": ".agents/skills/locomotive-scroll"
     },
     {
@@ -2730,6 +2820,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "lottie-animations",
       "observed_paths": [
         ".agents/skills/lottie-animations",
@@ -2743,7 +2834,7 @@
         "path": ".agents/skills/lottie-animations"
       },
       "resolved_source": ".agents/skills/lottie-animations",
-      "sha256": "efc188172749bd6d4708f7aa61b1e48d107414458caaa7d6fd934c6a2ad1b4d7",
+      "sha256": "a8972140180593da56c8a6f4b2bd116fcb1a5c8c3f0206fd8df41a4387a9c535",
       "source": ".agents/skills/lottie-animations"
     },
     {
@@ -2758,6 +2849,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "modern-web-design",
       "observed_paths": [
         ".agents/skills/modern-web-design",
@@ -2771,7 +2863,7 @@
         "path": ".agents/skills/modern-web-design"
       },
       "resolved_source": ".agents/skills/modern-web-design",
-      "sha256": "182ab52d844eb41e899ca7ae744e3f1b0092ba01687a6de35aa48ca2b3d5eb98",
+      "sha256": "9ce9e97e303564c4cd53b84d795401882541d9f8641a01e05bff8a73aa60caad",
       "source": ".agents/skills/modern-web-design"
     },
     {
@@ -2786,6 +2878,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "morning",
       "observed_paths": [
         ".agents/skills/morning",
@@ -2800,7 +2893,7 @@
         "upstream": "anthropic-example"
       },
       "resolved_source": ".agents/skills/morning",
-      "sha256": "99d9e2588e4f93a2d6bec7058406657d4345f4c7cf3262aa07296b1ea5ef5b28",
+      "sha256": "184d3b61af7c07ff946aba6ac5ed429e30d68c69ff71cbdc1f207d5b4e69356d",
       "source": ".agents/skills/morning"
     },
     {
@@ -2815,6 +2908,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "motion-assets",
       "observed_paths": [
         ".agents/skills/motion-assets",
@@ -2833,7 +2927,7 @@
         "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
       },
       "resolved_source": ".agents/skills/motion-assets",
-      "sha256": "3b9ca4d685db966701d74f3a1b77938ffc74d317aeb9f568e2af56626d321039",
+      "sha256": "47d35f050a66a6246de044e404d35e4b47fc613fc6ef99116784f69e3d13bdf6",
       "source": ".agents/skills/motion-assets"
     },
     {
@@ -2848,6 +2942,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "motion-framer",
       "observed_paths": [
         ".agents/skills/motion-framer",
@@ -2861,7 +2956,7 @@
         "path": ".agents/skills/motion-framer"
       },
       "resolved_source": ".agents/skills/motion-framer",
-      "sha256": "5ea0675374e225e9522f69f35d8c8c43040c04502e36659d08ea2444921b7338",
+      "sha256": "bce610ad6932b4d9bb7c79f2f6332de17af6346349418cc2227179c03d4e4f8b",
       "source": ".agents/skills/motion-framer"
     },
     {
@@ -2876,6 +2971,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "neon",
       "observed_paths": [
         ".agents/skills/neon",
@@ -2894,7 +2990,7 @@
         "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
       },
       "resolved_source": ".agents/skills/neon",
-      "sha256": "13573ab9f718ae749e0c880a7b82b2c4b896e92e3e9de58b1bd0ced71d25be4a",
+      "sha256": "37edfc4f44205cd1f070e335f30cdeacd827985491fccb79f0e9cc8a1491f193",
       "source": ".agents/skills/neon"
     },
     {
@@ -2909,6 +3005,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "neon-ai-gateway",
       "observed_paths": [
         ".agents/skills/neon-ai-gateway",
@@ -2927,7 +3024,7 @@
         "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
       },
       "resolved_source": ".agents/skills/neon-ai-gateway",
-      "sha256": "f51b9b1597790ea4ede328255e4d90140661300fb51287f3408e7392ffc3dbad",
+      "sha256": "5761f45ad64129b2110b2298df6992a4c8d9f1dbbe2472208dc6da86337f1cad",
       "source": ".agents/skills/neon-ai-gateway"
     },
     {
@@ -2942,6 +3039,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "neon-auth",
       "observed_paths": [
         ".agents/skills/neon-auth",
@@ -2960,7 +3058,7 @@
         "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
       },
       "resolved_source": ".agents/skills/neon-auth",
-      "sha256": "47832224cc918828b486f91875383aa4d4d6be0b9db645a4166b8919704e05e6",
+      "sha256": "2f34454e04862c22e4979dc5e224bd685d1542ad28ece2d8e546e5c0a5a7334e",
       "source": ".agents/skills/neon-auth"
     },
     {
@@ -2975,6 +3073,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "neon-functions",
       "observed_paths": [
         ".agents/skills/neon-functions",
@@ -2993,7 +3092,7 @@
         "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
       },
       "resolved_source": ".agents/skills/neon-functions",
-      "sha256": "eca777f83135af76dba8ac83428fa2bf7f5f368c76adec78f38458d055bf05d7",
+      "sha256": "2b47cb841d96cd2624e4e8305d8a775ad55b76adfae210f2bccf523301bed3e2",
       "source": ".agents/skills/neon-functions"
     },
     {
@@ -3008,6 +3107,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "neon-object-storage",
       "observed_paths": [
         ".agents/skills/neon-object-storage",
@@ -3026,7 +3126,7 @@
         "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
       },
       "resolved_source": ".agents/skills/neon-object-storage",
-      "sha256": "9e35b1446726981d96ad10a6b849b9d3780068d3ca08714fd9443c234e1f2c31",
+      "sha256": "5bdfcc111926a2edb784f74d36196b00a14ce9cd15b23c7bbac77367ffcafdaa",
       "source": ".agents/skills/neon-object-storage"
     },
     {
@@ -3041,6 +3141,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "neon-postgres",
       "observed_paths": [
         ".agents/skills/neon-postgres",
@@ -3059,7 +3160,7 @@
         "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
       },
       "resolved_source": ".agents/skills/neon-postgres",
-      "sha256": "5c850463c9777848deac3ec4c59104a93a179601cbcf94386bf474a1ab0b6a12",
+      "sha256": "a298e1f2aa93ac2ee07a86c2628d34f0ce04fb9fdaabe6d02eb8669e8108aec7",
       "source": ".agents/skills/neon-postgres"
     },
     {
@@ -3074,6 +3175,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "neon-realtime",
       "observed_paths": [
         ".agents/skills/neon-realtime",
@@ -3092,7 +3194,7 @@
         "sourceUrl": "https://github.com/neondatabase/agent-skills.git"
       },
       "resolved_source": ".agents/skills/neon-realtime",
-      "sha256": "d0539764fc559aa73c1c57790634e49aede618c9c67a79edd50c45cef1e0b1e1",
+      "sha256": "423afff3a00d1afd4037a38c9cccff79bc1fd94f8d13053244b7d81c58d99f2f",
       "source": ".agents/skills/neon-realtime"
     },
     {
@@ -3107,6 +3209,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "nextjs-on-cloudflare",
       "observed_paths": [
         ".agents/skills/nextjs-on-cloudflare",
@@ -3125,7 +3228,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/nextjs-on-cloudflare",
-      "sha256": "c3f943610e0d7d1a9b5ae98a49fdb4b97efa49b87640cae37ecca26917160972",
+      "sha256": "e792308dafd4a1e5b3b681ca3cd0f5bdb29418dd72febf8abea19e1e1c68d35e",
       "source": ".agents/skills/nextjs-on-cloudflare"
     },
     {
@@ -3140,6 +3243,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "ocr-document-processing-skill",
       "observed_paths": [
         ".agents/skills/ocr-document-processing-skill",
@@ -3153,7 +3257,7 @@
         "path": ".agents/skills/ocr-document-processing-skill"
       },
       "resolved_source": ".agents/skills/ocr-document-processing-skill",
-      "sha256": "312a6857227a232132a61d127831b2b75d3dd8713c57cc52a054b65a74eeb600",
+      "sha256": "2d1ed7fe6f62491f5d8b086401149cbadc936f2ac093b887afb5a80300a8dbd7",
       "source": ".agents/skills/ocr-document-processing-skill"
     },
     {
@@ -3170,6 +3274,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "pdf",
       "observed_paths": [
         ".agents/skills/pdf",
@@ -3184,7 +3289,7 @@
         "upstream": "anthropic"
       },
       "resolved_source": ".agents/skills/pdf",
-      "sha256": "c2ce73b99a46c17682927eee4c5500f7736d6067fbb56115c177ae44e142bb87",
+      "sha256": "1a68726cb44bc856fd82deac634ff2ee29a89bce55c4b044744e91e97bb7cd61",
       "source": ".agents/skills/pdf"
     },
     {
@@ -3199,6 +3304,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "pixijs-2d",
       "observed_paths": [
         ".agents/skills/pixijs-2d",
@@ -3212,7 +3318,7 @@
         "path": ".agents/skills/pixijs-2d"
       },
       "resolved_source": ".agents/skills/pixijs-2d",
-      "sha256": "033a662b70bb6e8c3fefeafa43bbf194977bcd3413fe6278428971d43d03459c",
+      "sha256": "be1920392f695db0e3751ba554b121beabbe7e63cd91a9519350ff72a153356c",
       "source": ".agents/skills/pixijs-2d"
     },
     {
@@ -3227,6 +3333,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "playcanvas-engine",
       "observed_paths": [
         ".agents/skills/playcanvas-engine",
@@ -3240,7 +3347,7 @@
         "path": ".agents/skills/playcanvas-engine"
       },
       "resolved_source": ".agents/skills/playcanvas-engine",
-      "sha256": "02b4659de61fae8241315776581fca92715fc641501cdf0554a6f84c363808f2",
+      "sha256": "fe7b870fbbfe5b8c9be50a4046800a9c14982092a420cce7e4338fc4476a7854",
       "source": ".agents/skills/playcanvas-engine"
     },
     {
@@ -3257,6 +3364,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "pptx",
       "observed_paths": [
         ".agents/skills/pptx",
@@ -3271,7 +3379,7 @@
         "upstream": "anthropic"
       },
       "resolved_source": ".agents/skills/pptx",
-      "sha256": "ca545b97f167584aea021f2033c60e6527a32e8542c462f2b7b7dfd179ba7b0e",
+      "sha256": "a220b977995294a6450a012da6194e94f06158882727456cd2ea511368938e65",
       "source": ".agents/skills/pptx"
     },
     {
@@ -3286,6 +3394,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "react-spring-physics",
       "observed_paths": [
         ".agents/skills/react-spring-physics",
@@ -3299,7 +3408,7 @@
         "path": ".agents/skills/react-spring-physics"
       },
       "resolved_source": ".agents/skills/react-spring-physics",
-      "sha256": "c208b3eb4834ddaf657a57fdee88fd5e6aa9ae10b8d5b5730d32580839436924",
+      "sha256": "196c76653454a3748b2eee17ce0bff94f72cd84f96c3ad1fa8304e909f539da0",
       "source": ".agents/skills/react-spring-physics"
     },
     {
@@ -3314,6 +3423,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "react-three-fiber",
       "observed_paths": [
         ".agents/skills/react-three-fiber",
@@ -3327,7 +3437,7 @@
         "path": ".agents/skills/react-three-fiber"
       },
       "resolved_source": ".agents/skills/react-three-fiber",
-      "sha256": "5e887b210a0ba461bbd2b12530df87c14be6631157731d84e2f88ba3a541ff2b",
+      "sha256": "d67807622f569aab1b2e51d6ddabf765932bd61038b45bf68db2cb417eec48d9",
       "source": ".agents/skills/react-three-fiber"
     },
     {
@@ -3342,6 +3452,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "receiving-code-review",
       "observed_paths": [
         ".agents/skills/receiving-code-review",
@@ -3355,7 +3466,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/receiving-code-review"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/receiving-code-review",
-      "sha256": "d75f076d806c63d1aa83f6ea0b1f872eca1be02f912f1e47ad5ff0b163a9da18",
+      "sha256": "781ce95a8a1966ae671433ccebc81ade560ba40aa681ec1bf4298b6ed0b7b81d",
       "source": ".agents/skills/receiving-code-review"
     },
     {
@@ -3370,6 +3481,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "render-reel",
       "observed_paths": [
         ".agents/skills/render-reel",
@@ -3388,7 +3500,7 @@
         "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
       },
       "resolved_source": ".agents/skills/render-reel",
-      "sha256": "dabec45246e98106e11be3d5431ead76bdbecbbbd82a58238fdad9cc61d1116c",
+      "sha256": "3a930d623288c8512f0f050d50bc7629c26dc25c1112db56dfb1f24e86850440",
       "source": ".agents/skills/render-reel"
     },
     {
@@ -3403,6 +3515,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "requesting-code-review",
       "observed_paths": [
         ".agents/skills/requesting-code-review",
@@ -3416,7 +3529,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/requesting-code-review"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/requesting-code-review",
-      "sha256": "1c083471f743bb93a8ddc5ce158a042c8a299918b2c39762169f34d8747d5b91",
+      "sha256": "007f9ebcfc4261239896cf3761f30f11e25f7a9a4bad8c22ea1d4a92b9628ec9",
       "source": ".agents/skills/requesting-code-review"
     },
     {
@@ -3431,6 +3544,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "rive-interactive",
       "observed_paths": [
         ".agents/skills/rive-interactive",
@@ -3444,7 +3558,7 @@
         "path": ".agents/skills/rive-interactive"
       },
       "resolved_source": ".agents/skills/rive-interactive",
-      "sha256": "6d2a668b14bd6cda0909d1d3d1ae60979f0d31fb1821add93d4db110eb79b881",
+      "sha256": "729593aa08ce6e4d807ee2ad1d27bd70081553e0fefe275e303e38c7972e6eae",
       "source": ".agents/skills/rive-interactive"
     },
     {
@@ -3459,6 +3573,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "sandbox-migrate-to-next",
       "observed_paths": [
         ".agents/skills/sandbox-migrate-to-next",
@@ -3477,7 +3592,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/sandbox-migrate-to-next",
-      "sha256": "9d9d85625fe441e188384dd390ab36ade103b4ee75f061e7ca0d12396a1cfbb8",
+      "sha256": "0bf469b81273acba9beb9945145e140c25b6f455a651ba5959156be4b97787d4",
       "source": ".agents/skills/sandbox-migrate-to-next"
     },
     {
@@ -3492,6 +3607,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "sandbox-next",
       "observed_paths": [
         ".agents/skills/sandbox-next",
@@ -3510,7 +3626,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/sandbox-next",
-      "sha256": "419afac618ec8ef8d0f30ab6bf4f6097866704b226cd44aa68d9b9f89a32124f",
+      "sha256": "7cd99a37baf6958743ac86e8b82937f0b115dc5c3e46f6bd77d26766bc862153",
       "source": ".agents/skills/sandbox-next"
     },
     {
@@ -3525,6 +3641,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "sandbox-stable",
       "observed_paths": [
         ".agents/skills/sandbox-stable",
@@ -3543,7 +3660,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/sandbox-stable",
-      "sha256": "a430ee6ab92b2f37d2d98354c65bd1c151d878f9366748a9b6d09373105ba2ed",
+      "sha256": "27639fe04fac7e8d05ca7c7469a47b9edd726c2b3c4f64083712dc413f6ea4be",
       "source": ".agents/skills/sandbox-stable"
     },
     {
@@ -3558,6 +3675,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "scroll-film",
       "observed_paths": [
         ".agents/skills/scroll-film",
@@ -3576,7 +3694,7 @@
         "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
       },
       "resolved_source": ".agents/skills/scroll-film",
-      "sha256": "5594f797c876c1950b66ae4cd902f6c3635231da83b0f09ff0a7eaaa8f2b9e4d",
+      "sha256": "a20b368a09cc69204b050abf879404bb94c4f3697a5626409a118dff23191c11",
       "source": ".agents/skills/scroll-film"
     },
     {
@@ -3591,6 +3709,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "scroll-reveal-libraries",
       "observed_paths": [
         ".agents/skills/scroll-reveal-libraries",
@@ -3604,7 +3723,7 @@
         "path": ".agents/skills/scroll-reveal-libraries"
       },
       "resolved_source": ".agents/skills/scroll-reveal-libraries",
-      "sha256": "7269bce4a6f26ad71e1516dfd07addef48d39449cc2777ce639d873c766c2060",
+      "sha256": "5d5f8a5e028ba5c94057e1aee1cfda6994668d05d83bbe191ec996c0271e6b7c",
       "source": ".agents/skills/scroll-reveal-libraries"
     },
     {
@@ -3619,6 +3738,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "shadcn-local",
       "observed_paths": [
         ".agents/skills/shadcn-local",
@@ -3632,7 +3752,7 @@
         "path": ".config/opencode/skill-bundles/shadcn-local"
       },
       "resolved_source": ".agents/skills/shadcn-local",
-      "sha256": "a2e0d0feafa1cceac27d9f8ad28b7fb85b1409a453e84afe7dc8b2029424a151",
+      "sha256": "e8a82a9c2ac1f021c742e7c876666bc0694bb68e5285ea8cdce1c1b372deb8ad",
       "source": ".agents/skills/shadcn-local"
     },
     {
@@ -3647,6 +3767,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "signing-in-to-aws",
       "observed_paths": [
         ".agents/skills/signing-in-to-aws",
@@ -3660,7 +3781,7 @@
         "path": ".agents/skills/signing-in-to-aws"
       },
       "resolved_source": ".agents/skills/signing-in-to-aws",
-      "sha256": "104a85c0b4a4056676639393f477ec0731f7136c395a78ca2e8e350709bbb45e",
+      "sha256": "83855ec95af98430777c777da24735d9eb03597f8d4414e43f4b06cdd8271c97",
       "source": ".agents/skills/signing-in-to-aws"
     },
     {
@@ -3675,6 +3796,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "site-check",
       "observed_paths": [
         ".agents/skills/site-check",
@@ -3693,7 +3815,7 @@
         "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
       },
       "resolved_source": ".agents/skills/site-check",
-      "sha256": "b953e126afbee37c11ca867ffde0c8f9f4043efe0df5bcf496c406508dfff994",
+      "sha256": "40b5f53abb12b1ba44d05a2baacca7de455a2b025599ea1afa8cb003f51edf60",
       "source": ".agents/skills/site-check"
     },
     {
@@ -3710,6 +3832,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "skill-creator",
       "observed_paths": [
         ".agents/skills/skill-creator",
@@ -3723,7 +3846,7 @@
         "path": ".agents/skills/skill-creator"
       },
       "resolved_source": ".agents/skills/skill-creator",
-      "sha256": "0fed9378174560898ccddd52d072bab247a2c74cd83c135b307846cefe31ced5",
+      "sha256": "ecf905f75092964fccc6ae3fec6240281960cde55d0abbc71da28f768960e31d",
       "skipped_files": [
         ".claude/skills/skill-creator: skipped_dir scripts/__pycache__"
       ],
@@ -3741,6 +3864,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "slides",
       "observed_paths": [
         ".agents/skills/slides",
@@ -3754,7 +3878,7 @@
         "path": ".agents/skills/slides"
       },
       "resolved_source": ".agents/skills/slides",
-      "sha256": "3c828e38589c2b02c308071e2e1b05052a97d6a008bd234e64152782b3416398",
+      "sha256": "4979b8d069b68cfa5614d857be2e31d19374e725002528eddca37fc35bf541c8",
       "source": ".agents/skills/slides"
     },
     {
@@ -3769,6 +3893,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "spline-interactive",
       "observed_paths": [
         ".agents/skills/spline-interactive",
@@ -3782,7 +3907,7 @@
         "path": ".agents/skills/spline-interactive"
       },
       "resolved_source": ".agents/skills/spline-interactive",
-      "sha256": "803be0657adcf453536dc28e9e39b3412ce58928dc18a2f42b3cc50b81442842",
+      "sha256": "297dde7a1cfd538c15600433706ae74c52a23d837807955a70212db30a59b8af",
       "source": ".agents/skills/spline-interactive"
     },
     {
@@ -3797,6 +3922,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "subagent-driven-development",
       "observed_paths": [
         ".agents/skills/subagent-driven-development",
@@ -3810,7 +3936,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/subagent-driven-development"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/subagent-driven-development",
-      "sha256": "305fd08fd221960f8113845e7d996e387c844cccac6320ef2e8917e36aea04fb",
+      "sha256": "290c17121d0caeef19f8ac7c874c1012fbe207bc8814a525aa03dbb7e141570e",
       "source": ".agents/skills/subagent-driven-development"
     },
     {
@@ -3825,6 +3951,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "substance-3d-texturing",
       "observed_paths": [
         ".agents/skills/substance-3d-texturing",
@@ -3838,7 +3965,7 @@
         "path": ".agents/skills/substance-3d-texturing"
       },
       "resolved_source": ".agents/skills/substance-3d-texturing",
-      "sha256": "ad4531b1094cf9b3700c67a0776bde7a2ef5d660bd19629d925b97302e17d0a0",
+      "sha256": "5553a05c4d8c8768cb87b536e6f944af7932b029fee52efa7e7bfcdd17d8412a",
       "source": ".agents/skills/substance-3d-texturing"
     },
     {
@@ -3853,6 +3980,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "supabase",
       "observed_paths": [
         ".agents/skills/supabase",
@@ -3871,7 +3999,7 @@
         "sourceUrl": "https://github.com/supabase/agent-skills.git"
       },
       "resolved_source": ".agents/skills/supabase",
-      "sha256": "224859ae1d573e07cb416f61e73034eb45a43daff7488757a1fbfbf041c9b839",
+      "sha256": "8db2c6b537ef9c5ae67fbef801ee55c78e7824b19303d0f76df7f0feb1dd84e3",
       "source": ".agents/skills/supabase"
     },
     {
@@ -3886,6 +4014,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "supabase-postgres-best-practices",
       "observed_paths": [
         ".agents/skills/supabase-postgres-best-practices",
@@ -3904,7 +4033,7 @@
         "sourceUrl": "https://github.com/supabase/agent-skills.git"
       },
       "resolved_source": ".agents/skills/supabase-postgres-best-practices",
-      "sha256": "1a5f01171a463ff64840e8ccdf061ae10bc0da4eb300e1eb745caabde9b5b6cc",
+      "sha256": "d48128a9bfac366a8c9f339d7b3a5561bbc1e694dad41f2f9c6549a1d7be0294",
       "source": ".agents/skills/supabase-postgres-best-practices"
     },
     {
@@ -3919,6 +4048,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "systematic-debugging",
       "observed_paths": [
         ".agents/skills/systematic-debugging",
@@ -3932,7 +4062,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/systematic-debugging"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/systematic-debugging",
-      "sha256": "99f127ee07375f77f540ca673cad02d5b1766fe46fba609aeaef6768965d1b71",
+      "sha256": "ce45165c34ab442b9475853a8e17d2c537ee61b1df6a21780e04af7d6b930324",
       "source": ".agents/skills/systematic-debugging"
     },
     {
@@ -3947,6 +4077,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "test-driven-development",
       "observed_paths": [
         ".agents/skills/test-driven-development",
@@ -3960,7 +4091,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/test-driven-development"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/test-driven-development",
-      "sha256": "e443f60322f4ef9e564f1eb71761609bfceaf154a4fac0298e95a267161512c5",
+      "sha256": "4bbaa8700f5bde7f1364fdc0c415abe586da81f397490a6404c1e952e771be3c",
       "source": ".agents/skills/test-driven-development"
     },
     {
@@ -3975,6 +4106,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "threejs-scene",
       "observed_paths": [
         ".agents/skills/threejs-scene",
@@ -3993,7 +4125,7 @@
         "sourceUrl": "https://github.com/Moh4696/open-3d-skills.git"
       },
       "resolved_source": ".agents/skills/threejs-scene",
-      "sha256": "e6aaa6bc4caf5c0b618c252380f329316e5c43a4ec7ecc8006907d0af277d293",
+      "sha256": "eec9125cc287f7584414b683a91a6315d900c00e2f15b96ffa123e73bd0025a6",
       "source": ".agents/skills/threejs-scene"
     },
     {
@@ -4008,6 +4140,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "threejs-webgl",
       "observed_paths": [
         ".agents/skills/threejs-webgl",
@@ -4021,7 +4154,7 @@
         "path": ".agents/skills/threejs-webgl"
       },
       "resolved_source": ".agents/skills/threejs-webgl",
-      "sha256": "a5ca24b7c7e69c524b098ed6e3921f8a9bac3dba0c273148020e3c9773c0f4c9",
+      "sha256": "810d61edd7a88d8be30ba191c5bcddfb1ef77c28cb422bad471d6282a8d25ef7",
       "source": ".agents/skills/threejs-webgl"
     },
     {
@@ -4036,6 +4169,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "turnstile-spin",
       "observed_paths": [
         ".agents/skills/turnstile-spin",
@@ -4054,7 +4188,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/turnstile-spin",
-      "sha256": "6070593b346769589d46fb1aeaed0e4b671131c13c2972d28e5be4dd12b8b6fc",
+      "sha256": "69c3bf45a541372f989c27d7f70ba716dae49891a155cce8bd5b5eae19041a7e",
       "source": ".agents/skills/turnstile-spin"
     },
     {
@@ -4071,6 +4205,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "ui-styling",
       "observed_paths": [
         ".agents/skills/ui-styling",
@@ -4084,7 +4219,7 @@
         "path": ".agents/skills/ui-styling"
       },
       "resolved_source": ".agents/skills/ui-styling",
-      "sha256": "fbbb8cb749474754afa6c05f5efe6ed36bcbda5538e986b8633d2b3cf1809291",
+      "sha256": "b1fc441af2b2654c41baa5f61c4e231e17aed8ba5e1272d76265089087cb03a0",
       "source": ".agents/skills/ui-styling"
     },
     {
@@ -4101,6 +4236,7 @@
       "license_files": [
         "data/google-font-licenses.json"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "ui-ux-pro-max",
       "observed_paths": [
         ".agents/skills/ui-ux-pro-max",
@@ -4114,7 +4250,7 @@
         "path": ".claude/skills/ui-ux-pro-max"
       },
       "resolved_source": ".claude/skills/ui-ux-pro-max",
-      "sha256": "85933083680c69d60bfe4b5387eddd995c0a54fb951a3550ce1e91f3f9a425f9",
+      "sha256": "1b13d164618bd148a30e71687bd9374f5966854def4031c24b5763f42de9ff99",
       "skipped_files": [
         ".claude/skills/ui-ux-pro-max: skipped_dir scripts/__pycache__"
       ],
@@ -4132,6 +4268,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "using-git-worktrees",
       "observed_paths": [
         ".agents/skills/using-git-worktrees",
@@ -4145,7 +4282,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/using-git-worktrees"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/using-git-worktrees",
-      "sha256": "b17e3273d2c4db5cdb71a3fd6aa3a6526d8fa22e6ba32a535e38c75deae3f3a7",
+      "sha256": "0bd79d9d9807e12329eabe95b1153c11bed22f574fd4ea35ad1c579b5889b334",
       "source": ".agents/skills/using-git-worktrees"
     },
     {
@@ -4160,6 +4297,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "using-superpowers",
       "observed_paths": [
         ".agents/skills/using-superpowers",
@@ -4173,7 +4311,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/using-superpowers"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/using-superpowers",
-      "sha256": "deff150ae351a169d34d0b44e843a599f715769ba7e0cee1bd26aa60c8023173",
+      "sha256": "2e5c015bc4f07c0865f0f5701624dd67e660e77c98d13fe83c86fbf2eaa4a1a6",
       "source": ".agents/skills/using-superpowers"
     },
     {
@@ -4188,6 +4326,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "vercel-cli-with-tokens",
       "observed_paths": [
         ".agents/skills/vercel-cli-with-tokens",
@@ -4201,7 +4340,7 @@
         "path": ".agents/skills/vercel-cli-with-tokens"
       },
       "resolved_source": ".agents/skills/vercel-cli-with-tokens",
-      "sha256": "7069df6becbdc9d2de6615c95571ec71b9fc2a2031eff5232ab1fd3405112772",
+      "sha256": "b51fa39ff2fe69408b0df5cc155a6bab333c6275850e07f30bdc12be757636bd",
       "source": ".agents/skills/vercel-cli-with-tokens"
     },
     {
@@ -4218,6 +4357,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "vercel-composition-patterns",
       "observed_paths": [
         ".agents/skills/vercel-composition-patterns",
@@ -4231,7 +4371,7 @@
         "path": ".claude/skills/composition-patterns"
       },
       "resolved_source": ".claude/skills/composition-patterns",
-      "sha256": "a7f2bcc6bf9e8707fa9dccdbbec686087a11268743becaeac683fca85629c977",
+      "sha256": "3cbfbe50c7d8f1f3a4a22c8d98e91472cbd50e12b3aca97fae92a164951a2aaa",
       "source": ".agents/skills/vercel-composition-patterns"
     },
     {
@@ -4246,6 +4386,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "vercel-optimize",
       "observed_paths": [
         ".agents/skills/vercel-optimize",
@@ -4259,7 +4400,7 @@
         "path": ".agents/skills/vercel-optimize"
       },
       "resolved_source": ".agents/skills/vercel-optimize",
-      "sha256": "ec4692382af9f0f2b760af3708752f538aa1fb9b450e8e276a6387ae6187c806",
+      "sha256": "7e888dd4b05d896c355414e9572386e373c9482fb3a3389fdeb78810c07323c1",
       "source": ".agents/skills/vercel-optimize"
     },
     {
@@ -4276,6 +4417,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "vercel-react-best-practices",
       "observed_paths": [
         ".agents/skills/vercel-react-best-practices",
@@ -4289,7 +4431,7 @@
         "path": ".claude/skills/react-best-practices"
       },
       "resolved_source": ".claude/skills/react-best-practices",
-      "sha256": "4309fffaee11f39f10a91c8849eb22dc39211b2e0113ab404b216e085f71a1d6",
+      "sha256": "9a75016a1ab5ad6f2145ce7917cf97274a54422756bf8eefa29cc9f344626fde",
       "source": ".agents/skills/vercel-react-best-practices"
     },
     {
@@ -4306,6 +4448,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "vercel-react-native-skills",
       "observed_paths": [
         ".agents/skills/vercel-react-native-skills",
@@ -4319,7 +4462,7 @@
         "path": ".claude/skills/react-native-skills"
       },
       "resolved_source": ".claude/skills/react-native-skills",
-      "sha256": "475f6caf6208364356e297db2630173d32ed037fbcc3b9e9299baf93bac336cc",
+      "sha256": "aa4f57118ec174318578d841c73413fc8b742c50ef06cb87f4e5bd435d2ecc39",
       "source": ".agents/skills/vercel-react-native-skills"
     },
     {
@@ -4336,6 +4479,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "vercel-react-view-transitions",
       "observed_paths": [
         ".agents/skills/vercel-react-view-transitions",
@@ -4349,7 +4493,7 @@
         "path": ".agents/skills/vercel-react-view-transitions"
       },
       "resolved_source": ".agents/skills/vercel-react-view-transitions",
-      "sha256": "c3f95d6238966c5dab28d502a49b89c691cc3af75a4edea09c5c6b4c6dc349de",
+      "sha256": "9d81be90e27bfc210ae5c0d4e223c8df230d0e671d8706ea35206ac70f0e7423",
       "source": ".agents/skills/vercel-react-view-transitions"
     },
     {
@@ -4364,6 +4508,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "verification-before-completion",
       "observed_paths": [
         ".agents/skills/verification-before-completion",
@@ -4377,7 +4522,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/verification-before-completion"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/verification-before-completion",
-      "sha256": "b59bafafb54c2ac24b7d3cb0c495685b3798594acb2722e393e95259b9cea930",
+      "sha256": "9d8cda847a563928ed1b7bf6a2739ee05207f8c2dd005afebaf9b7cf43690e6f",
       "source": ".agents/skills/verification-before-completion"
     },
     {
@@ -4392,6 +4537,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "web-design-guidelines",
       "observed_paths": [
         ".agents/skills/web-design-guidelines",
@@ -4405,7 +4551,7 @@
         "path": ".claude/skills/web-design-guidelines"
       },
       "resolved_source": ".claude/skills/web-design-guidelines",
-      "sha256": "e230b55a565a3337b96322c30de4805cc2dde96b1d2824f7e7578a34c5528b0e",
+      "sha256": "c9078acecc372f6d81fc6ca1c1bcfed7273a4a9dd614fdc239fc20b85b5c4f6c",
       "source": ".agents/skills/web-design-guidelines"
     },
     {
@@ -4420,6 +4566,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "web-perf",
       "observed_paths": [
         ".agents/skills/web-perf",
@@ -4438,7 +4585,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/web-perf",
-      "sha256": "c7b8f7d1f69a6dc27f6ddc497b406f529442343d73b9eb2121f2e996f05ad1e2",
+      "sha256": "429ee4a8f136fa56e3e0d6011ee6b10f5ebd7ec1495014bc2cdcf4c681a1ee7b",
       "source": ".agents/skills/web-perf"
     },
     {
@@ -4453,6 +4600,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "web3d-integration-patterns",
       "observed_paths": [
         ".agents/skills/web3d-integration-patterns",
@@ -4466,7 +4614,7 @@
         "path": ".agents/skills/web3d-integration-patterns"
       },
       "resolved_source": ".agents/skills/web3d-integration-patterns",
-      "sha256": "a822f96c59df853cc4778734e155d3704a60a4d0ad3d5a3a1890a2c1f52e8626",
+      "sha256": "0e5da3a8cac0182752a970c86411cce422ea016cfe9c77b629de9d9fea181dee",
       "source": ".agents/skills/web3d-integration-patterns"
     },
     {
@@ -4483,6 +4631,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "webapp-testing",
       "observed_paths": [
         ".agents/skills/webapp-testing",
@@ -4497,7 +4646,7 @@
         "path": ".config/opencode/skill-bundles/webapp-testing"
       },
       "resolved_source": ".config/opencode/skill-bundles/webapp-testing",
-      "sha256": "03f43db1877f4ecff872aa91566023fc66f52a696a2ee2be991377c8be171fac",
+      "sha256": "74084e0773a7551cc6f2313deeb138a0fceb3d0aeafb94523379b17cc8368a2a",
       "source": ".agents/skills/webapp-testing"
     },
     {
@@ -4512,6 +4661,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "webgl-scenes",
       "observed_paths": [
         ".agents/skills/webgl-scenes",
@@ -4525,7 +4675,7 @@
         "path": ".config/opencode/skill-bundles/webgl-scenes"
       },
       "resolved_source": ".agents/skills/webgl-scenes",
-      "sha256": "c8e71f4f66da2344eb06ba2846595eaad183d26143f197c5159576a08a320b1d",
+      "sha256": "3bb96e457bd9040598477adc8bf262e8735c96af62d0b16f16cd7677a708939c",
       "source": ".agents/skills/webgl-scenes"
     },
     {
@@ -4540,6 +4690,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "workers-best-practices",
       "observed_paths": [
         ".agents/skills/workers-best-practices",
@@ -4558,7 +4709,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/workers-best-practices",
-      "sha256": "4ebc56590f27de296dc90c8c737e8b2bd7f8228d73af7369193ae8c20d35117d",
+      "sha256": "c8543036a8f933092abf6f0a054c9f0e90b6d5114cfe0e96578ce660e9f5331c",
       "source": ".agents/skills/workers-best-practices"
     },
     {
@@ -4573,6 +4724,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "workers-development",
       "observed_paths": [
         ".agents/skills/workers-development",
@@ -4591,7 +4743,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/workers-development",
-      "sha256": "fb98f760c3acb89c820ca26021a664e330ef1cf10eb2916318b7cf831ce30cc5",
+      "sha256": "3ca9f21cb6cd7514d07d97ad2586ebb1077c1a09c41e2faab2709490449d9826",
       "source": ".agents/skills/workers-development"
     },
     {
@@ -4606,6 +4758,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "workers-profiling",
       "observed_paths": [
         ".agents/skills/workers-profiling",
@@ -4624,7 +4777,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/workers-profiling",
-      "sha256": "8461b47512326ee30154e5740b72fa5d5cb10c1ce92ac7bc25545cede78534b8",
+      "sha256": "e1aed4bab3f6bf7d29a28573ab6b45f07bd2d6c90c0fc13d2c9c173f549d7874",
       "source": ".agents/skills/workers-profiling"
     },
     {
@@ -4639,6 +4792,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "wrangler",
       "observed_paths": [
         ".agents/skills/wrangler",
@@ -4657,7 +4811,7 @@
         "sourceUrl": "https://github.com/cloudflare/skills.git"
       },
       "resolved_source": ".agents/skills/wrangler",
-      "sha256": "bd40bca0c1639278b7a375b324219936e7bb9ae62f0ecc5cda04e16daa072979",
+      "sha256": "19d7ce348d1b14449766224ae1e0b8e4e7169b53b973bbaf80062e76cfbf83a6",
       "source": ".agents/skills/wrangler"
     },
     {
@@ -4672,6 +4826,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "writing-guidelines",
       "observed_paths": [
         ".agents/skills/writing-guidelines",
@@ -4685,7 +4840,7 @@
         "path": ".agents/skills/writing-guidelines"
       },
       "resolved_source": ".agents/skills/writing-guidelines",
-      "sha256": "2f1added71a6fea6d749dc8d87261b9eca59e61ffc0327b26d95487d062df42d",
+      "sha256": "8ae46a0d8a5a1df20cab99c4341703f86c61e0ca9095e2fbdcf66b375649b4c6",
       "source": ".agents/skills/writing-guidelines"
     },
     {
@@ -4700,6 +4855,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "writing-plans",
       "observed_paths": [
         ".agents/skills/writing-plans",
@@ -4713,7 +4869,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/writing-plans"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/writing-plans",
-      "sha256": "ab553d52be1fccac41c376f1c724e71caa06e48bd4ccb36b7139d9379b8f35a8",
+      "sha256": "f7dc0c0f68f22fb487ca2584c61311581cce3924ab1c6112b05a32de49b9365f",
       "source": ".agents/skills/writing-plans"
     },
     {
@@ -4728,6 +4884,7 @@
         "opencode"
       ],
       "license_files": [],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "writing-skills",
       "observed_paths": [
         ".agents/skills/writing-skills",
@@ -4741,7 +4898,7 @@
         "path": ".gemini/config/plugins/superpowers/skills/writing-skills"
       },
       "resolved_source": ".gemini/config/plugins/superpowers/skills/writing-skills",
-      "sha256": "c3380d95a91edff77f29e935a6c267f543ae61aecb21cb8d373464d817be70ee",
+      "sha256": "e95fa6821637bad69a245d533e6709dfc9affcd6b9338be43a53059f2bb01fe3",
       "source": ".agents/skills/writing-skills"
     },
     {
@@ -4758,6 +4915,7 @@
       "license_files": [
         "LICENSE.txt"
       ],
+      "local_adaptation": "Shared runtime guidance; vendor references are conditional integration documentation.",
       "name": "xlsx",
       "observed_paths": [
         ".agents/skills/xlsx",
@@ -4772,7 +4930,7 @@
         "upstream": "anthropic"
       },
       "resolved_source": ".agents/skills/xlsx",
-      "sha256": "fc79818b5e66d423af31d6596332b0a28978b098fd3aa8fa0436a35e08ed1aab",
+      "sha256": "6c9a2c7e33aa9fea55b9ded1a57917629c478baf380f931f443ccbb01eeefab1",
       "source": ".agents/skills/xlsx"
     }
   ],
