@@ -30,6 +30,15 @@ flowchart LR
 
 Use it proportionately—a trivial edit does not need six model calls. If delegation is unavailable, report the limitation and use the honest sequential fallback. Source: [POLICY.md](POLICY.md) and [skills/coding-team/SKILL.md](skills/coding-team/SKILL.md).
 
+### Watch the team work
+
+[**Agent Glance**](https://github.com/aayusharyaiam/agent-glance) shows these six roles live in the terminal: who did what, what is running, and whether a separate check ran. It works in Claude Code, OpenCode and, in a three-line form, Codex. [**Nudgepet**](https://github.com/aayusharyaiam/Nudgepet) is a desktop pet that calls you when your agent needs you. Both are optional.
+
+<p align="center">
+  <a href="https://github.com/aayusharyaiam/agent-glance/blob/main/docs/media/agent-trio.mp4"><img src="docs/media/agent-trio-preview.webp" width="280" alt="Preview: Agent Workflow's six roles, then Agent Glance showing them at work"></a><br>
+  <a href="https://github.com/aayusharyaiam/agent-glance/blob/main/docs/media/agent-trio.mp4"><b>▶ See them work together (39 seconds)</b></a>
+</p>
+
 ## Quick start
 
 Copy this repository to `~/Working-ly/agent-workflow` on a new machine, then run:
