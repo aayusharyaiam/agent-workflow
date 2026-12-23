@@ -2,6 +2,11 @@
 
 A provider-neutral, portable AI coding workflow for projects under `~/Working-ly`. Its main focus is the **coding-team workflow**; shared policy, CLI tooling and a portable skills bundle support it.
 
+<p align="center">
+  <a href="docs/media/agent-workflow-promo.mp4"><img src="docs/media/agent-workflow-preview.webp" width="320" alt="Preview of the Agent Workflow video: an orchestrator, workers, a verifier and a judge pass work along"></a><br>
+  <a href="docs/media/agent-workflow-promo.mp4"><b>▶ Watch the video with sound (51 seconds)</b></a>
+</p>
+
 ## Coding team workflow
 
 ```mermaid
