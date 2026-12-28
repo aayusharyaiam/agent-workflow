@@ -1,6 +1,6 @@
 # Shared AI agent workflow
 
-These are Aayush's standing preferences for development projects, websites and apps. Apply them to new and existing projects, regardless of provider or session age. Explicit instructions in the current conversation and host safety/permission rules take precedence. Preserve project-specific requirements; explain an actual conflict instead of discarding either policy.
+These are the user's standing preferences for development projects, websites and apps. Apply them to new and existing projects, regardless of provider or session age. Explicit instructions in the current conversation and host safety/permission rules take precedence. Preserve project-specific requirements; explain an actual conflict instead of discarding either policy.
 
 ## Start or resume a project
 
@@ -24,7 +24,7 @@ Common-tool setup is restricted to this shared policy and user-level harness con
 
 ## Git authorship
 
-- Every commit in every project must be authored and committed as Aayush Arya `<aayush10738@gmail.com>`. Check `git config user.name` and `git config user.email` before committing and remove or fix any repo-local identity that names a bot, assistant, project, or placeholder (for example `Krikbuzz Dev <dev@krikbuzz.local>`). Never commit as an AI, bot, or fictional persona.
+- Use the configured default Git identity (`git config user.name` and `git config user.email`). Check it before committing and do not override it with a hardcoded name or email. If a repo-local identity names a bot, assistant, project, or placeholder, ask before changing or removing it. Never commit as an AI, bot, or fictional persona.
 - Never add `Co-authored-by`, `Signed-off-by`, or other co-author/assistant attribution trailers.
 - Rewriting existing history to correct authorship is allowed only when the user explicitly requests it; preserve commit messages, dates, trees, and order, then update the remote with an explicit force-with-lease push.
 
