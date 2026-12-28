@@ -123,6 +123,30 @@ class WorkflowTests(unittest.TestCase):
         state = json.loads((self.root / '.git/agent-workflow/review.json').read_text())
         self.assertEqual(state['model'], 'fixture-cheap-model')
 
+    def test_project_pointers_are_real_files_not_links_to_this_computer(self):
+        home = self.base / 'home'
+        fresh, linked = home / 'Working-ly/fresh', home / 'Working-ly/linked'
+        for project in (fresh, linked):
+            project.mkdir(parents=True)
+            subprocess.run(['git', 'init', '-q', str(project)], check=True)
+        (linked / 'AGENTS.md').symlink_to(workflow.POLICY)
+        installer = SCRIPT.with_name('install-instructions.py')
+        for _ in range(2):  # running it again must not change anything
+            result = subprocess.run([sys.executable, str(installer)], env={**self.env, 'HOME': str(home)}, text=True, capture_output=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            for project in (fresh, linked):
+                pointer = project / 'AGENTS.md'
+                self.assertFalse(pointer.is_symlink())
+                self.assertEqual(pointer.read_text().count('<!-- common-ai-workflow -->'), 1)
+        self.assertTrue((home / 'AGENTS.md').is_symlink())
+
+    def test_adopt_replaces_a_link_to_the_policy(self):
+        (self.root / 'AGENTS.md').unlink()
+        (self.root / 'AGENTS.md').symlink_to(workflow.POLICY)
+        self.cli('adopt', str(self.root))
+        self.assertFalse((self.root / 'AGENTS.md').is_symlink())
+        self.assertIn('shared-ai-workflow', (self.root / 'AGENTS.md').read_text())
+
 
 if __name__ == '__main__':
     unittest.main()

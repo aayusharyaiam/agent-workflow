@@ -155,6 +155,8 @@ def docs(root: Path) -> dict:
 def attach(root: Path) -> dict:
     instructions = root / 'AGENTS.md'
     block = f'\n<!-- shared-ai-workflow -->\nRead and follow the shared user workflow in `{POLICY}` before project work. It governs project location, cheap setup/README workers, Graphify/Headroom and commit/push behaviour. Preserve the project-specific instructions below.\n<!-- /shared-ai-workflow -->\n'
+    if instructions.is_symlink() and instructions.resolve() == POLICY.resolve():
+        instructions.unlink()  # a committed link to this computer breaks builds elsewhere
     old = instructions.read_text() if instructions.exists() else ''
     if not instructions.is_symlink() and '<!-- shared-ai-workflow -->' not in old:
         instructions.write_text(block + '\n' + old)

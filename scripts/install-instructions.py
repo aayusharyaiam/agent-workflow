@@ -12,8 +12,12 @@ START = '<!-- common-ai-workflow -->'
 END = '<!-- /common-ai-workflow -->'
 
 
-def append_managed(path: Path, content: str) -> str:
+def append_managed(path: Path, content: str, link: bool = True) -> str:
+    """Add the managed pointer. Use link=False inside repositories: a committed link to a
+    file on this computer is broken everywhere else and stops hosted builds."""
     path.parent.mkdir(parents=True, exist_ok=True)
+    if not link and path.is_symlink() and path.resolve() == POLICY.resolve():
+        path.unlink()
     if path.is_symlink():
         if path.resolve() == POLICY.resolve():
             return 'already linked'
@@ -26,8 +30,11 @@ def append_managed(path: Path, content: str) -> str:
         path.write_text(before + block + after)
     elif old:
         path.write_text(old.rstrip() + '\n\n' + block + '\n')
-    else:
+    elif link:
         path.symlink_to(POLICY)
+    else:
+        path.write_text(block + '\n')
+        return 'installed'
     return 'installed; existing content preserved' if old else 'linked to shared policy'
 
 
@@ -66,11 +73,14 @@ def main() -> None:
             status[name] = f'not installed: {error.strerror}; project instructions are the fallback'
     # Codex starts at each Git root, so sibling repos need their own small pointer too.
     # Do not install hooks or alter application files in these existing repositories.
+    shown = f'~/{POLICY.relative_to(HOME_DIR)}' if POLICY.is_relative_to(HOME_DIR) else str(POLICY)
     projects = 0
     for root in sorted((HOME_DIR / 'Working-ly').iterdir()):
+        if root.resolve() == SOURCE:
+            continue
         if root.is_dir() and (root / '.git').exists():
             try:
-                append_managed(root / 'AGENTS.md', f'Read and follow the full shared user policy at `{POLICY}`. Preserve this repository\'s specific instructions.')
+                append_managed(root / 'AGENTS.md', f'Read and follow the full shared user policy at `{shown}`. Preserve this repository\'s specific instructions.', link=False)
                 projects += 1
             except OSError as error:
                 status[str(root)] = f'project pointer not installed: {error.strerror}'
