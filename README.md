@@ -72,6 +72,8 @@ ai-workflow commit -m "msg" --push   # explicit opt-in only
 
 The cheap worker defaults to `codex exec --model gpt-6-luna`; configure it in `~/.config/ai-workflow/config.json`. `ai-workflow commit` runs the README review and guard for you.
 
+The review stops if a credential-like file (such as `.env` or `*.pem`) is being added or changed. Removing one that was committed by mistake is allowed, and its contents are not sent to the reviewer. The old commits still contain it, so rotate the credential too.
+
 ## What's inside
 
 | Path | Purpose |
@@ -81,7 +83,7 @@ The cheap worker defaults to `codex exec --model gpt-6-luna`; configure it in `~
 | `skills/coding-team/` | Canonical six-role coding-team skill. |
 | `scripts/install-*.py` | Install policy pointers, coding-team links and the portable bundle safely. |
 | `portable/` | 158 skills, 2 Graphify rule/workflow files and a provenance/integrity manifest (~40 MB). |
-| `tests/` | 17 tests covering the workflow and portable bundle. |
+| `tests/` | 18 tests covering the workflow and portable bundle. |
 
 ## Common skills for every agent
 
@@ -116,7 +118,7 @@ Options: `--skills all|none|names`, `--harnesses all|agents,claude,codex,opencod
 
 ## Status and limits
 
-- **Verified:** 17/17 tests pass (`python3 -m unittest discover -s tests -v`); Python compilation passes; Graphify index refreshed. Tests use fake runners—no paid/live provider call or live MCP integration is verified.
+- **Verified:** 18/18 tests pass (`python3 -m unittest discover -s tests -v`); Python compilation passes; Graphify index refreshed. Tests use fake runners—no paid/live provider call or live MCP integration is verified.
 - **Tools:** RTK 1.4.0 available. Headroom CLI 0.46.0 is installed but its MCP SDK is missing, so compression is not active.
 - **Source laptop:** older differing skill editions are backed up by the explicit synchronization command; supported discovery folders use common copies.
 - **Platforms:** Linux/macOS conventions; Windows via WSL (native Windows unverified).

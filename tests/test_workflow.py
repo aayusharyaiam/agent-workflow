@@ -85,6 +85,16 @@ class WorkflowTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertNotIn('DUMMY_TEST_SECRET', result.stdout + result.stderr)
 
+    def test_removing_a_committed_credential_file_is_allowed_but_not_sent(self):
+        (self.root / '.env.secret').write_text('DUMMY_TEST_SECRET=not-real')
+        self.git('add', '-f', '.env.secret')
+        self.git('commit', '--no-verify', '-m', 'leaked by mistake')
+        self.git('rm', '--cached', '.env.secret')
+        self.assertNotIn('DUMMY_TEST_SECRET', self.cli('context').stdout)
+        self.review()
+        self.git('commit', '-m', 'stop tracking it')
+        self.assertEqual(self.git('ls-files', '.env.secret').stdout, '')
+
     def test_apply_review_refuses_changed_tree(self):
         proposal = self.base / 'proposed.md'; proposal.write_text('# Proposal\n')
         result = self.cli('context', '--output', str(self.base / 'context.txt'))

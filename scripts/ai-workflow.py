@@ -75,7 +75,8 @@ def context(root: Path) -> tuple[str, str]:
     base = baseline or git(root, 'mktree', data='')
     paths = git(root, 'diff', '--cached', '--name-only', '-z', base).split('\0')
     paths = [p for p in paths if p]
-    staged = [p for p in git(root, 'diff', '--cached', '--name-only', '-z').split('\0') if p]
+    # Deletions are allowed: removing a committed credential file is the fix, not the leak.
+    staged = [p for p in git(root, 'diff', '--cached', '--name-only', '--diff-filter=d', '-z').split('\0') if p]
     if any(sensitive(p) for p in staged):
         raise WorkflowError('A credential-like file is staged. Remove it from the commit before documentation review.')
     if (root / 'README.md').exists() and not git(root, 'ls-files', '--', 'README.md'):
